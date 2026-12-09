@@ -1,0 +1,13 @@
+{
+ "title": "LoRa TX into the GNSS input: compression, not damage, and only while transmitting",
+ "what_we_ran": "Antenna-to-antenna Friis budget vs separation, board trace coupling estimate, TX wideband noise at L1.",
+ "what_we_saw": "At 0.2 m the 915 MHz carrier reaches the AT2659S at about -9 dBm (P1dB -15 dBm); the board traces 61 mm apart couple at about -98 dB (negligible). Assumed TX noise raises the L1 noise floor by 6.1 dB at 0.2 m.",
+ "what_we_concluded": "Coupling is through the antennas, not the board. During a +22 dBm burst the GNSS LNA is near or in compression and C/N0 drops; there is no damage path unless the antennas are within a few cm. Firmware should not transmit during a fix (or accept losing those epochs).",
+ "images": [
+  "out_lora/lora_rl_and_isolation.png"
+ ],
+ "numbers": {
+  "P_at_LNA_0p2m": -8.790793980657266,
+  "board_coupling_dB": -98.49146731523008
+ }
+}

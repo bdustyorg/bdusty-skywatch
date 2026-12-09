@@ -1,0 +1,17 @@
+{
+ "title": "openEMS straight lines: Z0/eps_eff from the MSL-port probes, and the via-fence A/B",
+ "what_we_ran": "em_line.py: 24 mm lines, PML ends, MSL ports (line impedance from the 3-probe voltage/current method), zero-thickness copper; GCPW 0.36/0.20 without and with 2 mm-pitch stitching rows at +-1.5 mm; node 0.38 mm microstrip; mesh refinement 0.02 -> 0.01 mm core.",
+ "what_we_saw": "GCPW: 49.3 ohm 3-D vs 50.3 ohm 2-D (t=0); eps_eff 3.22 vs 3.18. With the stitching rows: 48.7 ohm, loss -0.0043 vs -0.0055 dB/mm. Microstrip 0.38: 50.2 ohm vs 51.0 2-D. Refined mesh: 49.3 ohm.",
+ "what_we_concluded": "3-D and 2-D agree to ~2% once the gap is meshed properly, so the 2-D numbers with copper and mask (46.2 / 48.3 / 41.3 ohm) are trustworthy. Stitching vias beside the line change nothing measurable at 1.09 GHz (2 mm pitch is ~lambda/75; even the as-built sparse vias are far below lambda/20 = 7 mm).",
+ "images": [
+  "out_em/em_line_z0.png",
+  "out_em/em_convergence.png",
+  "out_em/geom_line_gcpw_fence_r0.03.png"
+ ],
+ "numbers": {
+  "Z0_gcpw_3D": 49.28474538891027,
+  "Z0_gcpw_fence_3D": 48.74794994817197,
+  "Z0_ms038_3D": 50.19578014465042,
+  "Z0_gcpw_fine": 49.28983840030707
+ }
+}

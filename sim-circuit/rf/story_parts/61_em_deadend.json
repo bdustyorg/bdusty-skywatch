@@ -1,0 +1,8 @@
+{
+ "title": "Dead ends in the EM setup: thick-copper MSL ports and an under-meshed gap",
+ "what_we_ran": "First line runs used 35 um copper boxes with the stock MSL port, then a smoothing routine that left only 1-2 cells across the 0.2 mm gap.",
+ "what_we_saw": "Thick copper: 80 ohm (the port current probe is a line at z=h and misses the current on the strip top). Coarse gap: Z0 50.0 ohm but eps_eff 3.56 vs 3.18 expected; our own grading routine then over-refined to 387 lines. ",
+ "what_we_concluded": "Use zero-thickness copper for port-based Z0 extraction and take the thickness/mask correction from the 2-D solver; mesh the gap with an edge-aligned uniform core (0.02 mm = gap/10) and CSXCAD SmoothMeshLines outside. A right Z0 with a wrong eps_eff was the tell.",
+ "images": [],
+ "numbers": {}
+}

@@ -1,0 +1,5 @@
+# Exceptions to the built-in patterns of tools/privacy_check.py, one per line:
+# path-glob<TAB>regex<TAB>reason
+# The regex is searched in the offending line. Denylist hits cannot be allowed here.
+sim-circuit/rf/out_*/*.csv	^[A-Za-z0-9 :()"+\-.,_]*$	RF simulation result tables (frequency, gain, noise figure, S-parameters); rows of numbers and part labels only
+sim-circuit/rf/out_em/*.json	^[\[{][A-Za-z0-9_"{}\[\]:,.+\- ]*[\]}]\s*$	openEMS post-processed results: numeric arrays (frequency, S-parameters, impedance); no paths or addresses

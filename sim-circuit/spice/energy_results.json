@@ -1,0 +1,807 @@
+{
+ "assumptions": {
+  "lat": 40.0,
+  "alt_km": 1.9,
+  "rho": 0.8,
+  "horizon_deg": 10.0,
+  "I_AC_mA": 25.0,
+  "cell_Wh_usable_minus20": 2.1528
+ },
+ "clear_day_psh_on_panel": 5.695621586724181,
+ "clear_day_harvest_Wh": 9.541860626237977,
+ "poor_day_harvest_Wh": 0.6458158947522781,
+ "storm_day_harvest_Wh": 0.0,
+ "storm_day_panel_Wh": 0.5213984763708475,
+ "storm_day_harvest_Wh_IAC_0mA": 0.48490058302488814,
+ "poor_day_harvest_Wh_IAC_0mA": 1.713778573982264,
+ "storm_day_harvest_Wh_IAC_5mA": 0.25720601249826736,
+ "poor_day_harvest_Wh_IAC_5mA": 1.4755966722268612,
+ "storm_day_harvest_Wh_IAC_15mA": 0.0,
+ "poor_day_harvest_Wh_IAC_15mA": 1.029196672226861,
+ "storm_day_harvest_Wh_IAC_25mA": 0.0,
+ "poor_day_harvest_Wh_IAC_25mA": 0.6458158947522781,
+ "autonomy": {
+  "1 cell | 6 mW | no GNSS | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "no GNSS",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.14400000000000002,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 14.95
+  },
+  "1 cell | 6 mW | 4 fixes/day x 30 s | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.14780000000000001,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 14.565629228687415
+  },
+  "1 cell | 6 mW | 4 fixes/day x 30 s | + LDO for RAK (P1) | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.16460000000000002,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 13.07897934386391
+  },
+  "1 cell | 6 mW | 4 fixes/day x 30 s | forced PWM (MODE high) | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.7478000000000001,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 2.878844610858518
+  },
+  "1 cell | 6 mW | 4 fixes/day x 60 s | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 60 s",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.1516,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 14.200527704485488
+  },
+  "1 cell | 6 mW | hourly x 60 s | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.18960000000000002,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 11.354430379746834
+  },
+  "1 cell | 6 mW | hourly x 60 s | + LDO for RAK (P1) | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.20640000000000003,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 10.430232558139533
+  },
+  "1 cell | 6 mW | hourly x 60 s | forced PWM (MODE high) | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.7896000000000001,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 2.72644376899696
+  },
+  "1 cell | 8 mW | no GNSS | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "no GNSS",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.192,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 11.2125
+  },
+  "1 cell | 8 mW | 4 fixes/day x 30 s | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.1958,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 10.994892747701737
+  },
+  "1 cell | 8 mW | 4 fixes/day x 30 s | + LDO for RAK (P1) | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.2126,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 10.126058325493885
+  },
+  "1 cell | 8 mW | 4 fixes/day x 30 s | forced PWM (MODE high) | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.7958000000000001,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 2.705202312138728
+  },
+  "1 cell | 8 mW | 4 fixes/day x 60 s | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 60 s",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.1996,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 10.785571142284569
+  },
+  "1 cell | 8 mW | hourly x 60 s | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.2376,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 9.06060606060606
+  },
+  "1 cell | 8 mW | hourly x 60 s | + LDO for RAK (P1) | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.2544,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 8.462264150943396
+  },
+  "1 cell | 8 mW | hourly x 60 s | forced PWM (MODE high) | -20C (typ LTO data, 80 %)": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.8376000000000001,
+   "usable_Wh": 2.1528,
+   "autonomy_days": 2.570200573065902
+  },
+  "2 cell | 6 mW | no GNSS | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "no GNSS",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.14400000000000002,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 29.9
+  },
+  "2 cell | 6 mW | 4 fixes/day x 30 s | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.14780000000000001,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 29.13125845737483
+  },
+  "2 cell | 6 mW | 4 fixes/day x 30 s | + LDO for RAK (P1) | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.16460000000000002,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 26.15795868772782
+  },
+  "2 cell | 6 mW | 4 fixes/day x 30 s | forced PWM (MODE high) | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.7478000000000001,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 5.757689221717036
+  },
+  "2 cell | 6 mW | 4 fixes/day x 60 s | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 60 s",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.1516,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 28.401055408970976
+  },
+  "2 cell | 6 mW | hourly x 60 s | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.18960000000000002,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 22.708860759493668
+  },
+  "2 cell | 6 mW | hourly x 60 s | + LDO for RAK (P1) | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.20640000000000003,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 20.860465116279066
+  },
+  "2 cell | 6 mW | hourly x 60 s | forced PWM (MODE high) | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.7896000000000001,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 5.45288753799392
+  },
+  "2 cell | 8 mW | no GNSS | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "no GNSS",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.192,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 22.425
+  },
+  "2 cell | 8 mW | 4 fixes/day x 30 s | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.1958,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 21.989785495403474
+  },
+  "2 cell | 8 mW | 4 fixes/day x 30 s | + LDO for RAK (P1) | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.2126,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 20.25211665098777
+  },
+  "2 cell | 8 mW | 4 fixes/day x 30 s | forced PWM (MODE high) | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.7958000000000001,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 5.410404624277456
+  },
+  "2 cell | 8 mW | 4 fixes/day x 60 s | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 60 s",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.1996,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 21.571142284569138
+  },
+  "2 cell | 8 mW | hourly x 60 s | as built | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "as built",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.2376,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 18.12121212121212
+  },
+  "2 cell | 8 mW | hourly x 60 s | + LDO for RAK (P1) | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.2544,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 16.92452830188679
+  },
+  "2 cell | 8 mW | hourly x 60 s | forced PWM (MODE high) | -20C (typ LTO data, 80 %)": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "-20C (typ LTO data, 80 %)",
+   "Wh_per_day": 0.8376000000000001,
+   "usable_Wh": 4.3056,
+   "autonomy_days": 5.140401146131804
+  },
+  "1 cell | 6 mW | no GNSS | as built | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "no GNSS",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.14400000000000002,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 11.212499999999997
+  },
+  "1 cell | 6 mW | 4 fixes/day x 30 s | as built | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.14780000000000001,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 10.92422192151556
+  },
+  "1 cell | 6 mW | 4 fixes/day x 30 s | + LDO for RAK (P1) | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.16460000000000002,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 9.809234507897932
+  },
+  "1 cell | 6 mW | 4 fixes/day x 30 s | forced PWM (MODE high) | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.7478000000000001,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 2.159133458143888
+  },
+  "1 cell | 6 mW | 4 fixes/day x 60 s | as built | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 60 s",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.1516,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 10.650395778364114
+  },
+  "1 cell | 6 mW | hourly x 60 s | as built | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.18960000000000002,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 8.515822784810124
+  },
+  "1 cell | 6 mW | hourly x 60 s | + LDO for RAK (P1) | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.20640000000000003,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 7.822674418604649
+  },
+  "1 cell | 6 mW | hourly x 60 s | forced PWM (MODE high) | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "6 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.7896000000000001,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 2.04483282674772
+  },
+  "1 cell | 8 mW | no GNSS | as built | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "no GNSS",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.192,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 8.409374999999999
+  },
+  "1 cell | 8 mW | 4 fixes/day x 30 s | as built | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.1958,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 8.246169560776302
+  },
+  "1 cell | 8 mW | 4 fixes/day x 30 s | + LDO for RAK (P1) | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.2126,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 7.594543744120412
+  },
+  "1 cell | 8 mW | 4 fixes/day x 30 s | forced PWM (MODE high) | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.7958000000000001,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 2.028901734104046
+  },
+  "1 cell | 8 mW | 4 fixes/day x 60 s | as built | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 60 s",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.1996,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 8.089178356713425
+  },
+  "1 cell | 8 mW | hourly x 60 s | as built | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.2376,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 6.795454545454544
+  },
+  "1 cell | 8 mW | hourly x 60 s | + LDO for RAK (P1) | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.2544,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 6.346698113207546
+  },
+  "1 cell | 8 mW | hourly x 60 s | forced PWM (MODE high) | DESIGN.md 60 % derating": {
+   "cells": 1,
+   "load": "8 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.8376000000000001,
+   "usable_Wh": 1.6145999999999998,
+   "autonomy_days": 1.9276504297994264
+  },
+  "2 cell | 6 mW | no GNSS | as built | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "no GNSS",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.14400000000000002,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 22.424999999999994
+  },
+  "2 cell | 6 mW | 4 fixes/day x 30 s | as built | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.14780000000000001,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 21.84844384303112
+  },
+  "2 cell | 6 mW | 4 fixes/day x 30 s | + LDO for RAK (P1) | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.16460000000000002,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 19.618469015795863
+  },
+  "2 cell | 6 mW | 4 fixes/day x 30 s | forced PWM (MODE high) | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.7478000000000001,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 4.318266916287776
+  },
+  "2 cell | 6 mW | 4 fixes/day x 60 s | as built | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "4 fixes/day x 60 s",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.1516,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 21.300791556728228
+  },
+  "2 cell | 6 mW | hourly x 60 s | as built | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.18960000000000002,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 17.03164556962025
+  },
+  "2 cell | 6 mW | hourly x 60 s | + LDO for RAK (P1) | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.20640000000000003,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 15.645348837209298
+  },
+  "2 cell | 6 mW | hourly x 60 s | forced PWM (MODE high) | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "6 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.7896000000000001,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 4.08966565349544
+  },
+  "2 cell | 8 mW | no GNSS | as built | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "no GNSS",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.192,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 16.818749999999998
+  },
+  "2 cell | 8 mW | 4 fixes/day x 30 s | as built | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.1958,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 16.492339121552604
+  },
+  "2 cell | 8 mW | 4 fixes/day x 30 s | + LDO for RAK (P1) | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.2126,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 15.189087488240824
+  },
+  "2 cell | 8 mW | 4 fixes/day x 30 s | forced PWM (MODE high) | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 30 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.7958000000000001,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 4.057803468208092
+  },
+  "2 cell | 8 mW | 4 fixes/day x 60 s | as built | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "4 fixes/day x 60 s",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.1996,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 16.17835671342685
+  },
+  "2 cell | 8 mW | hourly x 60 s | as built | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "as built",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.2376,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 13.590909090909088
+  },
+  "2 cell | 8 mW | hourly x 60 s | + LDO for RAK (P1) | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "+ LDO for RAK (P1)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.2544,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 12.693396226415093
+  },
+  "2 cell | 8 mW | hourly x 60 s | forced PWM (MODE high) | DESIGN.md 60 % derating": {
+   "cells": 2,
+   "load": "8 mW",
+   "gnss": "hourly x 60 s",
+   "extra": "forced PWM (MODE high)",
+   "cold": "DESIGN.md 60 % derating",
+   "Wh_per_day": 0.8376000000000001,
+   "usable_Wh": 3.2291999999999996,
+   "autonomy_days": 3.8553008595988527
+  }
+ },
+ "weeks": {
+  "clear | 1 cell | 8 mW + 4 fixes/day x 30 s": {
+   "min_soc": 0.9317865105908589,
+   "end_soc": 0.9658932552954295,
+   "hours_dead": 0,
+   "harvest_Wh": 66.79391391957328,
+   "load_Wh": 1.3706
+  },
+  "clear | 1 cell | 8 mW + hourly x 60 s": {
+   "min_soc": 0.9172240802675584,
+   "end_soc": 0.9586120401337792,
+   "hours_dead": 0,
+   "harvest_Wh": 66.79391391957328,
+   "load_Wh": 1.6632000000000002
+  },
+  "clear | 2 cell | 8 mW + 4 fixes/day x 30 s": {
+   "min_soc": 0.9658932552954295,
+   "end_soc": 0.9829466276477148,
+   "hours_dead": 0,
+   "harvest_Wh": 66.79391391957328,
+   "load_Wh": 1.3706
+  },
+  "clear | 2 cell | 8 mW + hourly x 60 s": {
+   "min_soc": 0.9586120401337792,
+   "end_soc": 0.9793060200668896,
+   "hours_dead": 0,
+   "harvest_Wh": 66.79391391957328,
+   "load_Wh": 1.6632000000000002
+  },
+  "poor | 1 cell | 8 mW + 4 fixes/day x 30 s": {
+   "min_soc": 0.9317865105908589,
+   "end_soc": 0.9658932552954295,
+   "hours_dead": 0,
+   "harvest_Wh": 4.514651003220457,
+   "load_Wh": 1.3706
+  },
+  "poor | 1 cell | 8 mW + hourly x 60 s": {
+   "min_soc": 0.9172240802675584,
+   "end_soc": 0.9586120401337792,
+   "hours_dead": 0,
+   "harvest_Wh": 4.514651003220457,
+   "load_Wh": 1.6632000000000002
+  },
+  "poor | 2 cell | 8 mW + 4 fixes/day x 30 s": {
+   "min_soc": 0.9658932552954295,
+   "end_soc": 0.9829466276477148,
+   "hours_dead": 0,
+   "harvest_Wh": 4.514651003220457,
+   "load_Wh": 1.3706
+  },
+  "poor | 2 cell | 8 mW + hourly x 60 s": {
+   "min_soc": 0.9586120401337792,
+   "end_soc": 0.9793060200668896,
+   "hours_dead": 0,
+   "harvest_Wh": 4.514651003220457,
+   "load_Wh": 1.6632000000000002
+  },
+  "storm | 1 cell | 8 mW + 4 fixes/day x 30 s": {
+   "min_soc": 0.3633407655146823,
+   "end_soc": 0.3633407655146823,
+   "hours_dead": 0,
+   "harvest_Wh": 0.0,
+   "load_Wh": 1.3706
+  },
+  "storm | 1 cell | 8 mW + hourly x 60 s": {
+   "min_soc": 0.22742474916387806,
+   "end_soc": 0.22742474916387806,
+   "hours_dead": 0,
+   "harvest_Wh": 0.0,
+   "load_Wh": 1.6632000000000002
+  },
+  "storm | 2 cell | 8 mW + 4 fixes/day x 30 s": {
+   "min_soc": 0.6816703827573418,
+   "end_soc": 0.6816703827573418,
+   "hours_dead": 0,
+   "harvest_Wh": 0.0,
+   "load_Wh": 1.3706
+  },
+  "storm | 2 cell | 8 mW + hourly x 60 s": {
+   "min_soc": 0.6137123745819391,
+   "end_soc": 0.6137123745819391,
+   "hours_dead": 0,
+   "harvest_Wh": 0.0,
+   "load_Wh": 1.6632000000000002
+  },
+  "mixed | 1 cell | 8 mW + 4 fixes/day x 30 s": {
+   "min_soc": 0.5679812337421069,
+   "end_soc": 0.7961260219317506,
+   "hours_dead": 0,
+   "harvest_Wh": 19.73371092452066,
+   "load_Wh": 1.3706
+  },
+  "mixed | 1 cell | 8 mW + hourly x 60 s": {
+   "min_soc": 0.475752508361203,
+   "end_soc": 0.6917619379480963,
+   "hours_dead": 0,
+   "harvest_Wh": 19.73371092452066,
+   "load_Wh": 1.6632000000000002
+  },
+  "mixed | 2 cell | 8 mW + 4 fixes/day x 30 s": {
+   "min_soc": 0.7839906168710534,
+   "end_soc": 0.8980630109658753,
+   "hours_dead": 0,
+   "harvest_Wh": 19.73371092452066,
+   "load_Wh": 1.3706
+  },
+  "mixed | 2 cell | 8 mW + hourly x 60 s": {
+   "min_soc": 0.7378762541806014,
+   "end_soc": 0.8458809689740482,
+   "hours_dead": 0,
+   "harvest_Wh": 19.73371092452066,
+   "load_Wh": 1.6632000000000002
+  },
+  "dark_fortnight | 1 cell | 8 mW + 4 fixes/day x 30 s": {
+   "min_soc": 0.0,
+   "end_soc": 0.0,
+   "hours_dead": 73,
+   "harvest_Wh": 0.0,
+   "load_Wh": 2.7412
+  },
+  "dark_fortnight | 1 cell | 8 mW + hourly x 60 s": {
+   "min_soc": 0.0,
+   "end_soc": 0.0,
+   "hours_dead": 119,
+   "harvest_Wh": 0.0,
+   "load_Wh": 3.3264000000000005
+  },
+  "dark_fortnight | 2 cell | 8 mW + 4 fixes/day x 30 s": {
+   "min_soc": 0.3633407655146837,
+   "end_soc": 0.3633407655146837,
+   "hours_dead": 0,
+   "harvest_Wh": 0.0,
+   "load_Wh": 2.7412
+  },
+  "dark_fortnight | 2 cell | 8 mW + hourly x 60 s": {
+   "min_soc": 0.22742474916387806,
+   "end_soc": 0.22742474916387806,
+   "hours_dead": 0,
+   "harvest_Wh": 0.0,
+   "load_Wh": 3.3264000000000005
+  }
+ }
+}

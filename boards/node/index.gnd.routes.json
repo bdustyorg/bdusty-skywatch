@@ -1,0 +1,3180 @@
+[
+ {
+  "connection": ".U1 > .pin4",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -77.63,
+    "y": -0.9749999999999996,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -77.63,
+    "y": -1.455,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -77.63,
+    "y": -1.4549999999999996,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -77.63,
+    "y": -1.4549999999999996,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -77.63,
+    "y": -1.4549999999999996,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U2 > .pin4",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 77.63,
+    "y": 0.975,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 77.63,
+    "y": 1.455,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 77.63,
+    "y": 1.455,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 77.63,
+    "y": 1.455,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C201 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 84.49,
+    "y": 3.2,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 83.92,
+    "y": 3.2,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 83.92,
+    "y": 3.2,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 83.92,
+    "y": 3.2,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".R33 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -8.6,
+    "y": 6.51,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -8.6,
+    "y": 7.08,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -8.6,
+    "y": 7.079999999999999,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -8.6,
+    "y": 7.079999999999999,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -8.6,
+    "y": 7.079999999999999,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".R41 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 36.6,
+    "y": -6.49,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 36.6,
+    "y": -5.92,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 36.6,
+    "y": -5.920000000000001,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 36.6,
+    "y": -5.920000000000001,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 36.6,
+    "y": -5.920000000000001,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C45 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 39.4,
+    "y": -6.49,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 39.4,
+    "y": -5.920000000000001,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 39.4,
+    "y": -5.920000000000001,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 39.4,
+    "y": -5.920000000000001,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C107 > .pin1",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -73.9,
+    "y": -3.8099999999999996,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -73.9,
+    "y": -4.38,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -73.9,
+    "y": -4.38,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -73.9,
+    "y": -4.38,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".R22 > .pin1",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -50.51,
+    "y": 1,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -50.51,
+    "y": 1.6686884283091665,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -50.51,
+    "y": 1.6686884283091665,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -50.51,
+    "y": 1.6686884283091665,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".R27 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -43.29,
+    "y": -1.8,
+    "width": 0.15,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -42.72,
+    "y": -1.8,
+    "width": 0.15,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -42.72,
+    "y": -1.8,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -42.72,
+    "y": -1.8,
+    "width": 0.15,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".R28 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -23.51,
+    "y": 12.6,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -24.08,
+    "y": 12.6,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -24.080000000000002,
+    "y": 12.6,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -24.080000000000002,
+    "y": 12.6,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -24.080000000000002,
+    "y": 12.6,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".R35 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -11.09,
+    "y": 3.6,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -10.52,
+    "y": 3.6,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -10.52,
+    "y": 3.6,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -10.52,
+    "y": 3.6,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".R2 > .pin1",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 14.75,
+    "y": -10.209999999999999,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 14.75,
+    "y": -10.78,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 14.75,
+    "y": -10.78,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 14.75,
+    "y": -10.78,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C2 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 16.74,
+    "y": -9.6,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 16.169999999999998,
+    "y": -9.6,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 16.169999999999998,
+    "y": -9.6,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 16.169999999999998,
+    "y": -9.6,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".R12 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 43.49,
+    "y": 6.5,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 43.96283412215839,
+    "y": 6.972834122158386,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 43.96283412215839,
+    "y": 6.972834122158386,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 43.96283412215839,
+    "y": 6.972834122158386,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C15 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 43,
+    "y": 3.51,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 43,
+    "y": 4.08,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 43,
+    "y": 4.08,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 43,
+    "y": 4.08,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C42 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 56.41,
+    "y": -13.600000000000001,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 56.98,
+    "y": -13.600000000000001,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 56.98,
+    "y": -13.600000000000001,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 56.98,
+    "y": -13.600000000000001,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C14 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 60.51,
+    "y": -3.5,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 61.08,
+    "y": -3.5,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 61.08,
+    "y": -3.5,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 61.08,
+    "y": -3.5,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C204 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 73.9,
+    "y": 3.8099999999999996,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 74.47910116613244,
+    "y": 4.144344214154583,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 74.47910116613244,
+    "y": 4.144344214154583,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 74.47910116613244,
+    "y": 4.144344214154583,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C207 > .pin1",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 73.9,
+    "y": -3.8099999999999996,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 73.9,
+    "y": -4.38,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 73.9,
+    "y": -4.38,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 73.9,
+    "y": -4.38,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".R24 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -48.09,
+    "y": -1.8,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -48.09,
+    "y": -2.42,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -48.09,
+    "y": -2.42,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -48.09,
+    "y": -2.42,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C23 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -45.690000000000005,
+    "y": -0.4,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -45.02131157169084,
+    "y": -0.4,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -45.02131157169084,
+    "y": -0.4,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -45.02131157169084,
+    "y": -0.4,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C11 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 22.2,
+    "y": 1.91,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 21.55409657735553,
+    "y": 1.736930699513916,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 21.55409657735553,
+    "y": 1.736930699513916,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 21.55409657735553,
+    "y": 1.736930699513916,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C33 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 22.2,
+    "y": -1.99,
+    "width": 0.175,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 21.58,
+    "y": -1.99,
+    "width": 0.175,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 21.58,
+    "y": -1.99,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 21.58,
+    "y": -1.99,
+    "width": 0.175,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C44 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 42.51,
+    "y": -13.2,
+    "width": 0.15,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 42.51,
+    "y": -13.82,
+    "width": 0.15,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 42.51,
+    "y": -13.82,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 42.51,
+    "y": -13.82,
+    "width": 0.15,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C41 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 54.41,
+    "y": -13.600000000000001,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 54.882834122158386,
+    "y": -13.127165877841616,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 54.882834122158386,
+    "y": -13.127165877841616,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 54.882834122158386,
+    "y": -13.127165877841616,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".Q7 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -10,
+    "y": 6.95,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -10,
+    "y": 7.575,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -10,
+    "y": 7.575,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -10,
+    "y": 7.575,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".Q9 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 35,
+    "y": -5.35,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 35,
+    "y": -4.725,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 35,
+    "y": -4.725,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 35,
+    "y": -4.725,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".Q3 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -40.9,
+    "y": 7.45,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -41.63295455744895,
+    "y": 7.026828488953086,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -41.63295455744895,
+    "y": 7.026828488953086,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -41.63295455744895,
+    "y": 7.026828488953086,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U5 > .TERM_EN",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -45.75,
+    "y": 1.3400000000000003,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -45.75,
+    "y": 1.34,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -45.75,
+    "y": 0.7100000000000002,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -45.75,
+    "y": 0.7100000000000002,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -45.75,
+    "y": 0.7100000000000002,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U7 > .GND1",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 42.089999999999996,
+    "y": -2.5999999999999996,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 42.089999999999996,
+    "y": -1.950000000000007,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 42.089999999999996,
+    "y": -1.9499999999999995,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 42.089999999999996,
+    "y": -1.9499999999999995,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 42.089999999999996,
+    "y": -1.9499999999999995,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U7 > .GND2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 51.71,
+    "y": -11.4,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 51.71,
+    "y": -12.05,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 51.71,
+    "y": -12.05,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 51.71,
+    "y": -12.05,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".MK1 > .GND1",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -85.850011,
+    "y": 0.76751815,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -86.52451815,
+    "y": 0.76751815,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -86.525,
+    "y": 0.768,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -86.52501659999999,
+    "y": 0.76751815,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -86.52501659999999,
+    "y": 0.76751815,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -86.52501659999999,
+    "y": 0.76751815,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".MK2 > .GND1",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 84.149989,
+    "y": 0.76751815,
+    "width": 0.175,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 83.47548185,
+    "y": 0.76751815,
+    "width": 0.175,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 83.475,
+    "y": 0.768,
+    "width": 0.175,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 83.47498340000001,
+    "y": 0.76751815,
+    "width": 0.175,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 83.47498340000001,
+    "y": 0.76751815,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 83.47498340000001,
+    "y": 0.76751815,
+    "width": 0.175,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C43 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 45.425000000000004,
+    "y": -13.2,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 46.125,
+    "y": -13.2,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 46.125,
+    "y": -13.2,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 46.125,
+    "y": -13.2,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C1 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 16.425,
+    "y": -11,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 15.725000000000001,
+    "y": -11,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 15.725000000000001,
+    "y": -11,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 15.725000000000001,
+    "y": -11,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C30 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -6,
+    "y": 4.125,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -5.129012882581289,
+    "y": 4.125,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -5.129012882581289,
+    "y": 4.125,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -5.129012882581289,
+    "y": 4.125,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C12 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 50,
+    "y": 3.825,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 50,
+    "y": 4.525,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 50,
+    "y": 4.525,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 50,
+    "y": 4.525,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C206 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 76.72500000000001,
+    "y": 5.2,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 77.425,
+    "y": 5.2,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 77.42500000000001,
+    "y": 5.2,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 77.42500000000001,
+    "y": 5.2,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 77.42500000000001,
+    "y": 5.2,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U4 > .GND",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 47.1,
+    "y": 3,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 47.821481597864214,
+    "y": 2.5834524052577343,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 47.821481597864214,
+    "y": 2.5834524052577343,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 47.821481597864214,
+    "y": 2.5834524052577343,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C20 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -41.5875,
+    "y": 9.9,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -41.587,
+    "y": 9.9,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -40.775,
+    "y": 9.9,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -40.775,
+    "y": 9.9,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -40.775,
+    "y": 9.9,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C21 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -41.5875,
+    "y": 11.9,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -41.587,
+    "y": 11.9,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -40.775,
+    "y": 11.9,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -40.775,
+    "y": 11.9,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -40.775,
+    "y": 11.9,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C27 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -27.6,
+    "y": 4.6875,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -27.6,
+    "y": 4.688,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -27.6,
+    "y": 3.875,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -27.6,
+    "y": 3.875,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -27.6,
+    "y": 3.875,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C28 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -25.6,
+    "y": 4.6875,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -25.6,
+    "y": 4.688,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -25.6,
+    "y": 3.875,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -25.6,
+    "y": 3.875,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -25.6,
+    "y": 3.875,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".J4 > .GND2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 5.275022,
+    "y": 12.87488475,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 5.27488475,
+    "y": 12.87488475,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 4.4500167,
+    "y": 12.87488475,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 4.4500167,
+    "y": 12.87488475,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 4.4500167,
+    "y": 12.87488475,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".J4 > .GND1",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 8.224978,
+    "y": 12.87488475,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 8.22511525,
+    "y": 12.87488475,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 9.049983300000001,
+    "y": 12.87488475,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 9.049983300000001,
+    "y": 12.87488475,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 9.049983300000001,
+    "y": 12.87488475,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C3 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 23.0625,
+    "y": -10.3,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 23.063,
+    "y": -10.3,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 23.925,
+    "y": -10.3,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 23.925,
+    "y": -10.3,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 23.925,
+    "y": -10.3,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".J5 > .GND",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 39.08,
+    "y": -10,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 39.08,
+    "y": -11.05,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 39.08,
+    "y": -11.05,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 39.08,
+    "y": -11.05,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".J6 > .GND",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 39.08,
+    "y": 10,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 39.08,
+    "y": 8.95,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 39.08,
+    "y": 8.95,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 39.08,
+    "y": 8.95,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".J1 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -60,
+    "y": 9.5,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -60,
+    "y": 8.399999999999999,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -60,
+    "y": 8.399999999999999,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -60,
+    "y": 8.399999999999999,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".J2 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -13.5,
+    "y": 10.5,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -12.399999999999999,
+    "y": 10.5,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -12.399999999999999,
+    "y": 10.5,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -12.399999999999999,
+    "y": 10.5,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".M1 > .GND28",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 19.65,
+    "y": -0.5,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 18.45,
+    "y": -0.5,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 18.45,
+    "y": -0.5,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 18.45,
+    "y": -0.5,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".M1 > .GND11",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 7.75,
+    "y": 7.4,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 7.435363937192318,
+    "y": 6.225762227708298,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 7.435363937192318,
+    "y": 6.225762227708298,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 7.435363937192318,
+    "y": 6.225762227708298,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U5 > .EP",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -46,
+    "y": 3,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -44.75322330470336,
+    "y": 4.246776695296637,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -44.75322330470336,
+    "y": 4.246776695296637,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -44.75322330470336,
+    "y": 4.246776695296637,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U6 > .AGND",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -7.90004265,
+    "y": 0,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -8.7,
+    "y": 0,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -8.7,
+    "y": 0,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -8.7,
+    "y": 0,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".R31 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -10.49,
+    "y": -3,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -10.999949727381349,
+    "y": -2.4900502726186513,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -10.999949727381349,
+    "y": -2.46153244720161,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -10.999949727381349,
+    "y": 3.1200502726186508,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -10.52,
+    "y": 3.6,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -10.52,
+    "y": 3.6,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -10.52,
+    "y": 3.6,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".J7 > .GND2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 63.424884750000004,
+    "y": -10.725022000000001,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 63.424884750000004,
+    "y": -5.844884750000006,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 61.08,
+    "y": -3.5,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 61.08,
+    "y": -3.5,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 61.08,
+    "y": -3.5,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".J7 > .GND1",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 63.424884750000004,
+    "y": -13.674978000000001,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 63.424884750000004,
+    "y": -5.844884750000006,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 61.08,
+    "y": -3.5,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 61.08,
+    "y": -3.5,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 61.08,
+    "y": -3.5,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".R29 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -22.49,
+    "y": -8.4,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -22.49,
+    "y": 0.764999999999997,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -25.6,
+    "y": 3.875,
+    "width": 0.2,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -25.6,
+    "y": 3.875,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -25.6,
+    "y": 3.875,
+    "width": 0.2,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".M1 > .GND17",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 6.75,
+    "y": -7.4,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 7.064636062807682,
+    "y": -6.225762227708298,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 7.064636062807682,
+    "y": -6.225762227708298,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 7.064636062807682,
+    "y": -6.225762227708298,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".M1 > .GND18",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 7.75,
+    "y": -7.4,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 8.064636062807683,
+    "y": -6.225762227708298,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 8.064636062807683,
+    "y": -6.225762227708298,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 8.064636062807683,
+    "y": -6.225762227708298,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".M1 > .GND23",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 16.75,
+    "y": -7.4,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 17.064636062807683,
+    "y": -6.225762227708298,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 17.064636062807683,
+    "y": -6.225762227708298,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 17.064636062807683,
+    "y": -6.225762227708298,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C4 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 8.66,
+    "y": 9.09,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 8.66,
+    "y": 9.75,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 8.66,
+    "y": 9.75,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 8.66,
+    "y": 9.75,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".MK1 > .GND2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -85.56012079999999,
+    "y": -0.16753205,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -86.30029506399372,
+    "y": 0.25980776056400984,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -86.30029506399372,
+    "y": 0.25980776056400984,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -86.30029506399372,
+    "y": 0.25980776056400984,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C101 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -85.51,
+    "y": 3.2,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -85.03716587784162,
+    "y": 3.6728341221583864,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -85.03716587784162,
+    "y": 3.6728341221583864,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -85.03716587784162,
+    "y": 3.6728341221583864,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C104 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -73.9,
+    "y": 3.8099999999999996,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -73.23131157169084,
+    "y": 3.8099999999999996,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -73.23131157169084,
+    "y": 3.8099999999999996,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -73.23131157169084,
+    "y": 3.8099999999999996,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C106 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -75.075,
+    "y": 5.2,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -74.2040128825813,
+    "y": 5.2,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -74.2040128825813,
+    "y": 5.2,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -74.2040128825813,
+    "y": 5.2,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".MK2 > .GND2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 84.43987920000001,
+    "y": -0.16753205,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 84.86721901056401,
+    "y": 0.5726422139937244,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 84.86721901056401,
+    "y": 0.5726422139937244,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 84.86721901056401,
+    "y": 0.5726422139937244,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C10 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 22.2,
+    "y": 4.01,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 22.868688428309166,
+    "y": 4.01,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 22.868688428309166,
+    "y": 4.01,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 22.868688428309166,
+    "y": 4.01,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".R15 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 54.5,
+    "y": 3.51,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 55.079101166132425,
+    "y": 3.844344214154583,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 55.079101166132425,
+    "y": 3.844344214154583,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 55.079101166132425,
+    "y": 3.844344214154583,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C13 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 56.5,
+    "y": 3.825,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 57.370987117418714,
+    "y": 3.825,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 57.370987117418714,
+    "y": 3.825,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 57.370987117418714,
+    "y": 3.825,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U3 > .GND",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 60,
+    "y": -6.79995,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 60.14016283134876,
+    "y": -6.27685519207372,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 60.14016283134876,
+    "y": -6.27685519207372,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 60.14016283134876,
+    "y": -6.27685519207372,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U3 > .ADD0",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 60.5,
+    "y": -5.20005,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 61.04154759474226,
+    "y": -5.20005,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 61.04154759474226,
+    "y": -5.20005,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 61.04154759474226,
+    "y": -5.20005,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".J3 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -13.5,
+    "y": -10.5,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -12.118629150101524,
+    "y": -10.5,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -12.118629150101524,
+    "y": -10.5,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -12.118629150101524,
+    "y": -10.5,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C22 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -50.11,
+    "y": 4,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -50.75590342264447,
+    "y": 4.173069300486084,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -50.75590342264447,
+    "y": 4.173069300486084,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -50.75590342264447,
+    "y": 4.173069300486084,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U5 > .GND",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -44.34,
+    "y": 3.2499999999999996,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -43.75226411068622,
+    "y": 3.092516643095583,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -43.75226411068622,
+    "y": 3.092516643095583,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -43.75226411068622,
+    "y": 3.092516643095583,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C24 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -41.29,
+    "y": 3.6,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -40.62131157169083,
+    "y": 3.6,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -40.62131157169083,
+    "y": 3.6,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -40.62131157169083,
+    "y": 3.6,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".R36 > .pin1",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -11.01,
+    "y": 1.8,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -10.537165877841614,
+    "y": 2.272834122158386,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -10.537165877841614,
+    "y": 2.272834122158386,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -10.537165877841614,
+    "y": 2.272834122158386,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U6 > .GND",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -6.44995665,
+    "y": 0,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -5.532874780960089,
+    "y": 0.0,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -5.532874780960089,
+    "y": 0.0,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -5.532874780960089,
+    "y": 0.0,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C31 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -6,
+    "y": -4.125,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -5.245703029946417,
+    "y": -3.6895064412906446,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -5.245703029946417,
+    "y": -3.6895064412906446,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -5.245703029946417,
+    "y": -3.6895064412906446,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C32 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -4.3,
+    "y": -4.125,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -3.5457030299464165,
+    "y": -3.6895064412906446,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -3.5457030299464165,
+    "y": -3.6895064412906446,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -3.5457030299464165,
+    "y": -3.6895064412906446,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U9 > .GND",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -0.5000000000000001,
+    "y": 1.5000000000000002,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -1.2214815978642137,
+    "y": 1.9165475947422652,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -1.2214815978642137,
+    "y": 1.9165475947422652,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -1.2214815978642137,
+    "y": 1.9165475947422652,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C34 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": -1.9499999999999997,
+    "y": 0.99,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": -2.5291011661324276,
+    "y": 1.3243442141545831,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": -2.5291011661324276,
+    "y": 1.3243442141545831,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": -2.5291011661324276,
+    "y": 1.3243442141545831,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U7 > .GND3",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 51.71,
+    "y": -9.200000000000001,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 52.91169585477714,
+    "y": -9.200000000000001,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 52.91169585477714,
+    "y": -9.200000000000001,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 52.91169585477714,
+    "y": -9.200000000000001,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U8 > .GND1",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 56.45,
+    "y": -10.3,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 57.326498204307086,
+    "y": -10.3,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 57.326498204307086,
+    "y": -10.3,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 57.326498204307086,
+    "y": -10.3,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".U8 > .GND2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 56.45,
+    "y": -11.25,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 57.326498204307086,
+    "y": -11.25,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 57.326498204307086,
+    "y": -11.25,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 57.326498204307086,
+    "y": -11.25,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ },
+ {
+  "connection": ".C35 > .pin2",
+  "route": [
+   {
+    "route_type": "wire",
+    "x": 1.7000000000000002,
+    "y": 4.709999999999999,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "wire",
+    "x": 1.7000000000000002,
+    "y": 5.35,
+    "width": 0.25,
+    "layer": "top"
+   },
+   {
+    "route_type": "via",
+    "x": 1.7000000000000002,
+    "y": 5.35,
+    "from_layer": "top",
+    "to_layer": "inner1",
+    "via_diameter": 0.3,
+    "via_hole_diameter": 0.2
+   },
+   {
+    "route_type": "wire",
+    "x": 1.7000000000000002,
+    "y": 5.35,
+    "width": 0.25,
+    "layer": "inner1"
+   }
+  ]
+ }
+]

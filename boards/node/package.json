@@ -1,0 +1,8 @@
+{
+  "name": "skywatch-node",
+  "version": "0.1.0",
+  "private": true,
+  "description": "skywatch node board (tscircuit)",
+  "main": "index.circuit.tsx",
+  "devDependencies": { "tscircuit": "^0.0.3012", "typescript": "^5.0.0" }
+}

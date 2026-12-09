@@ -1,0 +1,8 @@
+{
+  "name": "skywatch-hub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "skywatch hub board (tscircuit)",
+  "main": "index.circuit.tsx",
+  "devDependencies": { "tscircuit": "^0.0.3012", "typescript": "^5.0.0" }
+}

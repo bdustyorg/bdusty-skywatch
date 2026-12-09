@@ -1,0 +1,73 @@
+body.simsdoc { display: block; height: auto; }
+body.simsdoc header { position: sticky; top: 0; z-index: 5; }
+a.tablink { background: var(--panel2); border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px; color: var(--text); text-decoration: none; }
+a.tablink:hover { border-color: var(--muted); }
+a.tablink.on { background: var(--accent); color: #111; border-color: var(--accent); }
+#sims { max-width: 1180px; margin: 0 auto; padding: 8px 20px 60px; line-height: 1.55; }
+#sims h1 { font-size: 26px; line-height: 1.2; margin: 26px 0 8px; text-wrap: balance; }
+#sims h2 { font-size: 19px; margin: 40px 0 10px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+#sims h2 small { font-size: 12px; color: var(--muted); font-weight: 400; }
+#sims h3 { font-size: 14px; margin: 22px 0 8px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.lede { font-size: 15px; max-width: 75ch; color: var(--text); }
+.tag { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: #111; font-size: 13px; font-weight: 700; }
+#pipeline { width: 100%; height: auto; margin: 14px 0 4px; }
+#pipeline text { fill: var(--text); font: 12px ui-sans-serif, system-ui, sans-serif; }
+#pipeline .sub { fill: var(--muted); font-size: 10.5px; }
+#pipeline rect { fill: var(--panel2); stroke: var(--line); }
+#pipeline rect.hl { stroke: var(--accent); }
+#pipeline path { stroke: var(--muted); fill: none; marker-end: url(#arr); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.card .k { color: var(--muted); font-size: 12px; }
+.card .v { font-size: 22px; font-weight: 650; font-variant-numeric: tabular-nums; margin: 4px 0 2px; }
+.card .v .from { color: var(--muted); font-weight: 400; font-size: 16px; text-decoration: line-through; margin-right: 6px; }
+.card .v .arrow { color: var(--muted); font-weight: 400; margin-right: 6px; }
+.card .n { font-size: 12px; color: var(--muted); }
+.card.good .v .to { color: var(--ok); }
+.card.cost .v .to { color: var(--warn); }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0 10px; }
+.chip { background: var(--panel2); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; cursor: pointer; font-size: 12px; }
+.chip.on { border-color: var(--accent); color: var(--accent); }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; }
+#decisions td, #decisions th { text-align: left; white-space: normal; vertical-align: top; padding: 6px 8px; }
+#decisions td:nth-child(1) { white-space: nowrap; }
+.verdict { display: inline-block; border-radius: 4px; padding: 1px 7px; font-size: 11px; font-weight: 600; }
+.verdict.accept { background: color-mix(in srgb, var(--ok) 22%, transparent); color: var(--ok); }
+.verdict.reject { background: color-mix(in srgb, var(--bad) 20%, transparent); color: var(--bad); }
+.verdict.optional, .verdict.firmware { background: color-mix(in srgb, var(--warn) 20%, transparent); color: var(--warn); }
+.study { border-top: 1px solid var(--line); margin-top: 36px; }
+.figrow { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 12px 0; }
+figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; min-width: 0; }
+figcaption { font-size: 12.5px; color: var(--muted); margin-bottom: 6px; }
+canvas.plot { width: 100%; height: 280px; display: block; }
+canvas.tall { height: 380px; }
+.imgfig img { width: 100%; border-radius: 6px; background: #fff; cursor: zoom-in; display: block; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 6px; font-size: 12px; }
+.legend span { cursor: pointer; user-select: none; display: inline-flex; align-items: center; gap: 5px; }
+.legend span i { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+.legend span.off { opacity: .35; }
+ol.story { list-style: none; padding: 0; margin: 0; counter-reset: st; }
+ol.story > li { position: relative; padding: 0 0 18px 34px; border-left: 2px solid var(--line); margin-left: 12px; }
+ol.story > li::before { counter-increment: st; content: counter(st); position: absolute; left: -13px; top: 0; width: 24px; height: 24px; border-radius: 50%; background: var(--panel2); border: 2px solid var(--accent); display: grid; place-items: center; font-size: 11px; font-weight: 700; }
+ol.story > li.dead::before { border-color: var(--bad); }
+ol.story h4 { margin: 2px 0 6px; font-size: 15px; }
+ol.story .deadtag { font-size: 10.5px; color: var(--bad); border: 1px solid var(--bad); border-radius: 4px; padding: 0 5px; margin-left: 6px; vertical-align: 2px; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.trio div { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 13px; }
+.trio b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 3px; }
+.trio div.concl { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }
+.thumbs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.thumbs img { height: 110px; border-radius: 6px; background: #fff; border: 1px solid var(--line); cursor: zoom-in; }
+.nums { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 8px; }
+.nums span { font-size: 11.5px; background: var(--panel2); border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; font-variant-numeric: tabular-nums; }
+#lightbox { position: fixed; inset: 0; background: rgba(0,0,0,.82); display: grid; place-items: center; z-index: 50; padding: 20px; cursor: zoom-out; }
+#lightbox[hidden] { display: none; }
+#lightbox img { max-width: 96vw; max-height: 86vh; background: #fff; border-radius: 6px; }
+#lightbox p { color: #ddd; margin: 8px 0 0; text-align: center; }
+pre { background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 10px; overflow-x: auto; font-size: 12px; }
+#sims a { color: var(--link); }
+.pending { color: var(--muted); font-style: italic; padding: 10px 0; }
+@media (max-width: 860px) {
+  .figrow, .trio { grid-template-columns: 1fr; }
+  #sims { padding: 8px 16px 40px; }
+}

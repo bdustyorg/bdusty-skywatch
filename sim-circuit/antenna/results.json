@@ -1,0 +1,137 @@
+{
+ "_notes": [
+  "LoRa gains are realized gains (mismatch included) at theta = 90 deg (horizon), mean over azimuth and 902/915/928 MHz, free space (ground reflection is in the link model's extra loss).",
+  "sim/engine.js uses 2*antDbi for node AND hub. Use node_gain_dbi for the node only; antDbi_equiv_if_hub_2dbi = (node + 2)/2 keeps the hub at the 2 dBi DESIGN.md assumes.",
+  "Metals are PEC; real whip/coax/rubber-duck losses (~0.5-1 dB [assumed]) are not in these numbers.",
+  "CANONICAL values are the top-level *_canonical keys. They use the lambda/45 (fine) mesh means for absolute LoRa gain and lambda/30 pairs for deltas.",
+  "Proposed state = pole top flush with the case top (install rule) + 50x50 mm GNSS plate + pre-tuned patch (runs L_final, L_poletop160_fine, g_full_best)."
+ ],
+ "lora_horizon_gain_dbi_canonical": {
+  "current": {
+   "mean_dbi": 2.29,
+   "worst_az_dbi": -2.68,
+   "worst_az_deg_from_east": 100,
+   "best_az_dbi": 4.26,
+   "source": "L_conv_fine"
+  },
+  "proposed": {
+   "mean_dbi": 2.0,
+   "worst_az_dbi": 0.55,
+   "worst_az_deg_from_east": 105,
+   "best_az_dbi": 2.88,
+   "source": "L_poletop160_fine"
+  },
+  "delta_db": {
+   "mean": "-0.3 (lambda/45) .. +0.36 (lambda/30, L_final vs L_base): within mesh error",
+   "worst_az": "+3.2 (lambda/45) .. +3.7 (lambda/30, L_final)"
+  },
+  "for_web_sim": "node antenna ~2.0 dBi mean (before ~0.5 dB real whip/coax loss [assumed]); pole-side worst case -2.7 dBi now, +0.6 dBi with the install rule. engine.js applies antDbi to node AND hub: feed node gain separately, or antDbi = (node + 2)/2 to keep the hub at 2 dBi."
+ },
+ "lora_horizon_gain_dbi": {
+  "current": {
+   "case": "L_base",
+   "node_gain_dbi": 1.36,
+   "horizon_min_dbi": -2.74,
+   "horizon_min_az_deg_from_east": 85.0,
+   "horizon_max_dbi": 3.33,
+   "delta_vs_2dbi_assumption_db": -0.64,
+   "antDbi_equiv_if_hub_2dbi": 1.68
+  },
+  "proposed": {
+   "case": "L_final",
+   "node_gain_dbi": 1.72,
+   "horizon_min_dbi": 0.94,
+   "horizon_min_az_deg_from_east": 110.0,
+   "horizon_max_dbi": 2.81,
+   "delta_vs_2dbi_assumption_db": -0.28,
+   "antDbi_equiv_if_hub_2dbi": 1.86
+  },
+  "current_fine_mesh": {
+   "case": "L_conv_fine",
+   "node_gain_dbi": 2.29,
+   "horizon_min_dbi": -2.68,
+   "horizon_min_az_deg_from_east": 100.0,
+   "horizon_max_dbi": 4.26,
+   "delta_vs_2dbi_assumption_db": 0.29,
+   "antDbi_equiv_if_hub_2dbi": 2.15
+  },
+  "proposed_fine_mesh": {
+   "case": "L_poletop160_fine",
+   "node_gain_dbi": 2.0,
+   "horizon_min_dbi": 0.55,
+   "horizon_min_az_deg_from_east": 105.0,
+   "horizon_max_dbi": 2.88,
+   "delta_vs_2dbi_assumption_db": 0.0,
+   "antDbi_equiv_if_hub_2dbi": 2.0
+  },
+  "mesh_note": "lambda/45 + lambda/2 air box reads +0.6..0.9 dB above lambda/30 on the mean; pole-shadow minimum agrees within 0.3 dB. Use the fine-mesh mean as the best estimate.",
+  "_note": "Detail blocks. 'current'/'proposed' are lambda/30 (use for deltas); *_fine_mesh are the absolute best estimates."
+ },
+ "lora_s11_db": {
+  "current_band_max": -13.88,
+  "current_915": -16.48,
+  "proposed_band_max": -13.8,
+  "proposed_915": -16.17
+ },
+ "whip_to_gnss_isolation_db": {
+  "current": 35.1,
+  "current_fine_mesh": 42.1,
+  "proposed": 45.7,
+  "proposed_note": "L_final (lambda/30): pole flush + 50 mm plate"
+ },
+ "gnss_lna_input_at_lora_tx_dbm": {
+  "current_tx_22dbm": -13.1,
+  "current_tx_20dbm": -15.1,
+  "proposed_tx_22dbm": -23.7,
+  "at2659s_input_p1db_dbm": -15,
+  "rf_pin_abs_max_v": 1.0,
+  "rf_pin_dc_bias_v": 0.83,
+  "damage_margin": "headroom ~0.17 V peak above the 0.83 V bias ~ -5 dBm [interpretation]; current -13 dBm leaves ~8 dB (~4 dB allowing the isolation mesh spread)"
+ },
+ "gnss_resonance_shift_mhz": {
+  "metric": "zenith RHCP peak frequency",
+  "ref_MHz": 1576.0,
+  "in_case_MHz": 1550.0,
+  "shift_MHz": -26.0,
+  "shift_g_gnd25_MHz": -30.0,
+  "shift_g_gnd25_wall0_MHz": -36.0,
+  "shift_g_gnd25_wall2_MHz": -33.0,
+  "shift_g_gnd50_wall0_MHz": -23.0,
+  "shift_g_gnd50_wall0_pt_MHz": 18.0,
+  "shift_g_gnd25_wall0_pt_MHz": -7.0,
+  "proposed_in_case_MHz": 1577.0,
+  "proposed_ar_min_MHz": 1572.0
+ },
+ "gnss_zenith_gain_dbic": {
+  "reference": 4.45,
+  "current": -4.88,
+  "proposed": 1.93
+ },
+ "gnss_axial_ratio_zenith_1575_db": {
+  "reference": 1.25,
+  "current": 9.77,
+  "proposed": 5.86
+ },
+ "gnss_mean_rhcp_el10_dbic": {
+  "reference": 2.12,
+  "current": -7.31,
+  "proposed": -1.11
+ },
+ "gnss_zenith_gain_dbic_canonical": {
+  "current": -4.88,
+  "proposed": 1.93,
+  "reference_patch_on_70mm_ground": 4.45
+ },
+ "gnss_resonance_shift_mhz_canonical": {
+  "current": -26.0,
+  "proposed_in_case_MHz": 1577.0,
+  "metric": "zenith RHCP peak vs reference 1576 MHz"
+ },
+ "gnss_patch_order_spec": {
+  "element_used_L_mm": 19.45,
+  "centre_on_vendor_70mm_ground_MHz": 1608,
+  "ar_min_on_70mm_ground_MHz": 1602,
+  "spec": "25x25x4 L1 patch tuned to 1575 MHz on a 50x50 mm ground under a 3 mm PC/ASA lid; equivalently centre ~+27..32 MHz above L1 on the vendor's 70x70 mm ground. Model uncertainty ~ +/-5 MHz: verify on one built node.",
+  "source": "g_ref_L1945"
+ }
+}

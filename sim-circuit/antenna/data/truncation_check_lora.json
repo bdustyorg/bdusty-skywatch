@@ -1,0 +1,4 @@
+{"note": "L_base run twice: first attempt aborted at -31 dB energy (ABORT file) vs final run to -40 dB (endcrit 1e-4). Values from runs/L_base/summary.json of each.",
+ "aborted_at_-31dB": {"hor_mean_dbi_915": 1.44, "hor_min_dbi_915": -2.88, "hor_max_dbi_915": 3.55, "hor_mean_dbi_902": 0.96, "hor_mean_dbi_928": 1.63, "s11_915_db": -16.49, "s21_915_db": -35.35},
+ "run_to_-40dB": {"hor_mean_dbi_915": 1.46, "hor_min_dbi_915": -2.93, "hor_max_dbi_915": 3.55, "hor_mean_dbi_902": 0.94, "hor_mean_dbi_928": 1.64, "s11_915_db": -16.48, "s21_915_db": -35.14},
+ "conclusion": "Stopping at -30 dB changes horizon gain by <= 0.05 dB and S21 by 0.2 dB; sweeps use endcrit 1e-3."}

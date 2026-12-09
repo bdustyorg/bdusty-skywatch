@@ -1,0 +1,13 @@
+config,case,mesh,ncells_M,horizon_mean_dbi,horizon_min_dbi,s11_915_db,s21_915_db,f_rhcp_peak_MHz,zen_rhcp_1575_dbic,f_ar_min_MHz
+pole per CAD (into PML),L_base,lambda/30,1.48,1.36,-2.74,-16.48,-35.14,,,
+pole per CAD (into PML),L_conv_fine,lambda/45+lambda/2 air,3.35,2.29,-2.68,-20.31,-42.09,,,
+finite pole,L_polefinite,lambda/30,2.43,1.67,-3.45,-16.81,-35.3,,,
+finite pole,Lc_polefinite_fine,lambda/45+lambda/2 air,5.75,2.37,-2.33,-20.81,-42.36,,,
+no pole,L_nopole,lambda/30,1.21,1.5,0.27,-16.26,-46.55,,,
+no pole,Lc_nopole_fine,lambda/45+lambda/2 air,2.79,2.13,0.72,-15.7,-45.99,,,
+pole flush (proposal 1),L_poletop160,lambda/30,1.48,1.51,0.65,-16.23,-43.84,,,
+pole flush (proposal 1),L_poletop160_fine,lambda/45+lambda/2 air,3.35,2.0,0.55,-15.95,-45.59,,,
+end-fed 1/2-wave,L_efhw,lambda/30,1.4,2.46,-4.66,-26.56,-33.86,,,
+end-fed 1/2-wave,L_efhw_fine,lambda/45+lambda/2 air,3.25,-1.75,-6.77,-25.08,-46.71,,,
+GNSS reference patch,g_ref,0.5 mm,0.638,,,,,1576.0,4.45,1575.0
+GNSS reference patch,g_ref_fine,0.4 mm,0.845,,,,,1582.0,4.55,1579.0

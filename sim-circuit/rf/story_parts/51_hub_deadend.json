@@ -1,0 +1,11 @@
+{
+ "title": "Dead end: a rising QPL9547 gain extrapolation below 0.7 GHz made the cascade look unstable",
+ "what_we_ran": "First cascade run extrapolated S21 upward below the 0.7 GHz table edge.",
+ "what_we_saw": "K dipped to 0.93 near 230 MHz and the reflective SAW stop-band produced +16 dB gain spikes out of band.",
+ "what_we_concluded": "That was an artefact of our extrapolation, not the part (Qorvo states unconditional stability). Holding the 0.7 GHz values below the table removes it: QPL9547 alone K >= 1.29, mu >= 1.49 over 0.1-2.7 GHz, so each stage is stable with any passive termination (a whole-cascade K is not meaningful with reflective SAWs at both ends). In-band numbers moved < 0.1 dB.",
+ "images": [],
+ "numbers": {
+  "QPL_K_min": 1.293885337262733,
+  "QPL_mu_min": 1.4853811071083691
+ }
+}

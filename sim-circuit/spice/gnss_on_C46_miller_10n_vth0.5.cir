@@ -1,0 +1,67 @@
+* GNSS rail turn-on C46_miller_10n_vth0.5
+.model AO3401A PMOS (LEVEL=1 VTO=-0.5 KP=36 LAMBDA=0.01)
+.model SWQ9 SW (VT=1.5 VH=0.1 RON=2 ROFF=1e9)
+* TPS63802 behavioural output
+VSET set 0 3.3
+BSRC 0 u6x I = max(0, min(2.0, 20*(v(set)-v(u6o))))
+RLAG u6x 0 1
+CLAG u6x 0 10u
+GOUT 0 u6o u6x 0 1
+* --- V3V3 network ---
+Cu60 u6o u60a 1e-05
+Ru60 u60a u60b 0.004
+Lu60 u60b 0 4e-10
+Cu61 u6o u61a 1e-05
+Ru61 u61a u61b 0.004
+Lu61 u61b 0 4e-10
+RT1 u6o t1 0.015
+LT1 t1 rak 15n
+Crk0 rak rk0a 2.8e-05
+Rrk0 rk0a rk0b 0.004
+Lrk0 rk0b 0 8e-10
+Crk1 rak rk1a 5.5e-06
+Rrk1 rk1a rk1b 0.005
+Lrk1 rk1b 0 4e-10
+Crk2 rak rk2a 9e-08
+Rrk2 rk2a rk2b 0.03
+Lrk2 rk2b 0 3e-10
+RT2 rak t2 0.02
+LT2 t2 ldoin 18n
+Cld0 ldoin ld0a 6e-07
+Rld0 ld0a ld0b 0.01
+Lld0 ld0b 0 3e-10
+RT3 rak t3 0.016
+LT3 t3 q8s 16n
+* Q8 source tap (q8s node from the network) -> MOSFET
+RSRC q8s rak_s 0.001
+M8 dd gate rak_s rak_s AO3401A L=1 W=1
+RD8 dd di 0.04
+VI8 di gps 0
+CGS rak_s gate 590p
+CGD dd gate 55p
+RG gate gate_i 7.8
+R40 rak_s gate_i 100k
+C46 gps gate 1e-08
+R42 gate_i drv 10000.0
+SQ9 drv 0 en 0 SWQ9
+VEN en 0 PWL(0 0 1m 0 1.001m 3.3)
+Cgp0 gps gp0a 5.5e-06
+Rgp0 gp0a gp0b 0.005
+Lgp0 gp0b 0 4e-10
+Cgp1 gps gp1a 9e-08
+Rgp1 gp1a gp1b 0.03
+Lgp1 gp1b 0 3e-10
+Cgp2 gps gp2a 9e-08
+Rgp2 gp2a gp2b 0.03
+Lgp2 gp2b 0 3e-10
+Cgp3 gps gp3a 1e-10
+Rgp3 gp3a gp3b 0.1
+Lgp3 gp3b 0 3e-10
+BGPS gps 0 I = v(gps) > 2.4 ? v(gps)/110 : 0
+RLOAD rak 0 1650
+.ic v(u6o)=3.3 v(rak)=3.3 v(ldoin)=3.3 v(q8s)=3.3 v(rak_s)=3.3 v(gate_i)=3.3 v(gate)=3.3 v(gps)=0 v(dd)=0 v(u6x)=0.002
+.control
+tran 0.2u 40m 0 0.2u uic
+wrdata gnss_on_C46_miller_10n_vth0.5.dat v(rak) v(gps) i(VI8) v(gate) v(rak_s)
+.endc
+.end

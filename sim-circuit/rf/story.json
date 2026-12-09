@@ -1,0 +1,150 @@
+[
+ {
+  "title": "Reading the real copper out of circuit.json",
+  "what_we_ran": "extract_geom.py: pcb_smtpad/pcb_trace/pcb_via/pcb_copper_pour around each RF path, mapped to component pins; GND escape vias identified by connectivity key.",
+  "what_we_saw": "Hub: one straight 0.36 mm L1 line at y=-14 with a 0.20 mm pour clearance (pour edge at +-0.38 mm), NO stitching vias actually beside the line (the +-1.5 mm rows in the source are all skipped by the 3.2 mm component keep-outs; only the +-6.1 mm fence, the x=24.6 septum and component GND escapes exist), a 4.8 x 1.2 mm SMA signal pad. Node: GNSS and LoRa lines are 0.38/0.50 mm L1 traces with NO L1 ground pour at all (plain microstrip over L2); L2 is solid under every RF trace (only two small antipads near the hub line, >0.5 mm away).",
+  "what_we_concluded": "The hub line is a GCPW and the node lines are microstrip; each needs its own impedance check.",
+  "images": [
+   "out_geom/geom_hub_1090.png",
+   "out_geom/geom_node_gnss.png",
+   "out_geom/geom_node_lora.png"
+  ],
+  "numbers": {}
+ },
+ {
+  "title": "Cross-section solver: 0.36/0.20 GCPW is ~46 ohm, not 50",
+  "what_we_ran": "xsec.py: 2-D finite-difference Laplace solve of the cross-section (energy method, Z0 = 1/(c sqrt(C C_air))), with/without 35 um copper and 15 um mask; width/gap sweep; checked vs scikit-rf MLine/CPW.",
+  "what_we_saw": "Zero-thickness, no mask: 50.3 ohm (matches the README conformal-mapping 51 ohm). With 35 um Cu: 47.4; with Cu + mask: 46.2 ohm. Node 0.38 mm microstrip: 48.2 ohm; LoRa 0.50 mm: 41.3 ohm. 0.30/0.20 GCPW gives 50.6 ohm, 0.32/0.25 gives 50.2 ohm.",
+  "what_we_concluded": "Copper thickness and mask pull every line ~3-4 ohm low. The README guess that 35 um \"pulls toward 50\" had the sign right but overshoots: 46 ohm is RL ~28 dB, harmless over mm-long lines, but 0.30/0.20 lands on 50 ohm for free.",
+  "images": [
+   "out_em/em_convergence.png"
+  ],
+  "numbers": {
+   "Z0_gcpw_asbuilt": 46.158130582903674,
+   "Z0_gcpw_030": 50.62778631704407,
+   "Z0_node_ms": 48.24707350311432
+  }
+ },
+ {
+  "title": "GNSS front end: fitting an LNA with no S-parameters, then searching E24 values for L3",
+  "what_we_ran": "rfnoise cascade (ABCD + noise-correlation) of patch -> 100 mm 1.13 mm pigtail -> U.FL -> microstrip -> C40 (with ESL) -> L3 -> AT2659S -> ATGM336H. AT2659S input impedance fitted to the two datasheet return-loss points; noise parameters bracketed by 3 scenarios; E24 sweep 4.7-10 nH, two inductor families.",
+  "what_we_saw": "Datasheet-anchored fit gives bare-chip Zin 48-106j ohm. 7.5 nH lifts J7 return loss from 13 to 20 dB. NF at L1: before 1.14 dB, 7.5 nH LQG 1.19 dB, 7.5 nH wire-wound 0.97 dB. Across the 3 noise scenarios the 6.8->7.5 nH NF change stays within about +-0.05 dB; inductor Q is worth ~0.1 dB; the 100 mm pigtail costs ~0.3 dB. The passive patch alone loses 3.1 dB of mismatch at BDS B1 1561 MHz. LNA block K min 1.4; K>1 for all phases with datasheet magnitudes (min 2.13).",
+  "what_we_concluded": "There is no real NF optimum to find without the vendor noise parameters; the match change is a return-loss fix (the datasheet value 7.5 nH) that is NF-neutral within the model, and the larger levers are inductor Q and pigtail length. BDS performance is antenna-limited (patch bandwidth), not circuit-limited.",
+  "images": [
+   "out_gnss/gnss_nf_gain_before_after.png",
+   "out_gnss/gnss_match_smith.png",
+   "out_gnss/gnss_optimizer_search.png",
+   "out_gnss/gnss_pigtail.png"
+  ],
+  "numbers": {
+   "NF_before_L1": 1.1424180284716106,
+   "NF_after_7n5_LQG": 1.1908557151377637,
+   "NF_after_7n5_LQW": 0.9713075351674239,
+   "gain_before_L1": 19.610817685571224,
+   "patch_mismatch_B1_dB": 3.0949560386147716,
+   "chip_fit_R": 48.2,
+   "chip_fit_X": -106.5,
+   "K_min": 1.4131616693520415
+  }
+ },
+ {
+  "title": "Node LoRa output: does R1/C4 need values?",
+  "what_we_ran": "Cascade of the RAK3172 pad -> R1 0R -> C4 stub -> J4 -> U.FL -> 100 mm pigtail -> 50 ohm, board section from openEMS; C4 swept 0.5-1.5 pF.",
+  "what_we_saw": "As built RL 17.5 dB worst-case over 902-928 MHz, IL 0.36 dB. Any C4 value only lowers RL with a 50 ohm antenna. The 0.5 mm line is ~41 ohm but only ~4 mm (~4 deg) long.",
+  "what_we_concluded": "Leave R1 = 0R and C4 = DNP. The real antenna in its enclosure (VSWR 1.5-3 -> 0.2-1.25 dB mismatch) dominates; keep the pi footprint and tune it only after measuring the installed antenna with a VNA.",
+  "images": [
+   "out_lora/lora_rl_and_isolation.png"
+  ],
+  "numbers": {
+   "RL_min": 17.451700946120955,
+   "IL_915": 0.35564041100166655
+  }
+ },
+ {
+  "title": "LoRa TX into the GNSS input: compression, not damage, and only while transmitting",
+  "what_we_ran": "Antenna-to-antenna Friis budget vs separation, board trace coupling estimate, TX wideband noise at L1.",
+  "what_we_saw": "At 0.2 m the 915 MHz carrier reaches the AT2659S at about -9 dBm (P1dB -15 dBm); the board traces 61 mm apart couple at about -98 dB (negligible). Assumed TX noise raises the L1 noise floor by 6.1 dB at 0.2 m.",
+  "what_we_concluded": "Coupling is through the antennas, not the board. During a +22 dBm burst the GNSS LNA is near or in compression and C/N0 drops; there is no damage path unless the antennas are within a few cm. Firmware should not transmit during a fix (or accept losing those epochs).",
+  "images": [
+   "out_lora/lora_rl_and_isolation.png"
+  ],
+  "numbers": {
+   "P_at_LNA_0p2m": -8.790793980657266,
+   "board_coupling_dB": -98.49146731523008
+  }
+ },
+ {
+  "title": "Hub 1090 MHz cascade: the log detector sees everything, so filters and order matter",
+  "what_we_ran": "rfnoise cascade 0.1-2.5 GHz with QPL9547 datasheet S + noise tables (3.3 V derate assumed), digitised TA1090EC response, AD8313 load; six topologies; SAW S11 phase swept 8x8; total noise and blockers integrated across the detector band.",
+  "what_we_saw": "As built: NF 2.59 dB (phase band 2.32-2.80), gain 39.7 dB, -85 dBm -> -45 dBm at AD8313; rejection 850/915/1900 = 46/60/90 dB. LNA-first: NF 0.51 dB, +44% link-budget range. Dropping LNA2 leaves the detector floor dominant (range x0.41); dropping SAW2 lets out-of-band noise/blockers swamp the detector (x0.22). Surprise: the second LNA's broadband noise adds only ~0.7 dB, because out of band it looks into a reflective SAW (no thermal source noise to amplify).",
+  "what_we_concluded": "Keep both SAWs and both LNAs. The one change worth making is LNA-first (swap FL1 and U1 along the line): about 2 dB lower NF, ~3 dB lower effective noise, at zero BOM cost, accepting that LNA1 sees the hub LoRa TX unfiltered (compression only during TX, far below the +22 dBm damage rating). Moving FL2 after U2 is worth only ~0.7 dB.",
+  "images": [
+   "out_hub/hub_cascade_bars.png",
+   "out_hub/hub_before_after.png",
+   "out_hub/hub_cascade_spectra.png",
+   "out_hub/hub_saw_model.png"
+  ],
+  "numbers": {
+   "NF_as_built": 2.593503550200382,
+   "G_as_built": 39.69817396745158,
+   "NF_lna_first": 0.5093429226587681,
+   "range_km_as_built": 211.72837688918636,
+   "range_km_lna_first": 305.6842001759725,
+   "P_det_m85": -45.30182603254842
+  }
+ },
+ {
+  "title": "Dead end: a rising QPL9547 gain extrapolation below 0.7 GHz made the cascade look unstable",
+  "what_we_ran": "First cascade run extrapolated S21 upward below the 0.7 GHz table edge.",
+  "what_we_saw": "K dipped to 0.93 near 230 MHz and the reflective SAW stop-band produced +16 dB gain spikes out of band.",
+  "what_we_concluded": "That was an artefact of our extrapolation, not the part (Qorvo states unconditional stability). Holding the 0.7 GHz values below the table removes it: QPL9547 alone K >= 1.29, mu >= 1.49 over 0.1-2.7 GHz, so each stage is stable with any passive termination (a whole-cascade K is not meaningful with reflective SAWs at both ends). In-band numbers moved < 0.1 dB.",
+  "images": [],
+  "numbers": {
+   "QPL_K_min": 1.293885337262733,
+   "QPL_mu_min": 1.4853811071083691
+  }
+ },
+ {
+  "title": "openEMS straight lines: Z0/eps_eff from the MSL-port probes, and the via-fence A/B",
+  "what_we_ran": "em_line.py: 24 mm lines, PML ends, MSL ports (line impedance from the 3-probe voltage/current method), zero-thickness copper; GCPW 0.36/0.20 without and with 2 mm-pitch stitching rows at +-1.5 mm; node 0.38 mm microstrip; mesh refinement 0.02 -> 0.01 mm core.",
+  "what_we_saw": "GCPW: 49.3 ohm 3-D vs 50.3 ohm 2-D (t=0); eps_eff 3.22 vs 3.18. With the stitching rows: 48.7 ohm, loss -0.0043 vs -0.0055 dB/mm. Microstrip 0.38: 50.2 ohm vs 51.0 2-D. Refined mesh: 49.3 ohm.",
+  "what_we_concluded": "3-D and 2-D agree to ~2% once the gap is meshed properly, so the 2-D numbers with copper and mask (46.2 / 48.3 / 41.3 ohm) are trustworthy. Stitching vias beside the line change nothing measurable at 1.09 GHz (2 mm pitch is ~lambda/75; even the as-built sparse vias are far below lambda/20 = 7 mm).",
+  "images": [
+   "out_em/em_line_z0.png",
+   "out_em/em_convergence.png",
+   "out_em/geom_line_gcpw_fence_r0.03.png"
+  ],
+  "numbers": {
+   "Z0_gcpw_3D": 49.28474538891027,
+   "Z0_gcpw_fence_3D": 48.74794994817197,
+   "Z0_ms038_3D": 50.19578014465042,
+   "Z0_gcpw_fine": 49.28983840030707
+  }
+ },
+ {
+  "title": "Dead ends in the EM setup: thick-copper MSL ports and an under-meshed gap",
+  "what_we_ran": "First line runs used 35 um copper boxes with the stock MSL port, then a smoothing routine that left only 1-2 cells across the 0.2 mm gap.",
+  "what_we_saw": "Thick copper: 80 ohm (the port current probe is a line at z=h and misses the current on the strip top). Coarse gap: Z0 50.0 ohm but eps_eff 3.56 vs 3.18 expected; our own grading routine then over-refined to 387 lines. ",
+  "what_we_concluded": "Use zero-thickness copper for port-based Z0 extraction and take the thickness/mask correction from the 2-D solver; mesh the gap with an edge-aligned uniform core (0.02 mm = gap/10) and CSXCAD SmoothMeshLines outside. A right Z0 with a wrong eps_eff was the tell.",
+  "images": [],
+  "numbers": {}
+ },
+ {
+  "title": "Real copper: the hub SMA launch and the node LoRa path",
+  "what_we_ran": "em_board.py on circuit.json copper (35 um pads/traces, L1 pour with openings, GND vias), lumped 50 ohm ports at the SMA pad end and at FL1.IN; variant with L2 voided under the 4.8 x 1.2 mm SMA signal pad (reference drops to L4). Node: RAK3172 RF pad -> R1 (0R bridged) -> J4 pad with the open C4 stub.",
+  "what_we_saw": "Hub launch S11 at 1.09 GHz: -12.9 dB as built, -32.0 dB with the L2 void; S21 -0.30 / -0.32 dB. Node LoRa path S11 at 915 MHz -19.0 dB, S21 -0.10 dB.",
+  "what_we_concluded": "The 4.8 x 1.2 mm SMA pad is a ~21 ohm capacitive section (Zin ~38-j17 ohm at 1.09 GHz): the largest reflection in the hub chain. Voiding L2 under it fixes the match (S11 -32 dB) but in the cascade it buys no NF (2.59 -> 2.68 dB as-built order; the extra core/radiation loss offsets the 0.23 dB mismatch), so it is reported, not proposed. Dead end on the way: the first void run left port 1 returning to the voided L2 (S11 = 0 dB); the port now returns to L4. Earlier, MUR boundaries let the launch model diverge (port voltage grew to 1e6 V); PML side walls fixed it. The node LoRa copper is slightly capacitive (46-j10 ohm, S11 -19 dB, |S21| -0.10 dB): transparent at 915 MHz; a shunt C4 would only add capacitance.",
+  "images": [
+   "out_em/geom_hub_launch_as_built.png",
+   "out_em/em_board_sparams.png",
+   "out_em/efield_hub_launch_as_built.png",
+   "out_em/efield_hub_launch_l2void.png",
+   "out_em/efield_node_lora_as_built.png"
+  ],
+  "numbers": {
+   "launch_S11_asbuilt": -12.8989493356394,
+   "launch_S11_l2void": -32.04153224451833,
+   "lora_S11": -19.0269045542131
+  }
+ }
+]

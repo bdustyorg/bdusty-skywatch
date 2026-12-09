@@ -1,0 +1,48 @@
+* V3V3 transfer impedance gps_on
+IINJ 0 u6o dc 0 ac 1
+VDC dcs 0 3.3
+RDC dcs u6o 1k
+* --- V3V3 network ---
+Cu60 u6o u60a 1e-05
+Ru60 u60a u60b 0.004
+Lu60 u60b 0 4e-10
+Cu61 u6o u61a 1e-05
+Ru61 u61a u61b 0.004
+Lu61 u61b 0 4e-10
+RT1 u6o t1 0.015
+LT1 t1 rak 15n
+Crk0 rak rk0a 2.8e-05
+Rrk0 rk0a rk0b 0.004
+Lrk0 rk0b 0 8e-10
+Crk1 rak rk1a 5.5e-06
+Rrk1 rk1a rk1b 0.005
+Lrk1 rk1b 0 4e-10
+Crk2 rak rk2a 9e-08
+Rrk2 rk2a rk2b 0.03
+Lrk2 rk2b 0 3e-10
+RT2 rak t2 0.02
+LT2 t2 ldoin 18n
+Cld0 ldoin ld0a 6e-07
+Rld0 ld0a ld0b 0.01
+Lld0 ld0b 0 3e-10
+RT3 rak t3 0.016
+LT3 t3 q8s 16n
+RQ8 q8s gps 0.08
+Cgp0 gps gp0a 5.5e-06
+Rgp0 gp0a gp0b 0.005
+Lgp0 gp0b 0 4e-10
+Cgp1 gps gp1a 9e-08
+Rgp1 gp1a gp1b 0.03
+Lgp1 gp1b 0 3e-10
+Cgp2 gps gp2a 9e-08
+Rgp2 gp2a gp2b 0.03
+Lgp2 gp2b 0 3e-10
+Cgp3 gps gp3a 1e-10
+Rgp3 gp3a gp3b 0.1
+Lgp3 gp3b 0 3e-10
+
+.control
+ac dec 50 10 20meg
+wrdata zac_gps_on.dat v(u6o) v(rak) v(ldoin) v(gps)
+.endc
+.end

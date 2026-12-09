@@ -1,0 +1,13 @@
+{
+ "name": "Example Valley (synthetic)",
+ "note": "Fictional site for the public repo: a small airfield at the origin, the hub about 18 km to the southwest. Tracks come from tools/synth_tracks.py, not from a recorder.",
+ "origin": {"name": "EXA", "lat": 40.0, "lon": -100.0, "ground_m": 1900},
+ "runway_deg": 90,
+ "hub": {"name": "Hub", "x": -12500, "y": -13000},
+ "airports": [
+  {"name": "EXA", "x": 0, "y": 0},
+  {"name": "EXB", "x": 22000, "y": 18000},
+  {"name": "EXC", "x": -30000, "y": 21000}
+ ],
+ "basemap": null
+}

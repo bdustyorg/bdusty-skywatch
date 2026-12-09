@@ -1,0 +1,1165 @@
+case,cut,angle_deg,side,gain_dbi
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,0.0,north(+y),-17.2391921089608
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,0.0,south(-y),-17.2391915842913
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,3.0,north(+y),-17.544813105118838
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,3.0,south(-y),-15.68937041086117
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,6.0,north(+y),-16.435470605519797
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,6.0,south(-y),-13.749764542439564
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,9.0,north(+y),-14.715959150318248
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,9.0,south(-y),-11.900049398410351
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,12.0,north(+y),-12.99210254271548
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,12.0,south(-y),-10.265125140751717
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,15.0,north(+y),-11.448789469510888
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,15.0,south(-y),-8.846100625860274
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,18.0,north(+y),-10.098740727254471
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,18.0,south(-y),-7.615172816435228
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,21.0,north(+y),-8.909978759409965
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,21.0,south(-y),-6.542268664367006
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,24.0,north(+y),-7.844888846738991
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,24.0,south(-y),-5.60088751679853
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,27.0,north(+y),-6.8707406004286975
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,27.0,south(-y),-4.7683173474687255
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,30.0,north(+y),-5.96257291650708
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,30.0,south(-y),-4.02458025103245
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,33.0,north(+y),-5.104134361025441
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,33.0,south(-y),-3.3513660135934247
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,36.0,north(+y),-4.288015889059248
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,36.0,south(-y),-2.7312795700106136
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,39.0,north(+y),-3.5150175958957974
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,39.0,south(-y),-2.14764401540988
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,42.0,north(+y),-2.792667493105507
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,42.0,south(-y),-1.584929591317323
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,45.0,north(+y),-2.133177291119168
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,45.0,south(-y),-1.02980746430983
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,48.0,north(+y),-1.5512960333936863
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,48.0,south(-y),-0.4726706090006123
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,51.0,north(+y),-1.0623958023972566
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,51.0,south(-y),0.09087036638152998
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,54.0,north(+y),-0.6809983534130233
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,54.0,south(-y),0.6590450492250801
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,57.0,north(+y),-0.41967722367562055
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,57.0,south(-y),1.223981362095707
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,60.0,north(+y),-0.28808061863229306
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,60.0,south(-y),1.772843762184455
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,63.0,north(+y),-0.291760463085769
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,63.0,south(-y),2.2896714680733323
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,66.0,north(+y),-0.43043171907639477
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,66.0,south(-y),2.7574455170408534
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,69.0,north(+y),-0.695249508751582
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,69.0,south(-y),3.1598972921475683
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,72.0,north(+y),-1.0650375169665807
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,72.0,south(-y),3.4829680504692235
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,75.0,north(+y),-1.5022171427431137
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,75.0,south(-y),3.7159350111487486
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,78.0,north(+y),-1.9514401481582158
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,78.0,south(-y),3.852476443240718
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,81.0,north(+y),-2.3465191273649246
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,81.0,south(-y),3.891911787146051
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,84.0,north(+y),-2.630204547382236
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,84.0,south(-y),3.8408277605387657
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,87.0,north(+y),-2.7803626556978536
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,87.0,south(-y),3.715034764541112
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,90.0,north(+y),-2.8230218644207716
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,90.0,south(-y),3.5412206956847196
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,93.0,north(+y),-2.8197904709331767
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,93.0,south(-y),3.356786559451179
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,96.0,north(+y),-2.841100339114764
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,96.0,south(-y),3.205391332176288
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,99.0,north(+y),-2.944788922537051
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,99.0,south(-y),3.126600365033019
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,102.0,north(+y),-3.1665671844645393
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,102.0,south(-y),3.142107946827086
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,105.0,north(+y),-3.5175705341501318
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,105.0,south(-y),3.2462352374362635
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,108.0,north(+y),-3.9826704350838305
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,108.0,south(-y),3.407607250521996
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,111.0,north(+y),-4.5171230450284945
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,111.0,south(-y),3.5806637515124233
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,114.0,north(+y),-5.044790641981329
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,114.0,south(-y),3.718835093196189
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,117.0,north(+y),-5.468228651642869
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,117.0,south(-y),3.7829468485366795
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,120.0,north(+y),-5.7014244784437285
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,120.0,south(-y),3.743886389975576
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,123.0,north(+y),-5.71417057956789
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,123.0,south(-y),3.581727590788535
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,126.0,north(+y),-5.549367880949108
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,126.0,south(-y),3.2835351160057336
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,129.0,north(+y),-5.294534711058285
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,129.0,south(-y),2.841181132931812
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,132.0,north(+y),-5.03859717787244
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,132.0,south(-y),2.2496007579314443
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,135.0,north(+y),-4.84755131010543
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,135.0,south(-y),1.505690773597991
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,138.0,north(+y),-4.761450265319103
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,138.0,south(-y),0.6077043107473092
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,141.0,north(+y),-4.800600332232054
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,141.0,south(-y),-0.4446399917855714
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,144.0,north(+y),-4.972506127625701
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,144.0,south(-y),-1.6491971967286965
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,147.0,north(+y),-5.27672101230265
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,147.0,south(-y),-2.998886325971029
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,150.0,north(+y),-5.707425372016472
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,150.0,south(-y),-4.476694966529761
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,153.0,north(+y),-6.254194135317145
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,153.0,south(-y),-6.046547303846549
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,156.0,north(+y),-6.90139147467188
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,156.0,south(-y),-7.639625538260732
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,159.0,north(+y),-7.626502679970702
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,159.0,south(-y),-9.141796438994593
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,162.0,north(+y),-8.398086826493584
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,162.0,south(-y),-10.403235196803656
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,165.0,north(+y),-9.174710188229172
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,165.0,south(-y),-11.29648328293537
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,168.0,north(+y),-9.907312158336666
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,168.0,south(-y),-11.795758423785013
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,171.0,north(+y),-10.54763128355547
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,171.0,south(-y),-11.986220285487173
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,174.0,north(+y),-11.061940349498682
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,174.0,south(-y),-11.988175239724747
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,177.0,north(+y),-11.44270475994588
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,177.0,south(-y),-11.885844576975401
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,180.0,north(+y),-11.708081024940522
+"baseline: sleeve top x=+70, pole CAD",elevation_yz,180.0,south(-y),-11.708080603536281
+"baseline: sleeve top x=+70, pole CAD",horizon_az,0.0,,2.64415777974785
+"baseline: sleeve top x=+70, pole CAD",horizon_az,5.0,,2.4539265902372875
+"baseline: sleeve top x=+70, pole CAD",horizon_az,10.0,,2.2187975345447204
+"baseline: sleeve top x=+70, pole CAD",horizon_az,15.0,,1.9365123021773436
+"baseline: sleeve top x=+70, pole CAD",horizon_az,20.0,,1.6061697895202296
+"baseline: sleeve top x=+70, pole CAD",horizon_az,25.0,,1.228685161707475
+"baseline: sleeve top x=+70, pole CAD",horizon_az,30.0,,0.8073575785673326
+"baseline: sleeve top x=+70, pole CAD",horizon_az,35.0,,0.348472509499623
+"baseline: sleeve top x=+70, pole CAD",horizon_az,40.0,,-0.13810109252640393
+"baseline: sleeve top x=+70, pole CAD",horizon_az,45.0,,-0.6385531735305163
+"baseline: sleeve top x=+70, pole CAD",horizon_az,50.0,,-1.1351841671357938
+"baseline: sleeve top x=+70, pole CAD",horizon_az,55.0,,-1.6072286599265808
+"baseline: sleeve top x=+70, pole CAD",horizon_az,60.0,,-2.032586153227809
+"baseline: sleeve top x=+70, pole CAD",horizon_az,65.0,,-2.390440244151648
+"baseline: sleeve top x=+70, pole CAD",horizon_az,70.0,,-2.6641860038114205
+"baseline: sleeve top x=+70, pole CAD",horizon_az,75.0,,-2.8437403465847404
+"baseline: sleeve top x=+70, pole CAD",horizon_az,80.0,,-2.926449726730173
+"baseline: sleeve top x=+70, pole CAD",horizon_az,85.0,,-2.916443184764269
+"baseline: sleeve top x=+70, pole CAD",horizon_az,90.0,,-2.8230218644207716
+"baseline: sleeve top x=+70, pole CAD",horizon_az,95.0,,-2.658871083069649
+"baseline: sleeve top x=+70, pole CAD",horizon_az,100.0,,-2.438570951164828
+"baseline: sleeve top x=+70, pole CAD",horizon_az,105.0,,-2.177453831360073
+"baseline: sleeve top x=+70, pole CAD",horizon_az,110.0,,-1.8906523726231268
+"baseline: sleeve top x=+70, pole CAD",horizon_az,115.0,,-1.592283455986867
+"baseline: sleeve top x=+70, pole CAD",horizon_az,120.0,,-1.2948220072354744
+"baseline: sleeve top x=+70, pole CAD",horizon_az,125.0,,-1.0087712377161426
+"baseline: sleeve top x=+70, pole CAD",horizon_az,130.0,,-0.7425539644786106
+"baseline: sleeve top x=+70, pole CAD",horizon_az,135.0,,-0.5025778596406507
+"baseline: sleeve top x=+70, pole CAD",horizon_az,140.0,,-0.29333159177554985
+"baseline: sleeve top x=+70, pole CAD",horizon_az,145.0,,-0.11740425666669932
+"baseline: sleeve top x=+70, pole CAD",horizon_az,150.0,,0.02458422982574765
+"baseline: sleeve top x=+70, pole CAD",horizon_az,155.0,,0.13412367302405678
+"baseline: sleeve top x=+70, pole CAD",horizon_az,160.0,,0.21498135026216136
+"baseline: sleeve top x=+70, pole CAD",horizon_az,165.0,,0.27331175241275163
+"baseline: sleeve top x=+70, pole CAD",horizon_az,170.0,,0.31761076864339866
+"baseline: sleeve top x=+70, pole CAD",horizon_az,175.0,,0.3584160096534934
+"baseline: sleeve top x=+70, pole CAD",horizon_az,180.0,,0.40763502073625496
+"baseline: sleeve top x=+70, pole CAD",horizon_az,185.0,,0.4774287014045394
+"baseline: sleeve top x=+70, pole CAD",horizon_az,190.0,,0.5787069123113798
+"baseline: sleeve top x=+70, pole CAD",horizon_az,195.0,,0.7194333443057053
+"baseline: sleeve top x=+70, pole CAD",horizon_az,200.0,,0.9031820384734629
+"baseline: sleeve top x=+70, pole CAD",horizon_az,205.0,,1.1283517703132915
+"baseline: sleeve top x=+70, pole CAD",horizon_az,210.0,,1.3883781369101906
+"baseline: sleeve top x=+70, pole CAD",horizon_az,215.0,,1.6728290500778336
+"baseline: sleeve top x=+70, pole CAD",horizon_az,220.0,,1.9690762767174597
+"baseline: sleeve top x=+70, pole CAD",horizon_az,225.0,,2.26400983184837
+"baseline: sleeve top x=+70, pole CAD",horizon_az,230.0,,2.5454560183840726
+"baseline: sleeve top x=+70, pole CAD",horizon_az,235.0,,2.803045228103759
+"baseline: sleeve top x=+70, pole CAD",horizon_az,240.0,,3.028673003821633
+"baseline: sleeve top x=+70, pole CAD",horizon_az,245.0,,3.216562305489934
+"baseline: sleeve top x=+70, pole CAD",horizon_az,250.0,,3.3632031364501125
+"baseline: sleeve top x=+70, pole CAD",horizon_az,255.0,,3.467245459043853
+"baseline: sleeve top x=+70, pole CAD",horizon_az,260.0,,3.5294176084836364
+"baseline: sleeve top x=+70, pole CAD",horizon_az,265.0,,3.5524950972066778
+"baseline: sleeve top x=+70, pole CAD",horizon_az,270.0,,3.5412206956847196
+"baseline: sleeve top x=+70, pole CAD",horizon_az,275.0,,3.502115622852664
+"baseline: sleeve top x=+70, pole CAD",horizon_az,280.0,,3.4430878858594305
+"baseline: sleeve top x=+70, pole CAD",horizon_az,285.0,,3.3728041692432917
+"baseline: sleeve top x=+70, pole CAD",horizon_az,290.0,,3.2998593248376262
+"baseline: sleeve top x=+70, pole CAD",horizon_az,295.0,,3.2318627290123696
+"baseline: sleeve top x=+70, pole CAD",horizon_az,300.0,,3.174598375118615
+"baseline: sleeve top x=+70, pole CAD",horizon_az,305.0,,3.1314384336320424
+"baseline: sleeve top x=+70, pole CAD",horizon_az,310.0,,3.103118229988697
+"baseline: sleeve top x=+70, pole CAD",horizon_az,315.0,,3.087862307567197
+"baseline: sleeve top x=+70, pole CAD",horizon_az,320.0,,3.0818236211698484
+"baseline: sleeve top x=+70, pole CAD",horizon_az,325.0,,3.079659354961782
+"baseline: sleeve top x=+70, pole CAD",horizon_az,330.0,,3.075144885388179
+"baseline: sleeve top x=+70, pole CAD",horizon_az,335.0,,3.06168923461294
+"baseline: sleeve top x=+70, pole CAD",horizon_az,340.0,,3.0327458451973595
+"baseline: sleeve top x=+70, pole CAD",horizon_az,345.0,,2.9820641576747198
+"baseline: sleeve top x=+70, pole CAD",horizon_az,350.0,,2.9038364697372248
+"baseline: sleeve top x=+70, pole CAD",horizon_az,355.0,,2.7927709757024077
+"same, no pole [L_nopole]",elevation_yz,0.0,north(+y),-14.156784700633098
+"same, no pole [L_nopole]",elevation_yz,0.0,south(-y),-14.156784900840355
+"same, no pole [L_nopole]",elevation_yz,3.0,north(+y),-14.727697027894093
+"same, no pole [L_nopole]",elevation_yz,3.0,south(-y),-12.994825280519084
+"same, no pole [L_nopole]",elevation_yz,6.0,north(+y),-14.443557892457047
+"same, no pole [L_nopole]",elevation_yz,6.0,south(-y),-11.609259107953417
+"same, no pole [L_nopole]",elevation_yz,9.0,north(+y),-13.448129261291275
+"same, no pole [L_nopole]",elevation_yz,9.0,south(-y),-10.225162797281385
+"same, no pole [L_nopole]",elevation_yz,12.0,north(+y),-12.113290471642985
+"same, no pole [L_nopole]",elevation_yz,12.0,south(-y),-8.934772194583594
+"same, no pole [L_nopole]",elevation_yz,15.0,north(+y),-10.71427156550634
+"same, no pole [L_nopole]",elevation_yz,15.0,south(-y),-7.764123314978092
+"same, no pole [L_nopole]",elevation_yz,18.0,north(+y),-9.375429876399078
+"same, no pole [L_nopole]",elevation_yz,18.0,south(-y),-6.713436424607621
+"same, no pole [L_nopole]",elevation_yz,21.0,north(+y),-8.135472009741918
+"same, no pole [L_nopole]",elevation_yz,21.0,south(-y),-5.77462543474725
+"same, no pole [L_nopole]",elevation_yz,24.0,north(+y),-6.997813016388496
+"same, no pole [L_nopole]",elevation_yz,24.0,south(-y),-4.937998132232558
+"same, no pole [L_nopole]",elevation_yz,27.0,north(+y),-5.9541371139632435
+"same, no pole [L_nopole]",elevation_yz,27.0,south(-y),-4.194499386761646
+"same, no pole [L_nopole]",elevation_yz,30.0,north(+y),-4.993747654098687
+"same, no pole [L_nopole]",elevation_yz,30.0,south(-y),-3.536282394808402
+"same, no pole [L_nopole]",elevation_yz,33.0,north(+y),-4.106977099232654
+"same, no pole [L_nopole]",elevation_yz,33.0,south(-y),-2.9566002677462193
+"same, no pole [L_nopole]",elevation_yz,36.0,north(+y),-3.286225153559825
+"same, no pole [L_nopole]",elevation_yz,36.0,south(-y),-2.4494972844079745
+"same, no pole [L_nopole]",elevation_yz,39.0,north(+y),-2.526116894578268
+"same, no pole [L_nopole]",elevation_yz,39.0,south(-y),-2.0094131280526883
+"same, no pole [L_nopole]",elevation_yz,42.0,north(+y),-1.8233306915840242
+"same, no pole [L_nopole]",elevation_yz,42.0,south(-y),-1.6307890524646276
+"same, no pole [L_nopole]",elevation_yz,45.0,north(+y),-1.17629301379251
+"same, no pole [L_nopole]",elevation_yz,45.0,south(-y),-1.3076639216293071
+"same, no pole [L_nopole]",elevation_yz,48.0,north(+y),-0.5848756223567584
+"same, no pole [L_nopole]",elevation_yz,48.0,south(-y),-1.0333541203160452
+"same, no pole [L_nopole]",elevation_yz,51.0,north(+y),-0.050082956619449615
+"same, no pole [L_nopole]",elevation_yz,51.0,south(-y),-0.8001646663803236
+"same, no pole [L_nopole]",elevation_yz,54.0,north(+y),0.42625942388039434
+"same, no pole [L_nopole]",elevation_yz,54.0,south(-y),-0.5992815787844517
+"same, no pole [L_nopole]",elevation_yz,57.0,north(+y),0.8417517803496086
+"same, no pole [L_nopole]",elevation_yz,57.0,south(-y),-0.42086563096119217
+"same, no pole [L_nopole]",elevation_yz,60.0,north(+y),1.1937046920673444
+"same, no pole [L_nopole]",elevation_yz,60.0,south(-y),-0.2544427747418404
+"same, no pole [L_nopole]",elevation_yz,63.0,north(+y),1.4793693347726538
+"same, no pole [L_nopole]",elevation_yz,63.0,south(-y),-0.08966429076053521
+"same, no pole [L_nopole]",elevation_yz,66.0,north(+y),1.6961899866300159
+"same, no pole [L_nopole]",elevation_yz,66.0,south(-y),0.08266047745492465
+"same, no pole [L_nopole]",elevation_yz,69.0,north(+y),1.8420745081106704
+"same, no pole [L_nopole]",elevation_yz,69.0,south(-y),0.2693758714122293
+"same, no pole [L_nopole]",elevation_yz,72.0,north(+y),1.9157109637476244
+"same, no pole [L_nopole]",elevation_yz,72.0,south(-y),0.4739545710699349
+"same, no pole [L_nopole]",elevation_yz,75.0,north(+y),1.9169572925840048
+"same, no pole [L_nopole]",elevation_yz,75.0,south(-y),0.6959630398291172
+"same, no pole [L_nopole]",elevation_yz,78.0,north(+y),1.8473406787163142
+"same, no pole [L_nopole]",elevation_yz,78.0,south(-y),0.9311713952553895
+"same, no pole [L_nopole]",elevation_yz,81.0,north(+y),1.71070109770229
+"same, no pole [L_nopole]",elevation_yz,81.0,south(-y),1.172294815718182
+"same, no pole [L_nopole]",elevation_yz,84.0,north(+y),1.5139776940100367
+"same, no pole [L_nopole]",elevation_yz,84.0,south(-y),1.410165799288217
+"same, no pole [L_nopole]",elevation_yz,87.0,north(+y),1.2680834194757675
+"same, no pole [L_nopole]",elevation_yz,87.0,south(-y),1.6349461520074295
+"same, no pole [L_nopole]",elevation_yz,90.0,north(+y),0.9886549028198494
+"same, no pole [L_nopole]",elevation_yz,90.0,south(-y),1.8371828918422162
+"same, no pole [L_nopole]",elevation_yz,93.0,north(+y),0.6963205618008922
+"same, no pole [L_nopole]",elevation_yz,93.0,south(-y),2.0085354969010263
+"same, no pole [L_nopole]",elevation_yz,96.0,north(+y),0.41577721898786413
+"same, no pole [L_nopole]",elevation_yz,96.0,south(-y),2.1421568476264494
+"same, no pole [L_nopole]",elevation_yz,99.0,north(+y),0.1731044893437545
+"same, no pole [L_nopole]",elevation_yz,99.0,south(-y),2.232817999094931
+"same, no pole [L_nopole]",elevation_yz,102.0,north(+y),-0.00884966884518105
+"same, no pole [L_nopole]",elevation_yz,102.0,south(-y),2.2768251734812543
+"same, no pole [L_nopole]",elevation_yz,105.0,north(+y),-0.11588965221296989
+"same, no pole [L_nopole]",elevation_yz,105.0,south(-y),2.2718375704357423
+"same, no pole [L_nopole]",elevation_yz,108.0,north(+y),-0.146406467829437
+"same, no pole [L_nopole]",elevation_yz,108.0,south(-y),2.2166379641855554
+"same, no pole [L_nopole]",elevation_yz,111.0,north(+y),-0.11177391265543528
+"same, no pole [L_nopole]",elevation_yz,111.0,south(-y),2.11087554264199
+"same, no pole [L_nopole]",elevation_yz,114.0,north(+y),-0.03293075205537948
+"same, no pole [L_nopole]",elevation_yz,114.0,south(-y),1.9548318641342854
+"same, no pole [L_nopole]",elevation_yz,117.0,north(+y),0.06489260245346369
+"same, no pole [L_nopole]",elevation_yz,117.0,south(-y),1.7491915682795387
+"same, no pole [L_nopole]",elevation_yz,120.0,north(+y),0.1570245974290674
+"same, no pole [L_nopole]",elevation_yz,120.0,south(-y),1.4948400538913689
+"same, no pole [L_nopole]",elevation_yz,123.0,north(+y),0.22235413306124402
+"same, no pole [L_nopole]",elevation_yz,123.0,south(-y),1.192684217023644
+"same, no pole [L_nopole]",elevation_yz,126.0,north(+y),0.2444515916852341
+"same, no pole [L_nopole]",elevation_yz,126.0,south(-y),0.8434970469041732
+"same, no pole [L_nopole]",elevation_yz,129.0,north(+y),0.2114307360108238
+"same, no pole [L_nopole]",elevation_yz,129.0,south(-y),0.44777589844280324
+"same, no pole [L_nopole]",elevation_yz,132.0,north(+y),0.1151879013058755
+"same, no pole [L_nopole]",elevation_yz,132.0,south(-y),0.00562596481735489
+"same, no pole [L_nopole]",elevation_yz,135.0,north(+y),-0.04953132614587276
+"same, no pole [L_nopole]",elevation_yz,135.0,south(-y),-0.4833198708485473
+"same, no pole [L_nopole]",elevation_yz,138.0,north(+y),-0.28598389444624833
+"same, no pole [L_nopole]",elevation_yz,138.0,south(-y),-1.020024152387602
+"same, no pole [L_nopole]",elevation_yz,141.0,north(+y),-0.5961470884334198
+"same, no pole [L_nopole]",elevation_yz,141.0,south(-y),-1.6060623631715933
+"same, no pole [L_nopole]",elevation_yz,144.0,north(+y),-0.9812895599205891
+"same, no pole [L_nopole]",elevation_yz,144.0,south(-y),-2.243704240688113
+"same, no pole [L_nopole]",elevation_yz,147.0,north(+y),-1.4423789185634952
+"same, no pole [L_nopole]",elevation_yz,147.0,south(-y),-2.9358369640144124
+"same, no pole [L_nopole]",elevation_yz,150.0,north(+y),-1.980419055742308
+"same, no pole [L_nopole]",elevation_yz,150.0,south(-y),-3.685870272895533
+"same, no pole [L_nopole]",elevation_yz,153.0,north(+y),-2.5966096733840334
+"same, no pole [L_nopole]",elevation_yz,153.0,south(-y),-4.497285353442656
+"same, no pole [L_nopole]",elevation_yz,156.0,north(+y),-3.292397228946289
+"same, no pole [L_nopole]",elevation_yz,156.0,south(-y),-5.3727025502131
+"same, no pole [L_nopole]",elevation_yz,159.0,north(+y),-4.069212858855806
+"same, no pole [L_nopole]",elevation_yz,159.0,south(-y),-6.311787416109739
+"same, no pole [L_nopole]",elevation_yz,162.0,north(+y),-4.927737687693899
+"same, no pole [L_nopole]",elevation_yz,162.0,south(-y),-7.306987982210033
+"same, no pole [L_nopole]",elevation_yz,165.0,north(+y),-5.866145988896493
+"same, no pole [L_nopole]",elevation_yz,165.0,south(-y),-8.335247999161131
+"same, no pole [L_nopole]",elevation_yz,168.0,north(+y),-6.8763721330399825
+"same, no pole [L_nopole]",elevation_yz,168.0,south(-y),-9.343656899117113
+"same, no pole [L_nopole]",elevation_yz,171.0,north(+y),-7.936711911308629
+"same, no pole [L_nopole]",elevation_yz,171.0,south(-y),-10.231031126275445
+"same, no pole [L_nopole]",elevation_yz,174.0,north(+y),-8.998688043685343
+"same, no pole [L_nopole]",elevation_yz,174.0,south(-y),-10.8429504509432
+"same, no pole [L_nopole]",elevation_yz,177.0,north(+y),-9.96871250852906
+"same, no pole [L_nopole]",elevation_yz,177.0,south(-y),-11.019374361483553
+"same, no pole [L_nopole]",elevation_yz,180.0,north(+y),-10.698278586213164
+"same, no pole [L_nopole]",elevation_yz,180.0,south(-y),-10.698277500078206
+"same, no pole [L_nopole]",horizon_az,0.0,,1.583134981982162
+"same, no pole [L_nopole]",horizon_az,5.0,,1.6197119054057552
+"same, no pole [L_nopole]",horizon_az,10.0,,1.656081566807012
+"same, no pole [L_nopole]",horizon_az,15.0,,1.6929727830807506
+"same, no pole [L_nopole]",horizon_az,20.0,,1.7305854106551168
+"same, no pole [L_nopole]",horizon_az,25.0,,1.7684345772662358
+"same, no pole [L_nopole]",horizon_az,30.0,,1.8052075837060761
+"same, no pole [L_nopole]",horizon_az,35.0,,1.8386713642981511
+"same, no pole [L_nopole]",horizon_az,40.0,,1.8656510899880234
+"same, no pole [L_nopole]",horizon_az,45.0,,1.882121058716952
+"same, no pole [L_nopole]",horizon_az,50.0,,1.8834390638028398
+"same, no pole [L_nopole]",horizon_az,55.0,,1.8647321520954496
+"same, no pole [L_nopole]",horizon_az,60.0,,1.8214265467944113
+"same, no pole [L_nopole]",horizon_az,65.0,,1.7498829036498589
+"same, no pole [L_nopole]",horizon_az,70.0,,1.6480708609274752
+"same, no pole [L_nopole]",horizon_az,75.0,,1.5162592993626065
+"same, no pole [L_nopole]",horizon_az,80.0,,1.357586939909551
+"same, no pole [L_nopole]",horizon_az,85.0,,1.1784706975473755
+"same, no pole [L_nopole]",horizon_az,90.0,,0.9886549028198494
+"same, no pole [L_nopole]",horizon_az,95.0,,0.8007384703872182
+"same, no pole [L_nopole]",horizon_az,100.0,,0.6289882890766102
+"same, no pole [L_nopole]",horizon_az,105.0,,0.4875210056796585
+"same, no pole [L_nopole]",horizon_az,110.0,,0.38808452019596756
+"same, no pole [L_nopole]",horizon_az,115.0,,0.3380617681351622
+"same, no pole [L_nopole]",horizon_az,120.0,,0.3393364303051713
+"same, no pole [L_nopole]",horizon_az,125.0,,0.3884146780589787
+"same, no pole [L_nopole]",horizon_az,130.0,,0.47762041472732325
+"same, no pole [L_nopole]",horizon_az,135.0,,0.5969061525641188
+"same, no pole [L_nopole]",horizon_az,140.0,,0.7356801655607309
+"same, no pole [L_nopole]",horizon_az,145.0,,0.8842128352572227
+"same, no pole [L_nopole]",horizon_az,150.0,,1.0345228222556713
+"same, no pole [L_nopole]",horizon_az,155.0,,1.1807526012925436
+"same, no pole [L_nopole]",horizon_az,160.0,,1.3191492110143874
+"same, no pole [L_nopole]",horizon_az,165.0,,1.4478159658611012
+"same, no pole [L_nopole]",horizon_az,170.0,,1.566298507188986
+"same, no pole [L_nopole]",horizon_az,175.0,,1.6751471034383574
+"same, no pole [L_nopole]",horizon_az,180.0,,1.7754766639970576
+"same, no pole [L_nopole]",horizon_az,185.0,,1.868606195524682
+"same, no pole [L_nopole]",horizon_az,190.0,,1.9557614985914096
+"same, no pole [L_nopole]",horizon_az,195.0,,2.037871258855961
+"same, no pole [L_nopole]",horizon_az,200.0,,2.115412699732796
+"same, no pole [L_nopole]",horizon_az,205.0,,2.18831149849677
+"same, no pole [L_nopole]",horizon_az,210.0,,2.2558656034267095
+"same, no pole [L_nopole]",horizon_az,215.0,,2.316671568286636
+"same, no pole [L_nopole]",horizon_az,220.0,,2.368606617226609
+"same, no pole [L_nopole]",horizon_az,225.0,,2.40887283794025
+"same, no pole [L_nopole]",horizon_az,230.0,,2.434149059612489
+"same, no pole [L_nopole]",horizon_az,235.0,,2.4409017824540893
+"same, no pole [L_nopole]",horizon_az,240.0,,2.4257909716382415
+"same, no pole [L_nopole]",horizon_az,245.0,,2.386201328201221
+"same, no pole [L_nopole]",horizon_az,250.0,,2.3207537070335023
+"same, no pole [L_nopole]",horizon_az,255.0,,2.229750878620055
+"same, no pole [L_nopole]",horizon_az,260.0,,2.1155131058129024
+"same, no pole [L_nopole]",horizon_az,265.0,,1.9824972736153628
+"same, no pole [L_nopole]",horizon_az,270.0,,1.8371828918422162
+"same, no pole [L_nopole]",horizon_az,275.0,,1.6876857875807652
+"same, no pole [L_nopole]",horizon_az,280.0,,1.543044415589686
+"same, no pole [L_nopole]",horizon_az,285.0,,1.4122252497153645
+"same, no pole [L_nopole]",horizon_az,290.0,,1.3029902443728572
+"same, no pole [L_nopole]",horizon_az,295.0,,1.2208414721004583
+"same, no pole [L_nopole]",horizon_az,300.0,,1.1683369652420288
+"same, no pole [L_nopole]",horizon_az,305.0,,1.1449582219375678
+"same, no pole [L_nopole]",horizon_az,310.0,,1.1475410821779308
+"same, no pole [L_nopole]",horizon_az,315.0,,1.1711013930766003
+"same, no pole [L_nopole]",horizon_az,320.0,,1.2098228821835635
+"same, no pole [L_nopole]",horizon_az,325.0,,1.2579421120083074
+"same, no pole [L_nopole]",horizon_az,330.0,,1.3104301691620792
+"same, no pole [L_nopole]",horizon_az,335.0,,1.363393937452289
+"same, no pole [L_nopole]",horizon_az,340.0,,1.4142260591020606
+"same, no pole [L_nopole]",horizon_az,345.0,,1.4615673799908784
+"same, no pole [L_nopole]",horizon_az,350.0,,1.505105723809982
+"same, no pole [L_nopole]",horizon_az,355.0,,1.5453120762413182
+"1/4-wave, case as ground [L_quarter]",elevation_yz,0.0,north(+y),-7.2099591149872335
+"1/4-wave, case as ground [L_quarter]",elevation_yz,0.0,south(-y),-7.209959371208844
+"1/4-wave, case as ground [L_quarter]",elevation_yz,3.0,north(+y),-7.177347028494731
+"1/4-wave, case as ground [L_quarter]",elevation_yz,3.0,south(-y),-7.168253652146826
+"1/4-wave, case as ground [L_quarter]",elevation_yz,6.0,north(+y),-7.086774247072042
+"1/4-wave, case as ground [L_quarter]",elevation_yz,6.0,south(-y),-7.039464349842278
+"1/4-wave, case as ground [L_quarter]",elevation_yz,9.0,north(+y),-6.9549702760770815
+"1/4-wave, case as ground [L_quarter]",elevation_yz,9.0,south(-y),-6.817676533019812
+"1/4-wave, case as ground [L_quarter]",elevation_yz,12.0,north(+y),-6.796766890438546
+"1/4-wave, case as ground [L_quarter]",elevation_yz,12.0,south(-y),-6.505888575811599
+"1/4-wave, case as ground [L_quarter]",elevation_yz,15.0,north(+y),-6.623950975502675
+"1/4-wave, case as ground [L_quarter]",elevation_yz,15.0,south(-y),-6.115938320790911
+"1/4-wave, case as ground [L_quarter]",elevation_yz,18.0,north(+y),-6.445128778932478
+"1/4-wave, case as ground [L_quarter]",elevation_yz,18.0,south(-y),-5.666379927242129
+"1/4-wave, case as ground [L_quarter]",elevation_yz,21.0,north(+y),-6.266158713975941
+"1/4-wave, case as ground [L_quarter]",elevation_yz,21.0,south(-y),-5.179215180885323
+"1/4-wave, case as ground [L_quarter]",elevation_yz,24.0,north(+y),-6.090994130474235
+"1/4-wave, case as ground [L_quarter]",elevation_yz,24.0,south(-y),-4.676841796138134
+"1/4-wave, case as ground [L_quarter]",elevation_yz,27.0,north(+y),-5.922573412003964
+"1/4-wave, case as ground [L_quarter]",elevation_yz,27.0,south(-y),-4.179872185737547
+"1/4-wave, case as ground [L_quarter]",elevation_yz,30.0,north(+y),-5.763726868265062
+"1/4-wave, case as ground [L_quarter]",elevation_yz,30.0,south(-y),-3.7060605798846753
+"1/4-wave, case as ground [L_quarter]",elevation_yz,33.0,north(+y),-5.617879469903537
+"1/4-wave, case as ground [L_quarter]",elevation_yz,33.0,south(-y),-3.2700773075683225
+"1/4-wave, case as ground [L_quarter]",elevation_yz,36.0,north(+y),-5.48946334529679
+"1/4-wave, case as ground [L_quarter]",elevation_yz,36.0,south(-y),-2.883746916871057
+"1/4-wave, case as ground [L_quarter]",elevation_yz,39.0,north(+y),-5.383945344078322
+"1/4-wave, case as ground [L_quarter]",elevation_yz,39.0,south(-y),-2.556484538990898
+"1/4-wave, case as ground [L_quarter]",elevation_yz,42.0,north(+y),-5.307426554375979
+"1/4-wave, case as ground [L_quarter]",elevation_yz,42.0,south(-y),-2.2957588406750857
+"1/4-wave, case as ground [L_quarter]",elevation_yz,45.0,north(+y),-5.265830706100743
+"1/4-wave, case as ground [L_quarter]",elevation_yz,45.0,south(-y),-2.1074561035426442
+"1/4-wave, case as ground [L_quarter]",elevation_yz,48.0,north(+y),-5.263720287348145
+"1/4-wave, case as ground [L_quarter]",elevation_yz,48.0,south(-y),-1.9961236733629373
+"1/4-wave, case as ground [L_quarter]",elevation_yz,51.0,north(+y),-5.3028065928536625
+"1/4-wave, case as ground [L_quarter]",elevation_yz,51.0,south(-y),-1.9650565665307818
+"1/4-wave, case as ground [L_quarter]",elevation_yz,54.0,north(+y),-5.380274214862649
+"1/4-wave, case as ground [L_quarter]",elevation_yz,54.0,south(-y),-2.016185522749763
+"1/4-wave, case as ground [L_quarter]",elevation_yz,57.0,north(+y),-5.4871406548093296
+"1/4-wave, case as ground [L_quarter]",elevation_yz,57.0,south(-y),-2.1497121311027065
+"1/4-wave, case as ground [L_quarter]",elevation_yz,60.0,north(+y),-5.607160641276112
+"1/4-wave, case as ground [L_quarter]",elevation_yz,60.0,south(-y),-2.363370109996967
+"1/4-wave, case as ground [L_quarter]",elevation_yz,63.0,north(+y),-5.71721737021862
+"1/4-wave, case as ground [L_quarter]",elevation_yz,63.0,south(-y),-2.65115150277006
+"1/4-wave, case as ground [L_quarter]",elevation_yz,66.0,north(+y),-5.790314425556531
+"1/4-wave, case as ground [L_quarter]",elevation_yz,66.0,south(-y),-3.0012409499538957
+"1/4-wave, case as ground [L_quarter]",elevation_yz,69.0,north(+y),-5.801786264614613
+"1/4-wave, case as ground [L_quarter]",elevation_yz,69.0,south(-y),-3.393018379677384
+"1/4-wave, case as ground [L_quarter]",elevation_yz,72.0,north(+y),-5.737311803553635
+"1/4-wave, case as ground [L_quarter]",elevation_yz,72.0,south(-y),-3.7933673333212674
+"1/4-wave, case as ground [L_quarter]",elevation_yz,75.0,north(+y),-5.599045363347609
+"1/4-wave, case as ground [L_quarter]",elevation_yz,75.0,south(-y),-4.153765519194413
+"1/4-wave, case as ground [L_quarter]",elevation_yz,78.0,north(+y),-5.406121012222642
+"1/4-wave, case as ground [L_quarter]",elevation_yz,78.0,south(-y),-4.4118866522435995
+"1/4-wave, case as ground [L_quarter]",elevation_yz,81.0,north(+y),-5.189219736631559
+"1/4-wave, case as ground [L_quarter]",elevation_yz,81.0,south(-y),-4.502858023830563
+"1/4-wave, case as ground [L_quarter]",elevation_yz,84.0,north(+y),-4.982464654169343
+"1/4-wave, case as ground [L_quarter]",elevation_yz,84.0,south(-y),-4.380979724141575
+"1/4-wave, case as ground [L_quarter]",elevation_yz,87.0,north(+y),-4.816606520675056
+"1/4-wave, case as ground [L_quarter]",elevation_yz,87.0,south(-y),-4.040771500923051
+"1/4-wave, case as ground [L_quarter]",elevation_yz,90.0,north(+y),-4.715203342761075
+"1/4-wave, case as ground [L_quarter]",elevation_yz,90.0,south(-y),-3.5202083785563705
+"1/4-wave, case as ground [L_quarter]",elevation_yz,93.0,north(+y),-4.693449543808833
+"1/4-wave, case as ground [L_quarter]",elevation_yz,93.0,south(-y),-2.88311034749814
+"1/4-wave, case as ground [L_quarter]",elevation_yz,96.0,north(+y),-4.758423424948112
+"1/4-wave, case as ground [L_quarter]",elevation_yz,96.0,south(-y),-2.1959176373021005
+"1/4-wave, case as ground [L_quarter]",elevation_yz,99.0,north(+y),-4.909918501522738
+"1/4-wave, case as ground [L_quarter]",elevation_yz,99.0,south(-y),-1.5131918547688452
+"1/4-wave, case as ground [L_quarter]",elevation_yz,102.0,north(+y),-5.141230394857349
+"1/4-wave, case as ground [L_quarter]",elevation_yz,102.0,south(-y),-0.8738034933063582
+"1/4-wave, case as ground [L_quarter]",elevation_yz,105.0,north(+y),-5.4400201458689015
+"1/4-wave, case as ground [L_quarter]",elevation_yz,105.0,south(-y),-0.3030603111103047
+"1/4-wave, case as ground [L_quarter]",elevation_yz,108.0,north(+y),-5.789373881610651
+"1/4-wave, case as ground [L_quarter]",elevation_yz,108.0,south(-y),0.18360915139435677
+"1/4-wave, case as ground [L_quarter]",elevation_yz,111.0,north(+y),-6.16945645302354
+"1/4-wave, case as ground [L_quarter]",elevation_yz,111.0,south(-y),0.5773842534124997
+"1/4-wave, case as ground [L_quarter]",elevation_yz,114.0,north(+y),-6.559957547847393
+"1/4-wave, case as ground [L_quarter]",elevation_yz,114.0,south(-y),0.8737433701532025
+"1/4-wave, case as ground [L_quarter]",elevation_yz,117.0,north(+y),-6.943141937603063
+"1/4-wave, case as ground [L_quarter]",elevation_yz,117.0,south(-y),1.0709532483206874
+"1/4-wave, case as ground [L_quarter]",elevation_yz,120.0,north(+y),-7.306815419972365
+"1/4-wave, case as ground [L_quarter]",elevation_yz,120.0,south(-y),1.1691655947465054
+"1/4-wave, case as ground [L_quarter]",elevation_yz,123.0,north(+y),-7.646032782338983
+"1/4-wave, case as ground [L_quarter]",elevation_yz,123.0,south(-y),1.1698841715388044
+"1/4-wave, case as ground [L_quarter]",elevation_yz,126.0,north(+y),-7.962846422975794
+"1/4-wave, case as ground [L_quarter]",elevation_yz,126.0,south(-y),1.0756748516210222
+"1/4-wave, case as ground [L_quarter]",elevation_yz,129.0,north(+y),-8.264066370796373
+"1/4-wave, case as ground [L_quarter]",elevation_yz,129.0,south(-y),0.8900329284282559
+"1/4-wave, case as ground [L_quarter]",elevation_yz,132.0,north(+y),-8.557938520133835
+"1/4-wave, case as ground [L_quarter]",elevation_yz,132.0,south(-y),0.6173650758517175
+"1/4-wave, case as ground [L_quarter]",elevation_yz,135.0,north(+y),-8.850848281750546
+"1/4-wave, case as ground [L_quarter]",elevation_yz,135.0,south(-y),0.26302868452253525
+"1/4-wave, case as ground [L_quarter]",elevation_yz,138.0,north(+y),-9.144809855491165
+"1/4-wave, case as ground [L_quarter]",elevation_yz,138.0,south(-y),-0.16656763189499404
+"1/4-wave, case as ground [L_quarter]",elevation_yz,141.0,north(+y),-9.436036959795988
+"1/4-wave, case as ground [L_quarter]",elevation_yz,141.0,south(-y),-0.6638349801951843
+"1/4-wave, case as ground [L_quarter]",elevation_yz,144.0,north(+y),-9.71467346205512
+"1/4-wave, case as ground [L_quarter]",elevation_yz,144.0,south(-y),-1.2198805844704794
+"1/4-wave, case as ground [L_quarter]",elevation_yz,147.0,north(+y),-9.965653721671666
+"1/4-wave, case as ground [L_quarter]",elevation_yz,147.0,south(-y),-1.8243908953226862
+"1/4-wave, case as ground [L_quarter]",elevation_yz,150.0,north(+y),-10.170796967163165
+"1/4-wave, case as ground [L_quarter]",elevation_yz,150.0,south(-y),-2.465673776470761
+"1/4-wave, case as ground [L_quarter]",elevation_yz,153.0,north(+y),-10.311983205302479
+"1/4-wave, case as ground [L_quarter]",elevation_yz,153.0,south(-y),-3.130817720023704
+"1/4-wave, case as ground [L_quarter]",elevation_yz,156.0,north(+y),-10.374868462126908
+"1/4-wave, case as ground [L_quarter]",elevation_yz,156.0,south(-y),-3.806151146791289
+"1/4-wave, case as ground [L_quarter]",elevation_yz,159.0,north(+y),-10.351943680988384
+"1/4-wave, case as ground [L_quarter]",elevation_yz,159.0,south(-y),-4.477969702636879
+"1/4-wave, case as ground [L_quarter]",elevation_yz,162.0,north(+y),-10.243797000105161
+"1/4-wave, case as ground [L_quarter]",elevation_yz,162.0,south(-y),-5.133567464312719
+"1/4-wave, case as ground [L_quarter]",elevation_yz,165.0,north(+y),-10.058037929189085
+"1/4-wave, case as ground [L_quarter]",elevation_yz,165.0,south(-y),-5.762365051547481
+"1/4-wave, case as ground [L_quarter]",elevation_yz,168.0,north(+y),-9.806445816162448
+"1/4-wave, case as ground [L_quarter]",elevation_yz,168.0,south(-y),-6.356856789101094
+"1/4-wave, case as ground [L_quarter]",elevation_yz,171.0,north(+y),-9.501642772317533
+"1/4-wave, case as ground [L_quarter]",elevation_yz,171.0,south(-y),-6.913102896147711
+"1/4-wave, case as ground [L_quarter]",elevation_yz,174.0,north(+y),-9.154341280374801
+"1/4-wave, case as ground [L_quarter]",elevation_yz,174.0,south(-y),-7.43052424389592
+"1/4-wave, case as ground [L_quarter]",elevation_yz,177.0,north(+y),-8.771785244061808
+"1/4-wave, case as ground [L_quarter]",elevation_yz,177.0,south(-y),-7.9109799309901065
+"1/4-wave, case as ground [L_quarter]",elevation_yz,180.0,north(+y),-8.357332726972446
+"1/4-wave, case as ground [L_quarter]",elevation_yz,180.0,south(-y),-8.357334618545153
+"1/4-wave, case as ground [L_quarter]",horizon_az,0.0,,1.0599181286216888
+"1/4-wave, case as ground [L_quarter]",horizon_az,5.0,,1.2085166137968695
+"1/4-wave, case as ground [L_quarter]",horizon_az,10.0,,1.3142453053079612
+"1/4-wave, case as ground [L_quarter]",horizon_az,15.0,,1.3782893012985487
+"1/4-wave, case as ground [L_quarter]",horizon_az,20.0,,1.4007825169596502
+"1/4-wave, case as ground [L_quarter]",horizon_az,25.0,,1.3806715004086787
+"1/4-wave, case as ground [L_quarter]",horizon_az,30.0,,1.3155696497295466
+"1/4-wave, case as ground [L_quarter]",horizon_az,35.0,,1.2016253193360433
+"1/4-wave, case as ground [L_quarter]",horizon_az,40.0,,1.0333871083966537
+"1/4-wave, case as ground [L_quarter]",horizon_az,45.0,,0.8037247278148301
+"1/4-wave, case as ground [L_quarter]",horizon_az,50.0,,0.5039232435389727
+"1/4-wave, case as ground [L_quarter]",horizon_az,55.0,,0.12403974231087883
+"1/4-wave, case as ground [L_quarter]",horizon_az,60.0,,-0.3462416696371625
+"1/4-wave, case as ground [L_quarter]",horizon_az,65.0,,-0.9158807018673722
+"1/4-wave, case as ground [L_quarter]",horizon_az,70.0,,-1.5891214468857608
+"1/4-wave, case as ground [L_quarter]",horizon_az,75.0,,-2.358970258794181
+"1/4-wave, case as ground [L_quarter]",horizon_az,80.0,,-3.1951341137207394
+"1/4-wave, case as ground [L_quarter]",horizon_az,85.0,,-4.024955614125111
+"1/4-wave, case as ground [L_quarter]",horizon_az,90.0,,-4.715203342761075
+"1/4-wave, case as ground [L_quarter]",horizon_az,95.0,,-5.088185264163277
+"1/4-wave, case as ground [L_quarter]",horizon_az,100.0,,-5.012340873470381
+"1/4-wave, case as ground [L_quarter]",horizon_az,105.0,,-4.508666649902607
+"1/4-wave, case as ground [L_quarter]",horizon_az,110.0,,-3.732523916071937
+"1/4-wave, case as ground [L_quarter]",horizon_az,115.0,,-2.8575445860608193
+"1/4-wave, case as ground [L_quarter]",horizon_az,120.0,,-2.0028532535881562
+"1/4-wave, case as ground [L_quarter]",horizon_az,125.0,,-1.229511126180454
+"1/4-wave, case as ground [L_quarter]",horizon_az,130.0,,-0.560789224908056
+"1/4-wave, case as ground [L_quarter]",horizon_az,135.0,,0.0002277945334929458
+"1/4-wave, case as ground [L_quarter]",horizon_az,140.0,,0.4601658692203574
+"1/4-wave, case as ground [L_quarter]",horizon_az,145.0,,0.8298561467281353
+"1/4-wave, case as ground [L_quarter]",horizon_az,150.0,,1.1216355012908306
+"1/4-wave, case as ground [L_quarter]",horizon_az,155.0,,1.348006110682626
+"1/4-wave, case as ground [L_quarter]",horizon_az,160.0,,1.5209454434035041
+"1/4-wave, case as ground [L_quarter]",horizon_az,165.0,,1.6514462390812712
+"1/4-wave, case as ground [L_quarter]",horizon_az,170.0,,1.7491339642600647
+"1/4-wave, case as ground [L_quarter]",horizon_az,175.0,,1.8218687783677905
+"1/4-wave, case as ground [L_quarter]",horizon_az,180.0,,1.8753828952480336
+"1/4-wave, case as ground [L_quarter]",horizon_az,185.0,,1.9130155715945731
+"1/4-wave, case as ground [L_quarter]",horizon_az,190.0,,1.9356191333830242
+"1/4-wave, case as ground [L_quarter]",horizon_az,195.0,,1.9416642259008148
+"1/4-wave, case as ground [L_quarter]",horizon_az,200.0,,1.9275357185863884
+"1/4-wave, case as ground [L_quarter]",horizon_az,205.0,,1.887962665285981
+"1/4-wave, case as ground [L_quarter]",horizon_az,210.0,,1.8164857192809527
+"1/4-wave, case as ground [L_quarter]",horizon_az,215.0,,1.705941295848877
+"1/4-wave, case as ground [L_quarter]",horizon_az,220.0,,1.548893699761766
+"1/4-wave, case as ground [L_quarter]",horizon_az,225.0,,1.3380280757501386
+"1/4-wave, case as ground [L_quarter]",horizon_az,230.0,,1.0665334859362803
+"1/4-wave, case as ground [L_quarter]",horizon_az,235.0,,0.72845714856389
+"1/4-wave, case as ground [L_quarter]",horizon_az,240.0,,0.3191018624053432
+"1/4-wave, case as ground [L_quarter]",horizon_az,245.0,,-0.16447394248402494
+"1/4-wave, case as ground [L_quarter]",horizon_az,250.0,,-0.7227261025304503
+"1/4-wave, case as ground [L_quarter]",horizon_az,255.0,,-1.3522991634598027
+"1/4-wave, case as ground [L_quarter]",horizon_az,260.0,,-2.043798014677697
+"1/4-wave, case as ground [L_quarter]",horizon_az,265.0,,-2.7779725254501217
+"1/4-wave, case as ground [L_quarter]",horizon_az,270.0,,-3.5202083785563705
+"1/4-wave, case as ground [L_quarter]",horizon_az,275.0,,-4.214552765181584
+"1/4-wave, case as ground [L_quarter]",horizon_az,280.0,,-4.782514087505036
+"1/4-wave, case as ground [L_quarter]",horizon_az,285.0,,-5.136166600079744
+"1/4-wave, case as ground [L_quarter]",horizon_az,290.0,,-5.210603396564536
+"1/4-wave, case as ground [L_quarter]",horizon_az,295.0,,-4.998357189663371
+"1/4-wave, case as ground [L_quarter]",horizon_az,300.0,,-4.553587447748434
+"1/4-wave, case as ground [L_quarter]",horizon_az,305.0,,-3.9614676549211087
+"1/4-wave, case as ground [L_quarter]",horizon_az,310.0,,-3.3028758377986573
+"1/4-wave, case as ground [L_quarter]",horizon_az,315.0,,-2.6371006849898313
+"1/4-wave, case as ground [L_quarter]",horizon_az,320.0,,-2.0009362076554646
+"1/4-wave, case as ground [L_quarter]",horizon_az,325.0,,-1.414368243868288
+"1/4-wave, case as ground [L_quarter]",horizon_az,330.0,,-0.8865676073414979
+"1/4-wave, case as ground [L_quarter]",horizon_az,335.0,,-0.42032066539026414
+"1/4-wave, case as ground [L_quarter]",horizon_az,340.0,,-0.014855822471499969
+"1/4-wave, case as ground [L_quarter]",horizon_az,345.0,,0.3324388035421312
+"1/4-wave, case as ground [L_quarter]",horizon_az,350.0,,0.6249749145414388
+"1/4-wave, case as ground [L_quarter]",horizon_az,355.0,,0.8663485781842023
+sleeve side-mounted (east wall) [L_side],elevation_yz,0.0,north(+y),-12.563727994388723
+sleeve side-mounted (east wall) [L_side],elevation_yz,0.0,south(-y),-12.563727856154141
+sleeve side-mounted (east wall) [L_side],elevation_yz,3.0,north(+y),-13.160970033995905
+sleeve side-mounted (east wall) [L_side],elevation_yz,3.0,south(-y),-11.508206324161467
+sleeve side-mounted (east wall) [L_side],elevation_yz,6.0,north(+y),-13.101400721673093
+sleeve side-mounted (east wall) [L_side],elevation_yz,6.0,south(-y),-10.25541062866618
+sleeve side-mounted (east wall) [L_side],elevation_yz,9.0,north(+y),-12.438971978902423
+sleeve side-mounted (east wall) [L_side],elevation_yz,9.0,south(-y),-8.98126837792801
+sleeve side-mounted (east wall) [L_side],elevation_yz,12.0,north(+y),-11.420183916259177
+sleeve side-mounted (east wall) [L_side],elevation_yz,12.0,south(-y),-7.770288219948367
+sleeve side-mounted (east wall) [L_side],elevation_yz,15.0,north(+y),-10.275768089495628
+sleeve side-mounted (east wall) [L_side],elevation_yz,15.0,south(-y),-6.653598581693739
+sleeve side-mounted (east wall) [L_side],elevation_yz,18.0,north(+y),-9.136466864380644
+sleeve side-mounted (east wall) [L_side],elevation_yz,18.0,south(-y),-5.637571707197693
+sleeve side-mounted (east wall) [L_side],elevation_yz,21.0,north(+y),-8.056009370956076
+sleeve side-mounted (east wall) [L_side],elevation_yz,21.0,south(-y),-4.7185271340076875
+sleeve side-mounted (east wall) [L_side],elevation_yz,24.0,north(+y),-7.0482059300227675
+sleeve side-mounted (east wall) [L_side],elevation_yz,24.0,south(-y),-3.8892916517939984
+sleeve side-mounted (east wall) [L_side],elevation_yz,27.0,north(+y),-6.109984842911674
+sleeve side-mounted (east wall) [L_side],elevation_yz,27.0,south(-y),-3.141855780133367
+sleeve side-mounted (east wall) [L_side],elevation_yz,30.0,north(+y),-5.232878562202211
+sleeve side-mounted (east wall) [L_side],elevation_yz,30.0,south(-y),-2.4683123365624255
+sleeve side-mounted (east wall) [L_side],elevation_yz,33.0,north(+y),-4.408449474240912
+sleeve side-mounted (east wall) [L_side],elevation_yz,33.0,south(-y),-1.8610701709542268
+sleeve side-mounted (east wall) [L_side],elevation_yz,36.0,north(+y),-3.6308253914631012
+sleeve side-mounted (east wall) [L_side],elevation_yz,36.0,south(-y),-1.3127707132633204
+sleeve side-mounted (east wall) [L_side],elevation_yz,39.0,north(+y),-2.8977177856522305
+sleeve side-mounted (east wall) [L_side],elevation_yz,39.0,south(-y),-0.8161365797052034
+sleeve side-mounted (east wall) [L_side],elevation_yz,42.0,north(+y),-2.210555781762877
+sleeve side-mounted (east wall) [L_side],elevation_yz,42.0,south(-y),-0.3638860297735091
+sleeve side-mounted (east wall) [L_side],elevation_yz,45.0,north(+y),-1.5739760998863563
+sleeve side-mounted (east wall) [L_side],elevation_yz,45.0,south(-y),0.05123242692738493
+sleeve side-mounted (east wall) [L_side],elevation_yz,48.0,north(+y),-0.9949267123459107
+sleeve side-mounted (east wall) [L_side],elevation_yz,48.0,south(-y),0.43620241051271375
+sleeve side-mounted (east wall) [L_side],elevation_yz,51.0,north(+y),-0.4815946463585166
+sleeve side-mounted (east wall) [L_side],elevation_yz,51.0,south(-y),0.7972820363227564
+sleeve side-mounted (east wall) [L_side],elevation_yz,54.0,north(+y),-0.04231342207580049
+sleeve side-mounted (east wall) [L_side],elevation_yz,54.0,south(-y),1.1393691832748134
+sleeve side-mounted (east wall) [L_side],elevation_yz,57.0,north(+y),0.3154246154700621
+sleeve side-mounted (east wall) [L_side],elevation_yz,57.0,south(-y),1.465290479106157
+sleeve side-mounted (east wall) [L_side],elevation_yz,60.0,north(+y),0.5858676298376134
+sleeve side-mounted (east wall) [L_side],elevation_yz,60.0,south(-y),1.7751831537227525
+sleeve side-mounted (east wall) [L_side],elevation_yz,63.0,north(+y),0.7658231870596411
+sleeve side-mounted (east wall) [L_side],elevation_yz,63.0,south(-y),2.0661859223169436
+sleeve side-mounted (east wall) [L_side],elevation_yz,66.0,north(+y),0.8554770061540672
+sleeve side-mounted (east wall) [L_side],elevation_yz,66.0,south(-y),2.332554894568701
+sleeve side-mounted (east wall) [L_side],elevation_yz,69.0,north(+y),0.8592386807722497
+sleeve side-mounted (east wall) [L_side],elevation_yz,69.0,south(-y),2.5662626515196756
+sleeve side-mounted (east wall) [L_side],elevation_yz,72.0,north(+y),0.7865481081501886
+sleeve side-mounted (east wall) [L_side],elevation_yz,72.0,south(-y),2.7580001614410605
+sleeve side-mounted (east wall) [L_side],elevation_yz,75.0,north(+y),0.6523958965457577
+sleeve side-mounted (east wall) [L_side],elevation_yz,75.0,south(-y),2.8984500754721814
+sleeve side-mounted (east wall) [L_side],elevation_yz,78.0,north(+y),0.4770741806374274
+sleeve side-mounted (east wall) [L_side],elevation_yz,78.0,south(-y),2.979735265869714
+sleeve side-mounted (east wall) [L_side],elevation_yz,81.0,north(+y),0.28449470166666274
+sleeve side-mounted (east wall) [L_side],elevation_yz,81.0,south(-y),2.9969614062009615
+sleeve side-mounted (east wall) [L_side],elevation_yz,84.0,north(+y),0.0985688612862362
+sleeve side-mounted (east wall) [L_side],elevation_yz,84.0,south(-y),2.949918391021205
+sleeve side-mounted (east wall) [L_side],elevation_yz,87.0,north(+y),-0.06196680777225823
+sleeve side-mounted (east wall) [L_side],elevation_yz,87.0,south(-y),2.844898755895606
+sleeve side-mounted (east wall) [L_side],elevation_yz,90.0,north(+y),-0.18861064246285913
+sleeve side-mounted (east wall) [L_side],elevation_yz,90.0,south(-y),2.6964490074276783
+sleeve side-mounted (east wall) [L_side],elevation_yz,93.0,north(+y),-0.28561071545161953
+sleeve side-mounted (east wall) [L_side],elevation_yz,93.0,south(-y),2.5283931284934793
+sleeve side-mounted (east wall) [L_side],elevation_yz,96.0,north(+y),-0.3685212625021165
+sleeve side-mounted (east wall) [L_side],elevation_yz,96.0,south(-y),2.372781834477111
+sleeve side-mounted (east wall) [L_side],elevation_yz,99.0,north(+y),-0.45959140295539797
+sleeve side-mounted (east wall) [L_side],elevation_yz,99.0,south(-y),2.2651372724459957
+sleeve side-mounted (east wall) [L_side],elevation_yz,102.0,north(+y),-0.5822925565594798
+sleeve side-mounted (east wall) [L_side],elevation_yz,102.0,south(-y),2.2354764657361685
+sleeve side-mounted (east wall) [L_side],elevation_yz,105.0,north(+y),-0.7570061856595507
+sleeve side-mounted (east wall) [L_side],elevation_yz,105.0,south(-y),2.297883125700605
+sleeve side-mounted (east wall) [L_side],elevation_yz,108.0,north(+y),-0.9985944053029872
+sleeve side-mounted (east wall) [L_side],elevation_yz,108.0,south(-y),2.4443584829187666
+sleeve side-mounted (east wall) [L_side],elevation_yz,111.0,north(+y),-1.315559080357983
+sleeve side-mounted (east wall) [L_side],elevation_yz,111.0,south(-y),2.6471401663255505
+sleeve side-mounted (east wall) [L_side],elevation_yz,114.0,north(+y),-1.7100696046526376
+sleeve side-mounted (east wall) [L_side],elevation_yz,114.0,south(-y),2.867733866765614
+sleeve side-mounted (east wall) [L_side],elevation_yz,117.0,north(+y),-2.1783346802723837
+sleeve side-mounted (east wall) [L_side],elevation_yz,117.0,south(-y),3.0669205840102802
+sleeve side-mounted (east wall) [L_side],elevation_yz,120.0,north(+y),-2.7110236166705173
+sleeve side-mounted (east wall) [L_side],elevation_yz,120.0,south(-y),3.211321556146099
+sleeve side-mounted (east wall) [L_side],elevation_yz,123.0,north(+y),-3.2937141270303343
+sleeve side-mounted (east wall) [L_side],elevation_yz,123.0,south(-y),3.275764209124735
+sleeve side-mounted (east wall) [L_side],elevation_yz,126.0,north(+y),-3.9075626062154356
+sleeve side-mounted (east wall) [L_side],elevation_yz,126.0,south(-y),3.2428700143556877
+sleeve side-mounted (east wall) [L_side],elevation_yz,129.0,north(+y),-4.530465581625472
+sleeve side-mounted (east wall) [L_side],elevation_yz,129.0,south(-y),3.1014913825820685
+sleeve side-mounted (east wall) [L_side],elevation_yz,132.0,north(+y),-5.139030116411232
+sleeve side-mounted (east wall) [L_side],elevation_yz,132.0,south(-y),2.844975173998381
+sleeve side-mounted (east wall) [L_side],elevation_yz,135.0,north(+y),-5.711345138871632
+sleeve side-mounted (east wall) [L_side],elevation_yz,135.0,south(-y),2.469739133465882
+sleeve side-mounted (east wall) [L_side],elevation_yz,138.0,north(+y),-6.230184294941798
+sleeve side-mounted (east wall) [L_side],elevation_yz,138.0,south(-y),1.9741958536784667
+sleeve side-mounted (east wall) [L_side],elevation_yz,141.0,north(+y),-6.6856342741169055
+sleeve side-mounted (east wall) [L_side],elevation_yz,141.0,south(-y),1.3580765347116295
+sleeve side-mounted (east wall) [L_side],elevation_yz,144.0,north(+y),-7.076301520619042
+sleeve side-mounted (east wall) [L_side],elevation_yz,144.0,south(-y),0.6220708718846789
+sleeve side-mounted (east wall) [L_side],elevation_yz,147.0,north(+y),-7.408598815367263
+sleeve side-mounted (east wall) [L_side],elevation_yz,147.0,south(-y),-0.2321573993090396
+sleeve side-mounted (east wall) [L_side],elevation_yz,150.0,north(+y),-7.694589875673988
+sleeve side-mounted (east wall) [L_side],elevation_yz,150.0,south(-y),-1.2015303172931477
+sleeve side-mounted (east wall) [L_side],elevation_yz,153.0,north(+y),-7.94931260641543
+sleeve side-mounted (east wall) [L_side],elevation_yz,153.0,south(-y),-2.2803968692493153
+sleeve side-mounted (east wall) [L_side],elevation_yz,156.0,north(+y),-8.18844733129035
+sleeve side-mounted (east wall) [L_side],elevation_yz,156.0,south(-y),-3.458245613584464
+sleeve side-mounted (east wall) [L_side],elevation_yz,159.0,north(+y),-8.426658006776632
+sleeve side-mounted (east wall) [L_side],elevation_yz,159.0,south(-y),-4.715571972732318
+sleeve side-mounted (east wall) [L_side],elevation_yz,162.0,north(+y),-8.676504060385245
+sleeve side-mounted (east wall) [L_side],elevation_yz,162.0,south(-y),-6.0171912540071055
+sleeve side-mounted (east wall) [L_side],elevation_yz,165.0,north(+y),-8.94738226249663
+sleeve side-mounted (east wall) [L_side],elevation_yz,165.0,south(-y),-7.303354663325784
+sleeve side-mounted (east wall) [L_side],elevation_yz,168.0,north(+y),-9.243904144899892
+sleeve side-mounted (east wall) [L_side],elevation_yz,168.0,south(-y),-8.4832273895901
+sleeve side-mounted (east wall) [L_side],elevation_yz,171.0,north(+y),-9.56287692774029
+sleeve side-mounted (east wall) [L_side],elevation_yz,171.0,south(-y),-9.443435060619272
+sleeve side-mounted (east wall) [L_side],elevation_yz,174.0,north(+y),-9.887993112681025
+sleeve side-mounted (east wall) [L_side],elevation_yz,174.0,south(-y),-10.085634411716955
+sleeve side-mounted (east wall) [L_side],elevation_yz,177.0,north(+y),-10.181850265273617
+sleeve side-mounted (east wall) [L_side],elevation_yz,177.0,south(-y),-10.378996256056805
+sleeve side-mounted (east wall) [L_side],elevation_yz,180.0,north(+y),-10.377547690934177
+sleeve side-mounted (east wall) [L_side],elevation_yz,180.0,south(-y),-10.377546981134145
+sleeve side-mounted (east wall) [L_side],horizon_az,0.0,,3.229145661971261
+sleeve side-mounted (east wall) [L_side],horizon_az,5.0,,3.3632082135250507
+sleeve side-mounted (east wall) [L_side],horizon_az,10.0,,3.48661773996994
+sleeve side-mounted (east wall) [L_side],horizon_az,15.0,,3.5916811838405387
+sleeve side-mounted (east wall) [L_side],horizon_az,20.0,,3.6709239896895705
+sleeve side-mounted (east wall) [L_side],horizon_az,25.0,,3.717477709972151
+sleeve side-mounted (east wall) [L_side],horizon_az,30.0,,3.7254270619137904
+sleeve side-mounted (east wall) [L_side],horizon_az,35.0,,3.690030175469462
+sleeve side-mounted (east wall) [L_side],horizon_az,40.0,,3.607807802211135
+sleeve side-mounted (east wall) [L_side],horizon_az,45.0,,3.476411641189341
+sleeve side-mounted (east wall) [L_side],horizon_az,50.0,,3.2942796664312146
+sleeve side-mounted (east wall) [L_side],horizon_az,55.0,,3.0601048450764834
+sleeve side-mounted (east wall) [L_side],horizon_az,60.0,,2.772250123039405
+sleeve side-mounted (east wall) [L_side],horizon_az,65.0,,2.4283300347287358
+sleeve side-mounted (east wall) [L_side],horizon_az,70.0,,2.0252427817343155
+sleeve side-mounted (east wall) [L_side],horizon_az,75.0,,1.559981954563233
+sleeve side-mounted (east wall) [L_side],horizon_az,80.0,,1.03150330535067
+sleeve side-mounted (east wall) [L_side],horizon_az,85.0,,0.4439554190348125
+sleeve side-mounted (east wall) [L_side],horizon_az,90.0,,-0.18861064246285913
+sleeve side-mounted (east wall) [L_side],horizon_az,95.0,,-0.8365237577523826
+sleeve side-mounted (east wall) [L_side],horizon_az,100.0,,-1.4499334088311666
+sleeve side-mounted (east wall) [L_side],horizon_az,105.0,,-1.9608214305781786
+sleeve side-mounted (east wall) [L_side],horizon_az,110.0,,-2.2986590451314544
+sleeve side-mounted (east wall) [L_side],horizon_az,115.0,,-2.4191012445510394
+sleeve side-mounted (east wall) [L_side],horizon_az,120.0,,-2.327538133919285
+sleeve side-mounted (east wall) [L_side],horizon_az,125.0,,-2.0758741069109328
+sleeve side-mounted (east wall) [L_side],horizon_az,130.0,,-1.7359590673283916
+sleeve side-mounted (east wall) [L_side],horizon_az,135.0,,-1.3732364562409294
+sleeve side-mounted (east wall) [L_side],horizon_az,140.0,,-1.0346485101476848
+sleeve side-mounted (east wall) [L_side],horizon_az,145.0,,-0.748402618420735
+sleeve side-mounted (east wall) [L_side],horizon_az,150.0,,-0.52844951054256
+sleeve side-mounted (east wall) [L_side],horizon_az,155.0,,-0.37914551867693264
+sleeve side-mounted (east wall) [L_side],horizon_az,160.0,,-0.2986184911260183
+sleeve side-mounted (east wall) [L_side],horizon_az,165.0,,-0.28070954576070806
+sleeve side-mounted (east wall) [L_side],horizon_az,170.0,,-0.31579059502313944
+sleeve side-mounted (east wall) [L_side],horizon_az,175.0,,-0.39082783620108574
+sleeve side-mounted (east wall) [L_side],horizon_az,180.0,,-0.4890275274620577
+sleeve side-mounted (east wall) [L_side],horizon_az,185.0,,-0.5895725250200494
+sleeve side-mounted (east wall) [L_side],horizon_az,190.0,,-0.6681013022443143
+sleeve side-mounted (east wall) [L_side],horizon_az,195.0,,-0.6986802068196285
+sleeve side-mounted (east wall) [L_side],horizon_az,200.0,,-0.657748330955346
+sleeve side-mounted (east wall) [L_side],horizon_az,205.0,,-0.5293952758678995
+sleeve side-mounted (east wall) [L_side],horizon_az,210.0,,-0.30998262610598315
+sleeve side-mounted (east wall) [L_side],horizon_az,215.0,,-0.009677979216533742
+sleeve side-mounted (east wall) [L_side],horizon_az,220.0,,0.3501122540120804
+sleeve side-mounted (east wall) [L_side],horizon_az,225.0,,0.7420682188755416
+sleeve side-mounted (east wall) [L_side],horizon_az,230.0,,1.138483554539648
+sleeve side-mounted (east wall) [L_side],horizon_az,235.0,,1.5151740947829584
+sleeve side-mounted (east wall) [L_side],horizon_az,240.0,,1.8533427153068542
+sleeve side-mounted (east wall) [L_side],horizon_az,245.0,,2.1399679689229956
+sleeve side-mounted (east wall) [L_side],horizon_az,250.0,,2.3674583182596565
+sleeve side-mounted (east wall) [L_side],horizon_az,255.0,,2.5331582136915425
+sleeve side-mounted (east wall) [L_side],horizon_az,260.0,,2.638837646882818
+sleeve side-mounted (east wall) [L_side],horizon_az,265.0,,2.690241019002207
+sleeve side-mounted (east wall) [L_side],horizon_az,270.0,,2.6964490074276783
+sleeve side-mounted (east wall) [L_side],horizon_az,275.0,,2.6689462383740334
+sleeve side-mounted (east wall) [L_side],horizon_az,280.0,,2.6203213261784204
+sleeve side-mounted (east wall) [L_side],horizon_az,285.0,,2.562757753722047
+sleeve side-mounted (east wall) [L_side],horizon_az,290.0,,2.5065950781914212
+sleeve side-mounted (east wall) [L_side],horizon_az,295.0,,2.459376495289658
+sleeve side-mounted (east wall) [L_side],horizon_az,300.0,,2.4256085977954953
+sleeve side-mounted (east wall) [L_side],horizon_az,305.0,,2.4072497704249622
+sleeve side-mounted (east wall) [L_side],horizon_az,310.0,,2.404637369283587
+sleeve side-mounted (east wall) [L_side],horizon_az,315.0,,2.417508518663684
+sleeve side-mounted (east wall) [L_side],horizon_az,320.0,,2.4457516118947358
+sleeve side-mounted (east wall) [L_side],horizon_az,325.0,,2.4897370617577903
+sleeve side-mounted (east wall) [L_side],horizon_az,330.0,,2.5502179307917565
+sleeve side-mounted (east wall) [L_side],horizon_az,335.0,,2.6278790888611976
+sleeve side-mounted (east wall) [L_side],horizon_az,340.0,,2.7227640846537895
+sleeve side-mounted (east wall) [L_side],horizon_az,345.0,,2.833749715478607
+sleeve side-mounted (east wall) [L_side],horizon_az,350.0,,2.9581987119751076
+sleeve side-mounted (east wall) [L_side],horizon_az,355.0,,3.091884261982447
+sleeve top x=+95 (corner) [L_x95],elevation_yz,0.0,north(+y),-15.145763689755809
+sleeve top x=+95 (corner) [L_x95],elevation_yz,0.0,south(-y),-15.145764280242362
+sleeve top x=+95 (corner) [L_x95],elevation_yz,3.0,north(+y),-15.690463166089021
+sleeve top x=+95 (corner) [L_x95],elevation_yz,3.0,south(-y),-13.817628011250978
+sleeve top x=+95 (corner) [L_x95],elevation_yz,6.0,north(+y),-15.187672892408157
+sleeve top x=+95 (corner) [L_x95],elevation_yz,6.0,south(-y),-12.211689624527901
+sleeve top x=+95 (corner) [L_x95],elevation_yz,9.0,north(+y),-13.977978799542964
+sleeve top x=+95 (corner) [L_x95],elevation_yz,9.0,south(-y),-10.6317220924827
+sleeve top x=+95 (corner) [L_x95],elevation_yz,12.0,north(+y),-12.546979488943544
+sleeve top x=+95 (corner) [L_x95],elevation_yz,12.0,south(-y),-9.186140079333141
+sleeve top x=+95 (corner) [L_x95],elevation_yz,15.0,north(+y),-11.155525032101085
+sleeve top x=+95 (corner) [L_x95],elevation_yz,15.0,south(-y),-7.8956812928233475
+sleeve top x=+95 (corner) [L_x95],elevation_yz,18.0,north(+y),-9.886049421629476
+sleeve top x=+95 (corner) [L_x95],elevation_yz,18.0,south(-y),-6.751549868202918
+sleeve top x=+95 (corner) [L_x95],elevation_yz,21.0,north(+y),-8.744968472526368
+sleeve top x=+95 (corner) [L_x95],elevation_yz,21.0,south(-y),-5.737395499202435
+sleeve top x=+95 (corner) [L_x95],elevation_yz,24.0,north(+y),-7.7137468612796
+sleeve top x=+95 (corner) [L_x95],elevation_yz,24.0,south(-y),-4.836483182071852
+sleeve top x=+95 (corner) [L_x95],elevation_yz,27.0,north(+y),-6.768455908895152
+sleeve top x=+95 (corner) [L_x95],elevation_yz,27.0,south(-y),-4.033526386107991
+sleeve top x=+95 (corner) [L_x95],elevation_yz,30.0,north(+y),-5.887147937823828
+sleeve top x=+95 (corner) [L_x95],elevation_yz,30.0,south(-y),-3.3147562314167347
+sleeve top x=+95 (corner) [L_x95],elevation_yz,33.0,north(+y),-5.053064914039132
+sleeve top x=+95 (corner) [L_x95],elevation_yz,33.0,south(-y),-2.667462816434254
+sleeve top x=+95 (corner) [L_x95],elevation_yz,36.0,north(+y),-4.256251229220929
+sleeve top x=+95 (corner) [L_x95],elevation_yz,36.0,south(-y),-2.0794721133295453
+sleeve top x=+95 (corner) [L_x95],elevation_yz,39.0,north(+y),-3.4941385244421626
+sleeve top x=+95 (corner) [L_x95],elevation_yz,39.0,south(-y),-1.5387979258904272
+sleeve top x=+95 (corner) [L_x95],elevation_yz,42.0,north(+y),-2.7710751046603077
+sleeve top x=+95 (corner) [L_x95],elevation_yz,42.0,south(-y),-1.0335849996683049
+sleeve top x=+95 (corner) [L_x95],elevation_yz,45.0,north(+y),-2.0969223765779543
+sleeve top x=+95 (corner) [L_x95],elevation_yz,45.0,south(-y),-0.5524638647208293
+sleeve top x=+95 (corner) [L_x95],elevation_yz,48.0,north(+y),-1.4851116449797588
+sleeve top x=+95 (corner) [L_x95],elevation_yz,48.0,south(-y),-0.08536043986902352
+sleeve top x=+95 (corner) [L_x95],elevation_yz,51.0,north(+y),-0.9505914117669809
+sleeve top x=+95 (corner) [L_x95],elevation_yz,51.0,south(-y),0.3753356264422825
+sleeve top x=+95 (corner) [L_x95],elevation_yz,54.0,north(+y),-0.5080286439964159
+sleeve top x=+95 (corner) [L_x95],elevation_yz,54.0,south(-y),0.8334919680038102
+sleeve top x=+95 (corner) [L_x95],elevation_yz,57.0,north(+y),-0.17041652548151637
+sleeve top x=+95 (corner) [L_x95],elevation_yz,57.0,south(-y),1.288250542793864
+sleeve top x=+95 (corner) [L_x95],elevation_yz,60.0,north(+y),0.05207240602106204
+sleeve top x=+95 (corner) [L_x95],elevation_yz,60.0,south(-y),1.7337177406554136
+sleeve top x=+95 (corner) [L_x95],elevation_yz,63.0,north(+y),0.1531830857714685
+sleeve top x=+95 (corner) [L_x95],elevation_yz,63.0,south(-y),2.159502848738773
+sleeve top x=+95 (corner) [L_x95],elevation_yz,66.0,north(+y),0.13193864617522688
+sleeve top x=+95 (corner) [L_x95],elevation_yz,66.0,south(-y),2.552006000009422
+sleeve top x=+95 (corner) [L_x95],elevation_yz,69.0,north(+y),-0.0054796242170069825
+sleeve top x=+95 (corner) [L_x95],elevation_yz,69.0,south(-y),2.8961073262621766
+sleeve top x=+95 (corner) [L_x95],elevation_yz,72.0,north(+y),-0.2433033238535467
+sleeve top x=+95 (corner) [L_x95],elevation_yz,72.0,south(-y),3.17694926160796
+sleeve top x=+95 (corner) [L_x95],elevation_yz,75.0,north(+y),-0.5537076092786284
+sleeve top x=+95 (corner) [L_x95],elevation_yz,75.0,south(-y),3.3815792370912807
+sleeve top x=+95 (corner) [L_x95],elevation_yz,78.0,north(+y),-0.8960516016114741
+sleeve top x=+95 (corner) [L_x95],elevation_yz,78.0,south(-y),3.5004921054718263
+sleeve top x=+95 (corner) [L_x95],elevation_yz,81.0,north(+y),-1.2208822482809234
+sleeve top x=+95 (corner) [L_x95],elevation_yz,81.0,south(-y),3.5292256650254803
+sleeve top x=+95 (corner) [L_x95],elevation_yz,84.0,north(+y),-1.4815352686803862
+sleeve top x=+95 (corner) [L_x95],elevation_yz,84.0,south(-y),3.4702470804994934
+sleeve top x=+95 (corner) [L_x95],elevation_yz,87.0,north(+y),-1.6512241734837676
+sleeve top x=+95 (corner) [L_x95],elevation_yz,87.0,south(-y),3.3352283132737313
+sleeve top x=+95 (corner) [L_x95],elevation_yz,90.0,north(+y),-1.7358615569438824
+sleeve top x=+95 (corner) [L_x95],elevation_yz,90.0,south(-y),3.147367994219765
+sleeve top x=+95 (corner) [L_x95],elevation_yz,93.0,north(+y),-1.7726164949309955
+sleeve top x=+95 (corner) [L_x95],elevation_yz,93.0,south(-y),2.942426039830516
+sleeve top x=+95 (corner) [L_x95],elevation_yz,96.0,north(+y),-1.8153743213979046
+sleeve top x=+95 (corner) [L_x95],elevation_yz,96.0,south(-y),2.7659317503072742
+sleeve top x=+95 (corner) [L_x95],elevation_yz,99.0,north(+y),-1.9180147468925006
+sleeve top x=+95 (corner) [L_x95],elevation_yz,99.0,south(-y),2.6637949219341985
+sleeve top x=+95 (corner) [L_x95],elevation_yz,102.0,north(+y),-2.1238744123113174
+sleeve top x=+95 (corner) [L_x95],elevation_yz,102.0,south(-y),2.6671001238650973
+sleeve top x=+95 (corner) [L_x95],elevation_yz,105.0,north(+y),-2.462069671272336
+sleeve top x=+95 (corner) [L_x95],elevation_yz,105.0,south(-y),2.7785430242485187
+sleeve top x=+95 (corner) [L_x95],elevation_yz,108.0,north(+y),-2.9471282559874243
+sleeve top x=+95 (corner) [L_x95],elevation_yz,108.0,south(-y),2.970334044663457
+sleeve top x=+95 (corner) [L_x95],elevation_yz,111.0,north(+y),-3.5785132686552967
+sleeve top x=+95 (corner) [L_x95],elevation_yz,111.0,south(-y),3.1951731367156757
+sleeve top x=+95 (corner) [L_x95],elevation_yz,114.0,north(+y),-4.337838610276783
+sleeve top x=+95 (corner) [L_x95],elevation_yz,114.0,south(-y),3.4017861090854473
+sleeve top x=+95 (corner) [L_x95],elevation_yz,117.0,north(+y),-5.183208228251617
+sleeve top x=+95 (corner) [L_x95],elevation_yz,117.0,south(-y),3.5459827601532012
+sleeve top x=+95 (corner) [L_x95],elevation_yz,120.0,north(+y),-6.043116101679191
+sleeve top x=+95 (corner) [L_x95],elevation_yz,120.0,south(-y),3.5947898412693364
+sleeve top x=+95 (corner) [L_x95],elevation_yz,123.0,north(+y),-6.818531044349959
+sleeve top x=+95 (corner) [L_x95],elevation_yz,123.0,south(-y),3.5258705929304215
+sleeve top x=+95 (corner) [L_x95],elevation_yz,126.0,north(+y),-7.407174926570428
+sleeve top x=+95 (corner) [L_x95],elevation_yz,126.0,south(-y),3.325097187109112
+sleeve top x=+95 (corner) [L_x95],elevation_yz,129.0,north(+y),-7.750233921841939
+sleeve top x=+95 (corner) [L_x95],elevation_yz,129.0,south(-y),2.98398602958488
+sleeve top x=+95 (corner) [L_x95],elevation_yz,132.0,north(+y),-7.866601955280496
+sleeve top x=+95 (corner) [L_x95],elevation_yz,132.0,south(-y),2.497661126991078
+sleeve top x=+95 (corner) [L_x95],elevation_yz,135.0,north(+y),-7.837407841775836
+sleeve top x=+95 (corner) [L_x95],elevation_yz,135.0,south(-y),1.8634522523696384
+sleeve top x=+95 (corner) [L_x95],elevation_yz,138.0,north(+y),-7.758592832162238
+sleeve top x=+95 (corner) [L_x95],elevation_yz,138.0,south(-y),1.080053160952845
+sleeve top x=+95 (corner) [L_x95],elevation_yz,141.0,north(+y),-7.705640120825605
+sleeve top x=+95 (corner) [L_x95],elevation_yz,141.0,south(-y),0.14726413199262534
+sleeve top x=+95 (corner) [L_x95],elevation_yz,144.0,north(+y),-7.724171780979507
+sleeve top x=+95 (corner) [L_x95],elevation_yz,144.0,south(-y),-0.933658715921037
+sleeve top x=+95 (corner) [L_x95],elevation_yz,147.0,north(+y),-7.834697712854222
+sleeve top x=+95 (corner) [L_x95],elevation_yz,147.0,south(-y),-2.1586275209708154
+sleeve top x=+95 (corner) [L_x95],elevation_yz,150.0,north(+y),-8.040056213554509
+sleeve top x=+95 (corner) [L_x95],elevation_yz,150.0,south(-y),-3.517793250982086
+sleeve top x=+95 (corner) [L_x95],elevation_yz,153.0,north(+y),-8.331052308723896
+sleeve top x=+95 (corner) [L_x95],elevation_yz,153.0,south(-y),-4.9897363438863005
+sleeve top x=+95 (corner) [L_x95],elevation_yz,156.0,north(+y),-8.68999087649737
+sleeve top x=+95 (corner) [L_x95],elevation_yz,156.0,south(-y),-6.531477702322941
+sleeve top x=+95 (corner) [L_x95],elevation_yz,159.0,north(+y),-9.093125935751097
+sleeve top x=+95 (corner) [L_x95],elevation_yz,159.0,south(-y),-8.064545359215398
+sleeve top x=+95 (corner) [L_x95],elevation_yz,162.0,north(+y),-9.513279580536352
+sleeve top x=+95 (corner) [L_x95],elevation_yz,162.0,south(-y),-9.465513305746658
+sleeve top x=+95 (corner) [L_x95],elevation_yz,165.0,north(+y),-9.923567770319478
+sleeve top x=+95 (corner) [L_x95],elevation_yz,165.0,south(-y),-10.584694092255429
+sleeve top x=+95 (corner) [L_x95],elevation_yz,168.0,north(+y),-10.302221211371084
+sleeve top x=+95 (corner) [L_x95],elevation_yz,168.0,south(-y),-11.312987276834136
+sleeve top x=+95 (corner) [L_x95],elevation_yz,171.0,north(+y),-10.637158928542704
+sleeve top x=+95 (corner) [L_x95],elevation_yz,171.0,south(-y),-11.65243930641126
+sleeve top x=+95 (corner) [L_x95],elevation_yz,174.0,north(+y),-10.927812972252564
+sleeve top x=+95 (corner) [L_x95],elevation_yz,174.0,south(-y),-11.705123495621358
+sleeve top x=+95 (corner) [L_x95],elevation_yz,177.0,north(+y),-11.181928776707435
+sleeve top x=+95 (corner) [L_x95],elevation_yz,177.0,south(-y),-11.594358064996728
+sleeve top x=+95 (corner) [L_x95],elevation_yz,180.0,north(+y),-11.406645740400592
+sleeve top x=+95 (corner) [L_x95],elevation_yz,180.0,south(-y),-11.40664535409205
+sleeve top x=+95 (corner) [L_x95],horizon_az,0.0,,3.3972539388369043
+sleeve top x=+95 (corner) [L_x95],horizon_az,5.0,,3.3529781221677535
+sleeve top x=+95 (corner) [L_x95],horizon_az,10.0,,3.275166930544875
+sleeve top x=+95 (corner) [L_x95],horizon_az,15.0,,3.1596573561409795
+sleeve top x=+95 (corner) [L_x95],horizon_az,20.0,,3.0031561608670048
+sleeve top x=+95 (corner) [L_x95],horizon_az,25.0,,2.8035671447538006
+sleeve top x=+95 (corner) [L_x95],horizon_az,30.0,,2.5603177419320704
+sleeve top x=+95 (corner) [L_x95],horizon_az,35.0,,2.274649288897574
+sleeve top x=+95 (corner) [L_x95],horizon_az,40.0,,1.949801927963886
+sleeve top x=+95 (corner) [L_x95],horizon_az,45.0,,1.5910208342967875
+sleeve top x=+95 (corner) [L_x95],horizon_az,50.0,,1.2053368618733775
+sleeve top x=+95 (corner) [L_x95],horizon_az,55.0,,0.8011206906204755
+sleeve top x=+95 (corner) [L_x95],horizon_az,60.0,,0.3874906642804603
+sleeve top x=+95 (corner) [L_x95],horizon_az,65.0,,-0.02619100919712581
+sleeve top x=+95 (corner) [L_x95],horizon_az,70.0,,-0.43051825604746125
+sleeve top x=+95 (corner) [L_x95],horizon_az,75.0,,-0.8156944889377598
+sleeve top x=+95 (corner) [L_x95],horizon_az,80.0,,-1.1707088957931673
+sleeve top x=+95 (corner) [L_x95],horizon_az,85.0,,-1.4824950915328883
+sleeve top x=+95 (corner) [L_x95],horizon_az,90.0,,-1.7358615569438824
+sleeve top x=+95 (corner) [L_x95],horizon_az,95.0,,-1.9150978784780865
+sleeve top x=+95 (corner) [L_x95],horizon_az,100.0,,-2.0074026026504277
+sleeve top x=+95 (corner) [L_x95],horizon_az,105.0,,-2.007162818661125
+sleeve top x=+95 (corner) [L_x95],horizon_az,110.0,,-1.9189244238637249
+sleeve top x=+95 (corner) [L_x95],horizon_az,115.0,,-1.757326546888791
+sleeve top x=+95 (corner) [L_x95],horizon_az,120.0,,-1.5439325255387994
+sleeve top x=+95 (corner) [L_x95],horizon_az,125.0,,-1.3027027019638004
+sleeve top x=+95 (corner) [L_x95],horizon_az,130.0,,-1.056055768022216
+sleeve top x=+95 (corner) [L_x95],horizon_az,135.0,,-0.8224903779124505
+sleeve top x=+95 (corner) [L_x95],horizon_az,140.0,,-0.6157810521950732
+sleeve top x=+95 (corner) [L_x95],horizon_az,145.0,,-0.4450944235362528
+sleeve top x=+95 (corner) [L_x95],horizon_az,150.0,,-0.3155209635916374
+sleeve top x=+95 (corner) [L_x95],horizon_az,155.0,,-0.22862075150251793
+sleeve top x=+95 (corner) [L_x95],horizon_az,160.0,,-0.18280091605172716
+sleeve top x=+95 (corner) [L_x95],horizon_az,165.0,,-0.17350666899831968
+sleeve top x=+95 (corner) [L_x95],horizon_az,170.0,,-0.19320442266027144
+sleeve top x=+95 (corner) [L_x95],horizon_az,175.0,,-0.23131328251171823
+sleeve top x=+95 (corner) [L_x95],horizon_az,180.0,,-0.2742497652063186
+sleeve top x=+95 (corner) [L_x95],horizon_az,185.0,,-0.3058696029987909
+sleeve top x=+95 (corner) [L_x95],horizon_az,190.0,,-0.3086175218959059
+sleeve top x=+95 (corner) [L_x95],horizon_az,195.0,,-0.2656077291020001
+sleeve top x=+95 (corner) [L_x95],horizon_az,200.0,,-0.163446241397541
+sleeve top x=+95 (corner) [L_x95],horizon_az,205.0,,0.00489747052998548
+sleeve top x=+95 (corner) [L_x95],horizon_az,210.0,,0.23823782203701244
+sleeve top x=+95 (corner) [L_x95],horizon_az,215.0,,0.5272093630733955
+sleeve top x=+95 (corner) [L_x95],horizon_az,220.0,,0.8562193289624254
+sleeve top x=+95 (corner) [L_x95],horizon_az,225.0,,1.206503609228641
+sleeve top x=+95 (corner) [L_x95],horizon_az,230.0,,1.559129212757435
+sleeve top x=+95 (corner) [L_x95],horizon_az,235.0,,1.8972080983020465
+sleeve top x=+95 (corner) [L_x95],horizon_az,240.0,,2.2070800925695298
+sleeve top x=+95 (corner) [L_x95],horizon_az,245.0,,2.4786995214559653
+sleeve top x=+95 (corner) [L_x95],horizon_az,250.0,,2.705576345501929
+sleeve top x=+95 (corner) [L_x95],horizon_az,255.0,,2.8845499916427215
+sleeve top x=+95 (corner) [L_x95],horizon_az,260.0,,3.015548985070928
+sleeve top x=+95 (corner) [L_x95],horizon_az,265.0,,3.101366800101633
+sleeve top x=+95 (corner) [L_x95],horizon_az,270.0,,3.147367994219765
+sleeve top x=+95 (corner) [L_x95],horizon_az,275.0,,3.1610516688572443
+sleeve top x=+95 (corner) [L_x95],horizon_az,280.0,,3.1513980885314656
+sleeve top x=+95 (corner) [L_x95],horizon_az,285.0,,3.1280034697202534
+sleeve top x=+95 (corner) [L_x95],horizon_az,290.0,,3.1001102371505826
+sleeve top x=+95 (corner) [L_x95],horizon_az,295.0,,3.0756755829332456
+sleeve top x=+95 (corner) [L_x95],horizon_az,300.0,,3.0606857725413987
+sleeve top x=+95 (corner) [L_x95],horizon_az,305.0,,3.058817494094866
+sleeve top x=+95 (corner) [L_x95],horizon_az,310.0,,3.0714574187187136
+sleeve top x=+95 (corner) [L_x95],horizon_az,315.0,,3.0980245748280097
+sleeve top x=+95 (corner) [L_x95],horizon_az,320.0,,3.1364291591339537
+sleeve top x=+95 (corner) [L_x95],horizon_az,325.0,,3.183543197004368
+sleeve top x=+95 (corner) [L_x95],horizon_az,330.0,,3.2355693678893003
+sleeve top x=+95 (corner) [L_x95],horizon_az,335.0,,3.2882951874051614
+sleeve top x=+95 (corner) [L_x95],horizon_az,340.0,,3.337215014074218
+sleeve top x=+95 (corner) [L_x95],horizon_az,345.0,,3.3775847427343324
+sleeve top x=+95 (corner) [L_x95],horizon_az,350.0,,3.4044572863803992
+sleeve top x=+95 (corner) [L_x95],horizon_az,355.0,,3.412730606678614
+proposed [L_final],elevation_yz,0.0,north(+y),-16.621489134578155
+proposed [L_final],elevation_yz,0.0,south(-y),-16.621488372927484
+proposed [L_final],elevation_yz,3.0,north(+y),-18.324563806141903
+proposed [L_final],elevation_yz,3.0,south(-y),-14.593855763441026
+proposed [L_final],elevation_yz,6.0,north(+y),-18.619447387617033
+proposed [L_final],elevation_yz,6.0,south(-y),-12.722376600723404
+proposed [L_final],elevation_yz,9.0,north(+y),-17.173536129716542
+proposed [L_final],elevation_yz,9.0,south(-y),-11.091346965551118
+proposed [L_final],elevation_yz,12.0,north(+y),-15.030157406491229
+proposed [L_final],elevation_yz,12.0,south(-y),-9.6783069000412
+proposed [L_final],elevation_yz,15.0,north(+y),-12.927319696446647
+proposed [L_final],elevation_yz,15.0,south(-y),-8.444888970899898
+proposed [L_final],elevation_yz,18.0,north(+y),-11.053235720826148
+proposed [L_final],elevation_yz,18.0,south(-y),-7.357080299385245
+proposed [L_final],elevation_yz,21.0,north(+y),-9.410258979106658
+proposed [L_final],elevation_yz,21.0,south(-y),-6.387852726304057
+proposed [L_final],elevation_yz,24.0,north(+y),-7.965300200488982
+proposed [L_final],elevation_yz,24.0,south(-y),-5.516121216305672
+proposed [L_final],elevation_yz,27.0,north(+y),-6.686914429293371
+proposed [L_final],elevation_yz,27.0,south(-y),-4.725276717271228
+proposed [L_final],elevation_yz,30.0,north(+y),-5.551713860431434
+proposed [L_final],elevation_yz,30.0,south(-y),-4.002036182911824
+proposed [L_final],elevation_yz,33.0,north(+y),-4.543657553038377
+proposed [L_final],elevation_yz,33.0,south(-y),-3.335717715476137
+proposed [L_final],elevation_yz,36.0,north(+y),-3.6520350249283746
+proposed [L_final],elevation_yz,36.0,south(-y),-2.7178474517210374
+proposed [L_final],elevation_yz,39.0,north(+y),-2.8695064615413384
+proposed [L_final],elevation_yz,39.0,south(-y),-2.1420371096162283
+proposed [L_final],elevation_yz,42.0,north(+y),-2.190385362947022
+proposed [L_final],elevation_yz,42.0,south(-y),-1.6040441064327111
+proposed [L_final],elevation_yz,45.0,north(+y),-1.6091855824763768
+proposed [L_final],elevation_yz,45.0,south(-y),-1.101844876648312
+proposed [L_final],elevation_yz,48.0,north(+y),-1.1193766360010395
+proposed [L_final],elevation_yz,48.0,south(-y),-0.6356981678469238
+proposed [L_final],elevation_yz,51.0,north(+y),-0.712357496341415
+proposed [L_final],elevation_yz,51.0,south(-y),-0.20797735288246164
+proposed [L_final],elevation_yz,54.0,north(+y),-0.3767699977979979
+proposed [L_final],elevation_yz,54.0,south(-y),0.17720424894758147
+proposed [L_final],elevation_yz,57.0,north(+y),-0.09840483124503865
+proposed [L_final],elevation_yz,57.0,south(-y),0.5146734309521716
+proposed [L_final],elevation_yz,60.0,north(+y),0.1389944360579594
+proposed [L_final],elevation_yz,60.0,south(-y),0.7991492914417465
+proposed [L_final],elevation_yz,63.0,north(+y),0.35176197303549983
+proposed [L_final],elevation_yz,63.0,south(-y),1.0264490658927166
+proposed [L_final],elevation_yz,66.0,north(+y),0.5532560874682203
+proposed [L_final],elevation_yz,66.0,south(-y),1.194935607086328
+proposed [L_final],elevation_yz,69.0,north(+y),0.7505306026898919
+proposed [L_final],elevation_yz,69.0,south(-y),1.3070981333523166
+proposed [L_final],elevation_yz,72.0,north(+y),0.9419660463635606
+proposed [L_final],elevation_yz,72.0,south(-y),1.3711778298553652
+proposed [L_final],elevation_yz,75.0,north(+y),1.1170240266487492
+proposed [L_final],elevation_yz,75.0,south(-y),1.4023353330001962
+proposed [L_final],elevation_yz,78.0,north(+y),1.258296211868185
+proposed [L_final],elevation_yz,78.0,south(-y),1.4225856430638273
+proposed [L_final],elevation_yz,81.0,north(+y),1.3450523135982584
+proposed [L_final],elevation_yz,81.0,south(-y),1.458342028415681
+proposed [L_final],elevation_yz,84.0,north(+y),1.3570141023299929
+proposed [L_final],elevation_yz,84.0,south(-y),1.5347950719109256
+proposed [L_final],elevation_yz,87.0,north(+y),1.277626887488763
+proposed [L_final],elevation_yz,87.0,south(-y),1.6680133201052785
+proposed [L_final],elevation_yz,90.0,north(+y),1.0967476102510527
+proposed [L_final],elevation_yz,90.0,south(-y),1.8581524488451115
+proposed [L_final],elevation_yz,93.0,north(+y),0.8132791514043237
+proposed [L_final],elevation_yz,93.0,south(-y),2.0876483776694825
+proposed [L_final],elevation_yz,96.0,north(+y),0.43840141391774806
+proposed [L_final],elevation_yz,96.0,south(-y),2.3256174520761403
+proposed [L_final],elevation_yz,99.0,north(+y),-0.0004101635907384778
+proposed [L_final],elevation_yz,99.0,south(-y),2.5356194611631255
+proposed [L_final],elevation_yz,102.0,north(+y),-0.45583574199761173
+proposed [L_final],elevation_yz,102.0,south(-y),2.6828056118486576
+proposed [L_final],elevation_yz,105.0,north(+y),-0.8617124239494738
+proposed [L_final],elevation_yz,105.0,south(-y),2.738209885945622
+proposed [L_final],elevation_yz,108.0,north(+y),-1.1451904834375042
+proposed [L_final],elevation_yz,108.0,south(-y),2.6802903815257806
+proposed [L_final],elevation_yz,111.0,north(+y),-1.252132973095138
+proposed [L_final],elevation_yz,111.0,south(-y),2.494928497021063
+proposed [L_final],elevation_yz,114.0,north(+y),-1.1728675255065104
+proposed [L_final],elevation_yz,114.0,south(-y),2.1750345214965314
+proposed [L_final],elevation_yz,117.0,north(+y),-0.9464524352029229
+proposed [L_final],elevation_yz,117.0,south(-y),1.7206227708917752
+proposed [L_final],elevation_yz,120.0,north(+y),-0.6395277910095626
+proposed [L_final],elevation_yz,120.0,south(-y),1.1397701530138074
+proposed [L_final],elevation_yz,123.0,north(+y),-0.31919966972873925
+proposed [L_final],elevation_yz,123.0,south(-y),0.45071409925998507
+proposed [L_final],elevation_yz,126.0,north(+y),-0.037388139234491274
+proposed [L_final],elevation_yz,126.0,south(-y),-0.3152760204837427
+proposed [L_final],elevation_yz,129.0,north(+y),0.17205897504196987
+proposed [L_final],elevation_yz,129.0,south(-y),-1.1117525994825783
+proposed [L_final],elevation_yz,132.0,north(+y),0.28986413296299063
+proposed [L_final],elevation_yz,132.0,south(-y),-1.8791385003895273
+proposed [L_final],elevation_yz,135.0,north(+y),0.3065225557202544
+proposed [L_final],elevation_yz,135.0,south(-y),-2.5554704252761007
+proposed [L_final],elevation_yz,138.0,north(+y),0.21835297445910617
+proposed [L_final],elevation_yz,138.0,south(-y),-3.0963437620309238
+proposed [L_final],elevation_yz,141.0,north(+y),0.024718472663134705
+proposed [L_final],elevation_yz,141.0,south(-y),-3.4940406110508393
+proposed [L_final],elevation_yz,144.0,north(+y),-0.2737948614050056
+proposed [L_final],elevation_yz,144.0,south(-y),-3.7809010309361253
+proposed [L_final],elevation_yz,147.0,north(+y),-0.6765308718969905
+proposed [L_final],elevation_yz,147.0,south(-y),-4.014001681762476
+proposed [L_final],elevation_yz,150.0,north(+y),-1.1835290232465192
+proposed [L_final],elevation_yz,150.0,south(-y),-4.254296512209516
+proposed [L_final],elevation_yz,153.0,north(+y),-1.7959516021027584
+proposed [L_final],elevation_yz,153.0,south(-y),-4.5529914689705056
+proposed [L_final],elevation_yz,156.0,north(+y),-2.5162804357677966
+proposed [L_final],elevation_yz,156.0,south(-y),-4.947530308017934
+proposed [L_final],elevation_yz,159.0,north(+y),-3.3480112887426183
+proposed [L_final],elevation_yz,159.0,south(-y),-5.462759710321109
+proposed [L_final],elevation_yz,162.0,north(+y),-4.294515117851427
+proposed [L_final],elevation_yz,162.0,south(-y),-6.11279038144676
+proposed [L_final],elevation_yz,165.0,north(+y),-5.355888941775342
+proposed [L_final],elevation_yz,165.0,south(-y),-6.900121615286413
+proposed [L_final],elevation_yz,168.0,north(+y),-6.521457700316937
+proposed [L_final],elevation_yz,168.0,south(-y),-7.808493140963573
+proposed [L_final],elevation_yz,171.0,north(+y),-7.75343220230043
+proposed [L_final],elevation_yz,171.0,south(-y),-8.78449920465076
+proposed [L_final],elevation_yz,174.0,north(+y),-8.95674260182176
+proposed [L_final],elevation_yz,174.0,south(-y),-9.704677691894755
+proposed [L_final],elevation_yz,177.0,north(+y),-9.944349220374463
+proposed [L_final],elevation_yz,177.0,south(-y),-10.34881566611226
+proposed [L_final],elevation_yz,180.0,north(+y),-10.461239618916364
+proposed [L_final],elevation_yz,180.0,south(-y),-10.461238066523276
+proposed [L_final],horizon_az,0.0,,1.5559843902039234
+proposed [L_final],horizon_az,5.0,,1.5393910094215848
+proposed [L_final],horizon_az,10.0,,1.5159464142673138
+proposed [L_final],horizon_az,15.0,,1.4880223035312512
+proposed [L_final],horizon_az,20.0,,1.4584121463413227
+proposed [L_final],horizon_az,25.0,,1.430110984576344
+proposed [L_final],horizon_az,30.0,,1.4059321186248208
+proposed [L_final],horizon_az,35.0,,1.3879742616447424
+proposed [L_final],horizon_az,40.0,,1.3770954573927296
+proposed [L_final],horizon_az,45.0,,1.372495738896489
+proposed [L_final],horizon_az,50.0,,1.3716673313699772
+proposed [L_final],horizon_az,55.0,,1.3707060019497872
+proposed [L_final],horizon_az,60.0,,1.3649990024604153
+proposed [L_final],horizon_az,65.0,,1.3501149182506853
+proposed [L_final],horizon_az,70.0,,1.3227131484281605
+proposed [L_final],horizon_az,75.0,,1.2813458824889903
+proposed [L_final],horizon_az,80.0,,1.2270133172970128
+proposed [L_final],horizon_az,85.0,,1.1634065448014843
+proposed [L_final],horizon_az,90.0,,1.0967476102510527
+proposed [L_final],horizon_az,95.0,,1.035143219695124
+proposed [L_final],horizon_az,100.0,,0.9875111676995031
+proposed [L_final],horizon_az,105.0,,0.9622009748666716
+proposed [L_final],horizon_az,110.0,,0.965647491550095
+proposed [L_final],horizon_az,115.0,,1.0013809629950954
+proposed [L_final],horizon_az,120.0,,1.0696559215325634
+proposed [L_final],horizon_az,125.0,,1.1677160972162008
+proposed [L_final],horizon_az,130.0,,1.2905070124969134
+proposed [L_final],horizon_az,135.0,,1.4316034411205973
+proposed [L_final],horizon_az,140.0,,1.5841314086523595
+proposed [L_final],horizon_az,145.0,,1.7414964620981506
+proposed [L_final],horizon_az,150.0,,1.8979543593493906
+proposed [L_final],horizon_az,155.0,,2.048924993705212
+proposed [L_final],horizon_az,160.0,,2.191113434060656
+proposed [L_final],horizon_az,165.0,,2.3224482014054932
+proposed [L_final],horizon_az,170.0,,2.4418548604986934
+proposed [L_final],horizon_az,175.0,,2.5489964195020094
+proposed [L_final],horizon_az,180.0,,2.643941148662436
+proposed [L_final],horizon_az,185.0,,2.7269274428195027
+proposed [L_final],horizon_az,190.0,,2.7981299559042103
+proposed [L_final],horizon_az,195.0,,2.8575549654762615
+proposed [L_final],horizon_az,200.0,,2.9049407589152025
+proposed [L_final],horizon_az,205.0,,2.939695376986062
+proposed [L_final],horizon_az,210.0,,2.9608724446798824
+proposed [L_final],horizon_az,215.0,,2.9671671001286533
+proposed [L_final],horizon_az,220.0,,2.9569931597516366
+proposed [L_final],horizon_az,225.0,,2.92868067304934
+proposed [L_final],horizon_az,230.0,,2.880724293220745
+proposed [L_final],horizon_az,235.0,,2.812103164442423
+proposed [L_final],horizon_az,240.0,,2.7225433090393385
+proposed [L_final],horizon_az,245.0,,2.6127060289978137
+proposed [L_final],horizon_az,250.0,,2.4842886991994417
+proposed [L_final],horizon_az,255.0,,2.3400820948187024
+proposed [L_final],horizon_az,260.0,,2.1840260018952042
+proposed [L_final],horizon_az,265.0,,2.0212683026834615
+proposed [L_final],horizon_az,270.0,,1.8581524488451115
+proposed [L_final],horizon_az,275.0,,1.7019802859485789
+proposed [L_final],horizon_az,280.0,,1.56045645393021
+proposed [L_final],horizon_az,285.0,,1.4407869844796304
+proposed [L_final],horizon_az,290.0,,1.348602044376741
+proposed [L_final],horizon_az,295.0,,1.2870047518136583
+proposed [L_final],horizon_az,300.0,,1.256063203666765
+proposed [L_final],horizon_az,305.0,,1.2529325701523162
+proposed [L_final],horizon_az,310.0,,1.27250706848971
+proposed [L_final],horizon_az,315.0,,1.308411995856422
+proposed [L_final],horizon_az,320.0,,1.353974817020001
+proposed [L_final],horizon_az,325.0,,1.4030330761339416
+proposed [L_final],horizon_az,330.0,,1.4504277288035252
+proposed [L_final],horizon_az,335.0,,1.4922065663026869
+proposed [L_final],horizon_az,340.0,,1.5256400782843194
+proposed [L_final],horizon_az,345.0,,1.5490862858690786
+proposed [L_final],horizon_az,350.0,,1.5618201500390438
+proposed [L_final],horizon_az,355.0,,1.563889512510811

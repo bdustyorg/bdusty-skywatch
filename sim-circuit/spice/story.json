@@ -1,0 +1,171 @@
+[
+ {
+  "title": "1. Read the board, then the datasheets",
+  "what_we_ran": "Read boards/README.md, boards/node/index.circuit.tsx, DESIGN.md and the node BOM; downloaded TI TPS63802, TPS7A20, TLV9002, BQ24650, AOS AO3401A and the Infineon IM73A135 datasheet (Farnell mirror; the README's Infineon link was a 404).",
+  "what_we_saw": "The IM73A135 datasheet (never read before) says VDD abs max 3.0 V and output load >= 25 kOhm. The board feeds it VA = 3.0 V +/-1.5 % and loads each output with 2.2 kOhm. BOM: C102/C103 are 10 uF X5R +/-20 % (not 10 %), C105 is X7R.",
+  "what_we_concluded": "Two zero-cost spec fixes before any simulation: a 2.85 V LDO (TPS7A20285PDBVR, LCSC C2866495; VA max 2.89 V) and a lighter mic load.",
+  "images": [],
+  "numbers": {
+   "mic_vdd_absmax_V": 3.0,
+   "VA_max_V": 3.045,
+   "mic_rload_min_k": 25,
+   "board_rload_k": 2.2
+  }
+ },
+ {
+  "title": "2. Getting the TI op-amp model to run in ngspice (dead ends)",
+  "what_we_ran": "TI's product page link SBOC573 turned out to be a TINA reference design, not the model; the real PSpice model is in SBOMAL2 (tlv9002.lib, unencrypted). First ngspice run failed on IF() expressions and VSWITCH models.",
+  "what_we_saw": "With ngbehavior=psa it ran, but the noise test gave 80 nV/rtHz at 10 kHz vs 27 in the datasheet: ngspice ignores the R_NOISELESS model's T_ABS=-273 so 82 'noiseless' resistors were noisy. Also ngspice -b returns rc=1 for .control-only decks.",
+  "what_we_concluded": "Patched copy TLV9002_ng.lib turns those resistors into 'noisy=0'; then 29 nV/rtHz at 1 kHz, 27 at 10 kHz (datasheet 30/27). The model's 1/f at 100 Hz is ~25 % below the datasheet plot; both are shown in the noise budget.",
+  "images": [
+   "fig_noise_budget.png"
+  ],
+  "numbers": {
+   "model_en_1k_before_fix_nV": 80,
+   "model_en_1k_after_fix_nV": 29,
+   "datasheet_en_1k_nV": 30
+  }
+ },
+ {
+  "title": "3. Mic chain: response, noise, clipping",
+  "what_we_ran": "ngspice AC + .noise + transient (TLV9002 model) of one channel, input source in pascals so inoise comes out in Pa/rtHz; mic noise from datasheet Fig 5, scaled 0.8 dB down so its A-weighted total equals the -111 dBV(A) spec.",
+  "what_we_saw": "Passband 18 Hz - 1.88 kHz, 38.1 dB re mic output at 1 kHz (0.5 dB lost to the mic's 250 Ohm output into 2.2k). Mic self-noise dominates the 30-500 Hz band by 5-13 dB; op-amp + resistor noise only matters above ~700 Hz. Clipping at 92.4-93 dB SPL (THD jumps from 0.006 % to 2.8 % between 92 and 93 dB at 200 Hz).",
+  "what_we_concluded": "No op-amp change is worth its power. The circuit adds 2.3 dB of A-weighted noise in band but only 0.2-0.5 dB in the 100-200 Hz bins that matter. The reported 19.7 dBA is band-limited (lower than the mic's 21 dBA full-band spec), not 'quieter than the mic'.",
+  "images": [
+   "fig_mic_ac.png",
+   "fig_noise_budget.png"
+  ],
+  "numbers": {
+   "noise_1hz_dbspl_100": -0.63,
+   "noise_1hz_dbspl_200": -5.4,
+   "noise_1hz_dbspl_500": -10.67,
+   "noise_dbA_band": 19.7,
+   "clip_dbspl_200": 92.96
+  }
+ },
+ {
+  "title": "4. Channel phase matching (Monte Carlo)",
+  "what_we_ran": "Analytic nodal model of the chain (matches ngspice to 0.01 deg at 200 Hz), 20 000 pairs, resistors 1 %, caps 10 % (C102/C103 20 %), uniform; second run adds the mic's own LF roll-off spread from the datasheet mask (12-27 Hz corner).",
+  "what_we_saw": "Circuit alone: 0.64 deg sigma at 200 Hz (8.7 us); C105 (820 pF X7R) is the biggest single part. With the mic roll-off spread: 1.81 deg (24.5 us, about 2.8 deg of bearing over 170 mm), 3.4 deg at 100 Hz. Surprise: the mics, not the board, dominate.",
+  "what_we_concluded": "C0G for C105 cuts the circuit part to 0.48 deg but the total only to 1.74 deg. The mismatch is static, so a one-time phase calibration per node in firmware is what actually fixes timing between mics.",
+  "images": [
+   "fig_mc_phase.png"
+  ],
+  "numbers": {
+   "sigma_deg_200_circuit": 0.64,
+   "sigma_deg_200_with_mic": 1.81,
+   "sigma_us_200_with_mic": 24.5,
+   "after_C0G": 0.48
+  }
+ },
+ {
+  "title": "5. Supply ripple: the path we did not expect",
+  "what_we_ran": "Planned path: TPS63802 -> TPS7A2030 PSRR -> VA/VREF -> op-amp PSRR. Built it from the datasheet PSRR curves.",
+  "what_we_saw": "That path comes out 82 dB below another one: the RAK3172's ADC uses VDD = V3V3 as its reference (no VREF+ pin on the UFQFPN48; confirmed by RAK staff on their forum). The mic signal sits on a 1.5 V bias, so every mV of V3V3 ripple looks like 0.45 mV of signal.",
+  "what_we_concluded": "The analog-rail LDO (U4) does its job; the problem is the ADC reference, which no part of the analog chain can filter.",
+  "images": [
+   "fig_ripple_vs_load.png"
+  ],
+  "numbers": {
+   "ref_path_V_per_V": 0.4545,
+   "ldo_path_V_per_V": 3.7e-05
+  }
+ },
+ {
+  "title": "6. Modelling the power-save bursts (two dead ends)",
+  "what_we_ran": "Burst charge 0.6 uC from Fig 10-4/10-16 (rate = load / Q, ~1.7 kHz per mA), V3V3 network impedance from ngspice AC (derated caps, trace L), 1 s time series at 8.2 MHz, ADC sampled at 256 kS/s, 64x averaged to 4 kS/s, 1 Hz FFT bins.",
+  "what_we_saw": "First version used perfectly periodic bursts: spurs landed exactly on rational aliases and the 30-500 Hz band looked empty, which was an artefact. Second version jittered the burst interval: it produced a random walk of V3V3 (32 Hz junk at 51 dB SPL), which was also an artefact. The final version jitters the burst charge and fires each burst when the load has drawn that charge back (what the skip comparator does).",
+  "what_we_concluded": "At 2 mA: 23 mVpp on V3V3, worst spur 6.4 dB SPL (aliased to 664 Hz), total ripple in 30-1900 Hz 24.8 dB SPL against 23.5 dB SPL of mic self-noise. At light load (1 mA, bursts at 1.7 kHz, in band) the spur is 25.6 dB SPL, about 40 dB above the noise in that bin. Without oversampling, 21.5 dB SPL spurs and 38.9 dB SPL in band.",
+  "images": [
+   "fig_ripple_spectra.png",
+   "fig_ripple_vs_load.png"
+  ],
+  "numbers": {
+   "v3v3_mvpp": 22.8,
+   "worst_spur_2mA": 6.4,
+   "band_total_2mA": 24.8,
+   "mic_band_total": 23.5,
+   "worst_spur_1mA": 25.6
+  }
+ },
+ {
+  "title": "7. Pricing the ripple fixes",
+  "what_we_ran": "The same sim with: +100 uF on V3V3; VREF routed to free ADC pin PA10 and subtracted (interleaved or in 64x blocks); forced PWM; a TPS7A2033 between U6 (raised to 3.6 V) and the RAK3172/GNSS rail.",
+  "what_we_saw": "+100 uF: -6.5 dB. VREF subtraction: -21 dB if interleaved within 2 us, only -2.5 dB with STM32 block oversampling (33 us skew). Forced PWM: ripple gone, but the converter efficiency at 2 mA is ~10-20 % (Fig 10-8): +25 mW, autonomy 22 -> 5.4 days. LDO for the RAK: -68 dB, +0.7 mW.",
+  "what_we_concluded": "The LDO is the only fix that is both complete and cheap in energy. It also fixes the drone band and the GNSS rail. PWM is rejected.",
+  "images": [
+   "fig_ripple_spectra.png"
+  ],
+  "numbers": {
+   "plus100uF_spur": -0.1,
+   "vref_sub_interleaved_spur": -14.5,
+   "vref_sub_block_spur": 3.9,
+   "ldo_spur": -62.2,
+   "pwm_mW": 25,
+   "ldo_spur_1mA": -40.4,
+   "ldo_spur_0p4mA": -37.3,
+   "gnss_ripple_with_P1_mVpp": 0.018
+  }
+ },
+ {
+  "title": "8. GNSS rail: ripple fine, inrush 9x the README's estimate",
+  "what_we_ran": "Ripple at GPS_VCC with the GNSS on (31 mA, bursts at 52 kHz) and during LoRa TX; ngspice turn-on transient with an AO3401A model built from its datasheet (Vth corners -0.5/-0.9/-1.3 V), behavioural TPS63802 output.",
+  "what_we_saw": "Ripple 13.7 mVpp (22.4 mVpp during TX), under the 50 mVpp limit. Turn-on: C46 is gate-source, so it only delays the threshold; the FET then snaps on and dumps C43 at 0.8-1.04 A (README estimated ~0.1 A); V3V3 dips 60-80 mV, i.e. a ~30 mV click at the ADC.",
+  "what_we_concluded": "C46 47 nF -> 470 nF (value swap): 0.23 A, 15 mV dip, rail ready in 1.8 ms. Moving C46 to gate-drain (Miller) would be better (0.15 A) but needs a reroute.",
+  "images": [
+   "fig_gnss_turnon.png",
+   "fig_gnss_ripple.png"
+  ],
+  "numbers": {
+   "gnss_ripple_mvpp": 13.7,
+   "inrush_A": 0.92,
+   "inrush_after_A": 0.23,
+   "droop_mV": 70,
+   "droop_after_mV": 15
+  }
+ },
+ {
+  "title": "9. Winter energy: the charger eats storm days",
+  "what_we_ran": "Hourly clear-sky model at 40.0 N (example site), 1.9 km, vertical south panel with snow albedo 0.8 and a 10 deg horizon; storm days at 0.3 PSH and poor days at 1.0 PSH (DESIGN.md s3.6); BQ24650 with its datasheet 25 mA VCC current while charging; LTO at -20 C.",
+  "what_we_saw": "A clear day gives 5.7 PSH on the panel and ~9.5 Wh into the battery, enough to fill two cells. But a storm day's ~0.5 Wh of panel output never covers the charger's own 140 mW of switching overhead: 0 Wh is harvested. Poor days still net 0.65 Wh.",
+  "what_we_concluded": "Storm spells are pure battery time. One cell: 9-11 days at 8 mW (-20 C, 80 %), survives a 7-day storm week from full but dies on day ~11-13 of a 14-day spell. Two cells: 18-22 days. Keep two cells unless the charger overhead is fixed (with I_AC ~5 mA a storm day nets ~0.26 Wh, more than the 0.2 Wh/day load).",
+  "images": [
+   "fig_energy_timeline.png",
+   "fig_energy_autonomy.png"
+  ],
+  "numbers": {
+   "clear_day_Wh": 9.5,
+   "storm_day_Wh": 0.0,
+   "autonomy_1cell_8mW_4fix": 11.0,
+   "autonomy_2cell_8mW_4fix": 22.0
+  }
+ },
+ {
+  "title": "10. Drone band",
+  "what_we_ran": "C105 820 pF -> 150 pF C0G, C10 47 nF -> 15 nF; 16 kS/s output from the 256 kS/s oversampler; ngspice response + noise; ripple sim in the 30-6000 Hz band.",
+  "what_we_saw": "Flat to 6.7 kHz (-3 dB), 1 Hz-bin noise unchanged in 30-500 Hz, A-weighted noise 19.7 -> 23.1 dBA (more bandwidth), clip unchanged. But with today's supply the burst fundamentals (1.7-5 kHz) sit in band at 21 dB SPL and the ripple total is 36 dB SPL vs 24 dB SPL of mic noise.",
+  "what_we_concluded": "The analog change is free. It is worth doing only together with the ADC-reference fix (P1) and a proper decimation filter in firmware. If combined with the 27k mic-load fix (P4), the resistor noise adds +1.7 dB at 2-3 kHz and +2.1 dB at 5 kHz (10k/100k instead: +0.6-0.8 dB).",
+  "images": [
+   "fig_mic_ac.png",
+   "fig_ripple_drone_band.png"
+  ],
+  "numbers": {
+   "f3db_hz": 6683,
+   "noise_dbA": 23.1,
+   "ripple_spur_as_built": 21.1,
+   "ripple_spur_with_P1": -47.3
+  }
+ },
+ {
+  "title": "11. Checking the combination that is actually on the board",
+  "what_we_ran": "After the board agent applied P3 (2.85 V mic rail), P4 (27k/270k/1 uF mic load) and P6 (drone-band filter) together, we added that exact combination as variant board_v2 and reran the mic chain: AC, noise and transient clipping.",
+  "what_we_saw": "Clipping 92.0 dB SPL at 200 Hz (THD 0.005 % at 92 dB). Per-bin noise in the 30-500 Hz band rose by only 0.07-0.66 dB. Wideband A-weighted noise is 24.9 dBA, because the passband now reaches 6.7 kHz. The board README's estimate from the separate deltas (about 92.1 dB SPL) was within 0.1 dB.",
+  "what_we_concluded": "The in-spec 27k values cost well under 1 dB in the band that matters, so we kept them instead of the out-of-spec 10k variant. The firmware's decimation filter decides how much of the wider band is used.",
+  "images": [],
+  "numbers": {
+   "clip_dbspl_200": 92.01,
+   "noise_1hz_dbspl_200": -5.19,
+   "noise_dbA_wideband": 24.88
+  }
+ }
+]

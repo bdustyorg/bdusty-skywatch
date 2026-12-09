@@ -1,0 +1,14 @@
+[
+ {
+  "date": "example-day",
+  "aircraft": 120,
+  "classes": {
+   "jet": 78,
+   "turboprop": 11,
+   "piston": 11,
+   "helicopter": 4,
+   "unknown": 16
+  },
+  "synthetic": true
+ }
+]

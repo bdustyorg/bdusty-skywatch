@@ -1,0 +1,152 @@
+{
+ "assumptions": {
+  "Q_uC": 0.6,
+  "tau_us": 1.2,
+  "enob": 10.5,
+  "fos": 256000,
+  "nos": 64,
+  "ref_path": "RAK3172 ADC ref = VDD (forum, RAK staff)"
+ },
+ "jitter_sigma": 0.05,
+ "load_sweep_baseline": {
+  "0.4mA": {
+   "burst_hz": 666.6666666666667,
+   "worst_spur_dbspl": 27.58580566352809,
+   "worst_spur_hz": 670.0,
+   "band_total_dbspl": 36.99207038383292,
+   "worst_spur_30_500_dbspl": 2.211308940299105
+  },
+  "1.0mA": {
+   "burst_hz": 1666.6666666666667,
+   "worst_spur_dbspl": 25.60781521688087,
+   "worst_spur_hz": 1671.0,
+   "band_total_dbspl": 36.32637095551276,
+   "worst_spur_30_500_dbspl": -4.580250148395731
+  },
+  "2.0mA": {
+   "burst_hz": 3333.3333333333335,
+   "worst_spur_dbspl": 6.398198369250744,
+   "worst_spur_hz": 664.0,
+   "band_total_dbspl": 24.762414008989417,
+   "worst_spur_30_500_dbspl": -7.734388422137445
+  },
+  "3.0mA": {
+   "burst_hz": 5000.0,
+   "worst_spur_dbspl": 6.082372421357473,
+   "worst_spur_hz": 1011.0,
+   "band_total_dbspl": 23.62024089697975,
+   "worst_spur_30_500_dbspl": -9.229204221546798
+  },
+  "6.0mA": {
+   "burst_hz": 10000.0,
+   "worst_spur_dbspl": 3.0526440662734586,
+   "worst_spur_hz": 1879.0,
+   "band_total_dbspl": 19.274408063061408,
+   "worst_spur_30_500_dbspl": -9.254960109535892
+  }
+ },
+ "v3v3_ripple_mvpp_2mA": 22.80338268053222,
+ "burst_rate_2mA_hz": 3338.0,
+ "path_split_at_fb_2mA": {
+  "ref_path_V_per_V": 0.4545454545454546,
+  "ldo_path_V_per_V": 3.6790524954031916e-05,
+  "vref": 2.252143854607319e-08,
+  "opamp": 3.66594473729146e-05,
+  "mic": 1.0855614257124308e-07,
+  "ref_over_ldo_db": 81.83682668944337
+ },
+ "variants_2mA": {
+  "baseline (PFM, as built)": {
+   "worst_spur_dbspl": 6.398198369250744,
+   "worst_spur_hz": 664.0,
+   "band_total_dbspl": 24.762414008989417,
+   "worst_spur_30_500_dbspl": -7.734388422137445
+  },
+  "+100 uF on V3V3": {
+   "worst_spur_dbspl": -0.06436189172101871,
+   "worst_spur_hz": 664.0,
+   "band_total_dbspl": 18.2891416169086,
+   "worst_spur_30_500_dbspl": -14.237235068610117
+  },
+  "no oversampling (4 kS/s direct)": {
+   "worst_spur_dbspl": 21.525814739043,
+   "worst_spur_hz": 664.0,
+   "band_total_dbspl": 38.86916786061983,
+   "worst_spur_30_500_dbspl": 8.135708035370703
+  },
+  "VREF on PA10, subtract (interleaved, 2 us skew)": {
+   "worst_spur_dbspl": -14.530636683527664,
+   "worst_spur_hz": 1362.0,
+   "band_total_dbspl": 8.661237526177628,
+   "worst_spur_30_500_dbspl": -18.15218175999252
+  },
+  "VREF on PA10, subtract (64x block, 33 us skew)": {
+   "worst_spur_dbspl": 3.9108251212291165,
+   "worst_spur_hz": 664.0,
+   "band_total_dbspl": 22.649756631840845,
+   "worst_spur_30_500_dbspl": -14.111484702153376
+  },
+  "realistic load (1.6 mA + 8 mA MCU bursts, 15 %)": {
+   "worst_spur_dbspl": 16.056427063050393,
+   "worst_spur_hz": 32.0,
+   "band_total_dbspl": 31.23573949025316,
+   "worst_spur_30_500_dbspl": 16.056427063050393
+  },
+  "LDO (TPS7A2033) feeding RAK VDD, U6 at 3.6 V": {
+   "worst_spur_dbspl": -62.18180867141208,
+   "worst_spur_hz": 664.0,
+   "band_total_dbspl": -42.55195152132286,
+   "worst_spur_30_500_dbspl": -72.21744267469312
+  },
+  "forced PWM (MODE high)": {
+   "worst_spur_dbspl": -46.10618291991137,
+   "worst_spur_hz": 1000.0,
+   "band_total_dbspl": -44.344175091887195,
+   "worst_spur_30_500_dbspl": -172.35099662077454
+  },
+  "P1 LDO at 1 mA load": {
+   "worst_spur_dbspl": -40.41559612172566,
+   "worst_spur_hz": 1671.0,
+   "band_total_dbspl": -29.720238762265456,
+   "worst_spur_30_500_dbspl": -70.8014517242862
+  },
+  "P1 LDO at 0.4 mA load": {
+   "worst_spur_dbspl": -37.268428786368396,
+   "worst_spur_hz": 670.0,
+   "band_total_dbspl": -28.013341980939444,
+   "worst_spur_30_500_dbspl": -63.33300126403116
+  },
+  "P1 LDO, realistic load": {
+   "worst_spur_dbspl": -51.904337932136364,
+   "worst_spur_hz": 1344.0,
+   "band_total_dbspl": -36.56874530927043,
+   "worst_spur_30_500_dbspl": -54.00023544194225
+  }
+ },
+ "drone_band_2mA": {
+  "drone band, as built": {
+   "worst_spur_dbspl": 21.101807901830195,
+   "worst_spur_hz": 3336.0,
+   "band_total_dbspl": 35.90291083334578,
+   "worst_spur_30_500_dbspl": -7.833297950815803
+  },
+  "drone band + LDO for RAK": {
+   "worst_spur_dbspl": -47.260874856658184,
+   "worst_spur_hz": 3336.0,
+   "band_total_dbspl": -32.3109930952163,
+   "worst_spur_30_500_dbspl": -73.12099491479668
+  },
+  "mic_noise_band_30_6000_dbspl": 24.12549670349026
+ },
+ "mic_noise_1hz_dbspl": {
+  "100": -0.8491196818331638,
+  "200": -5.849119681833165,
+  "500": -11.84911968183318,
+  "1000": -15.849119681833164
+ },
+ "mic_noise_band_30_1900_dbspl": 23.50427659940086,
+ "adc_noise_1hz_dbspl_200Hz": {
+  "oversampled_64x": -22.14179406870819,
+  "direct_4ksps": -4.079994328869318
+ }
+}

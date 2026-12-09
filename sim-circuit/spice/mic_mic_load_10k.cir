@@ -1,0 +1,37 @@
+* IM73A135 + TLV9002 two-stage chain, one channel (skywatch node MK1/U1)
+.include TLV9002_ng.lib
+VA va 0 3.0
+VREF vref 0 1.5
+* acoustic input in Pa; mic LF roll-off 20.0 Hz (datasheet: -3 dB at 20 Hz)
+VPA pa 0 dc 0 ac 1 
+CLF pa hp 1u
+RLF hp 0 7957.7 noisy=0
+EP mp 0 value={1.35 + 6.294627e-03*v(hp)}
+EN mn 0 value={1.35 - 6.294627e-03*v(hp)}
+ROP mp op 125.0 noisy=0
+RON mn on 125.0 noisy=0
+* stage 1: differential x10
+C102 op a 2.2e-06
+C103 on b 2.2e-06
+R101 a inp 10000.0
+R102 b inn 10000.0
+R103 inp vref 100000.0
+R104 inn oa 100000.0
+XU1A inp inn va 0 oa TLV9002
+* stage 2: inverting x10 with pole
+R105 oa inb 10000.0
+R106 inb amp 100000.0
+C105 inb amp 8.2e-10
+XU1B vref inb va 0 amp TLV9002
+* ADC RC
+R10 amp adc 1000.0
+C10 adc 0 4.7e-08
+.control
+op
+ac dec 40 1 100k
+wrdata ac_mic_load_10k.dat v(adc) v(oa)
+noise v(adc) VPA dec 40 10 20k
+setplot noise1
+wrdata noise_mic_load_10k.dat onoise_spectrum inoise_spectrum
+.endc
+.end

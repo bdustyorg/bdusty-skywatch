@@ -1,0 +1,13 @@
+# Optional: serve the simulator persistently (not installed by anything in this repo).
+#   Replace @REPO@ with the checkout path and pick a free port, then:
+#   cp deploy/skywatch-sim.service ~/.config/systemd/user/ && systemctl --user enable --now skywatch-sim
+# Binds to localhost only. Open http://127.0.0.1:18121/sim/ (add ?site=local for your own site).
+[Unit]
+Description=Skywatch simulator (static files from the repo on 127.0.0.1:18121)
+
+[Service]
+ExecStart=/usr/bin/python3 -m http.server 18121 --bind 127.0.0.1 --directory @REPO@
+Restart=always
+
+[Install]
+WantedBy=default.target

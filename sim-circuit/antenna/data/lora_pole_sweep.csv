@@ -1,0 +1,5 @@
+case,pole_axis_y_mm,whip_pole_dist_mm,horizon_mean_dbi,horizon_min_dbi,horizon_max_dbi
+L_base,100,100.41912168506553,1.36,-2.74,3.33
+L_pole200,200,185.69868066305693,1.52,-0.5,3.61
+L_pole300,300,280.8629559055448,1.29,-0.73,2.51
+L_nopole,inf,inf,1.5,0.27,2.38

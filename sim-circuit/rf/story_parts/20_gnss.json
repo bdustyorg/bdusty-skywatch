@@ -1,0 +1,22 @@
+{
+ "title": "GNSS front end: fitting an LNA with no S-parameters, then searching E24 values for L3",
+ "what_we_ran": "rfnoise cascade (ABCD + noise-correlation) of patch -> 100 mm 1.13 mm pigtail -> U.FL -> microstrip -> C40 (with ESL) -> L3 -> AT2659S -> ATGM336H. AT2659S input impedance fitted to the two datasheet return-loss points; noise parameters bracketed by 3 scenarios; E24 sweep 4.7-10 nH, two inductor families.",
+ "what_we_saw": "Datasheet-anchored fit gives bare-chip Zin 48-106j ohm. 7.5 nH lifts J7 return loss from 13 to 20 dB. NF at L1: before 1.14 dB, 7.5 nH LQG 1.19 dB, 7.5 nH wire-wound 0.97 dB. Across the 3 noise scenarios the 6.8->7.5 nH NF change stays within about +-0.05 dB; inductor Q is worth ~0.1 dB; the 100 mm pigtail costs ~0.3 dB. The passive patch alone loses 3.1 dB of mismatch at BDS B1 1561 MHz. LNA block K min 1.4; K>1 for all phases with datasheet magnitudes (min 2.13).",
+ "what_we_concluded": "There is no real NF optimum to find without the vendor noise parameters; the match change is a return-loss fix (the datasheet value 7.5 nH) that is NF-neutral within the model, and the larger levers are inductor Q and pigtail length. BDS performance is antenna-limited (patch bandwidth), not circuit-limited.",
+ "images": [
+  "out_gnss/gnss_nf_gain_before_after.png",
+  "out_gnss/gnss_match_smith.png",
+  "out_gnss/gnss_optimizer_search.png",
+  "out_gnss/gnss_pigtail.png"
+ ],
+ "numbers": {
+  "NF_before_L1": 1.1424180284716106,
+  "NF_after_7n5_LQG": 1.1908557151377637,
+  "NF_after_7n5_LQW": 0.9713075351674239,
+  "gain_before_L1": 19.610817685571224,
+  "patch_mismatch_B1_dB": 3.0949560386147716,
+  "chip_fit_R": 48.2,
+  "chip_fit_X": -106.5,
+  "K_min": 1.4131616693520415
+ }
+}

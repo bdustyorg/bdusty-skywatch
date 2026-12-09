@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skywatch Simulations</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sims.css">
+</head>
+<body class="simsdoc">
+<header>
+  <div class="brand">Skywatch <span>circuit, RF &amp; antenna simulations</span></div>
+  <nav>
+    <a class="tablink" href="index.html">Simulator</a>
+    <a class="tablink" href="index.html#boards">Boards</a>
+    <a class="tablink" href="index.html#about">Model &amp; assumptions</a>
+    <a class="tablink on" href="simulations.html">Simulations</a>
+  </nav>
+</header>
+
+<main id="sims">
+  <section class="hero">
+    <h1>What the simulations taught us about the boards</h1>
+    <p class="lede">We ran three simulation studies on the node and hub boards: mic and power circuits (ngspice), RF signal paths (scikit-rf and openEMS on the real copper), and antennas in the case (openEMS). Each proposed change was kept only if its gain clearly outweighed any added cost, size or power. Nothing here has been measured. These are simulations against datasheets, with assumptions marked in each study.</p>
+    <svg id="pipeline" viewBox="0 0 1000 150" role="img" aria-label="Process: board source to three studies to proposals to accept or reject to board changes and checks"></svg>
+  </section>
+
+  <section>
+    <h2>Before and after</h2>
+    <div id="scoreboard" class="cards"></div>
+  </section>
+
+  <section>
+    <h2>Every proposal, and why it was kept or dropped</h2>
+    <p class="hint">Accept rule: the gain must clearly beat the added cost, size or power. Use the filters to show one group.</p>
+    <div class="chips" id="decfilter"></div>
+    <div class="tablewrap"><table id="decisions"></table></div>
+  </section>
+
+  <section id="study-spice" class="study">
+    <h2><span class="tag">1</span> Mic and power circuits <small>ngspice · TI TLV9002 model · Python energy model</small></h2>
+    <div class="figrow">
+      <figure class="chartfig"><figcaption>Supply ripple as it appears at the ADC, in dB SPL equivalent per 1 Hz bin. Click the legend to compare fixes.</figcaption><canvas id="c-ripple"></canvas><div class="legend" id="l-ripple"></div></figure>
+      <figure class="chartfig"><figcaption>Three winter weeks with storms: battery charge for 1 and 2 LTO cells.</figcaption><canvas id="c-energy"></canvas><div class="legend" id="l-energy"></div></figure>
+    </div>
+    <div class="figrow">
+      <figure class="chartfig"><figcaption>Mic chain noise budget, input-referred dB SPL per 1 Hz bin. The mic's own noise dominates.</figcaption><canvas id="c-noise"></canvas><div class="legend" id="l-noise"></div></figure>
+      <figure class="chartfig"><figcaption>Mic chain frequency response: as built, the drone-band filter, and both with the in-spec 27k mic load.</figcaption><canvas id="c-mic"></canvas><div class="legend" id="l-mic"></div></figure>
+    </div>
+    <h3>How the study went</h3>
+    <ol class="story" data-src="../sim-circuit/spice/"></ol>
+  </section>
+
+  <section id="study-rf" class="study">
+    <h2><span class="tag">2</span> RF signal paths <small>scikit-rf noise cascades · openEMS FDTD on circuit.json copper</small></h2>
+    <div class="figrow">
+      <figure class="chartfig"><figcaption>Hub 1090 MHz receiver: noise figure and gain, as built (SAW first) and with the LNA first.</figcaption><canvas id="c-hub"></canvas><div class="legend" id="l-hub"></div></figure>
+      <figure class="chartfig"><figcaption>Node GNSS front end: noise figure for the 6.8 nH inductor as built and the 7.5 nH options.</figcaption><canvas id="c-gnss"></canvas><div class="legend" id="l-gnss"></div></figure>
+    </div>
+    <div class="figrow">
+      <figure class="chartfig"><figcaption>Hub receive-chain orders compared: estimated ADS-B range (bars) and noise figure.</figcaption><canvas id="c-topo"></canvas></figure>
+      <figure class="imgfig"><figcaption>openEMS: electric field at the hub's SMA launch at 1.09 GHz (real copper from the board file).</figcaption><img src="../sim-circuit/rf/out_em/efield_hub_launch_as_built.png" alt="E-field at the hub SMA launch" loading="lazy"></figure>
+    </div>
+    <h3>How the study went</h3>
+    <ol class="story" data-src="../sim-circuit/rf/"></ol>
+  </section>
+
+  <section id="study-antenna" class="study">
+    <h2><span class="tag">3</span> Antennas in the case <small>openEMS FDTD · case, panel, pole, cells</small></h2>
+    <div class="figrow">
+      <figure class="chartfig"><figcaption>915 MHz whip radiation pattern, 3D. Drag to rotate; colour is gain in dBi.</figcaption><canvas id="c-pattern3d" class="tall"></canvas><div class="legend" id="l-pattern3d"></div></figure>
+      <div id="antenna-extra"></div>
+    </div>
+    <h3>How the study went</h3>
+    <ol class="story" data-src="../sim-circuit/antenna/"></ol>
+  </section>
+
+  <section>
+    <h2>Rerun everything</h2>
+    <p>The simulations run in a podman container. Nothing is installed on the host:</p>
+    <pre>sim-circuit/run.sh sh -c "cd sim-circuit/spice &amp;&amp; python3 micchain.py &amp;&amp; …"   # see each study's REPORT.md
+podman build -t skywatch-sim sim-circuit/</pre>
+    <p>Reports: <a href="../sim-circuit/spice/REPORT.md">circuits</a> · <a href="../sim-circuit/rf/REPORT.md">RF</a> · <a href="../sim-circuit/antenna/REPORT.md">antennas</a></p>
+  </section>
+</main>
+
+<div id="lightbox" hidden><img alt=""><p></p></div>
+<footer>All results are simulated. Datasheet values, assumptions and dead ends are kept in each study's story and REPORT.md.</footer>
+<script type="module" src="sims.js"></script>
+</body>
+</html>

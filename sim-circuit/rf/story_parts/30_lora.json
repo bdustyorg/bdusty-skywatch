@@ -1,0 +1,13 @@
+{
+ "title": "Node LoRa output: does R1/C4 need values?",
+ "what_we_ran": "Cascade of the RAK3172 pad -> R1 0R -> C4 stub -> J4 -> U.FL -> 100 mm pigtail -> 50 ohm, board section from openEMS; C4 swept 0.5-1.5 pF.",
+ "what_we_saw": "As built RL 17.5 dB worst-case over 902-928 MHz, IL 0.36 dB. Any C4 value only lowers RL with a 50 ohm antenna. The 0.5 mm line is ~41 ohm but only ~4 mm (~4 deg) long.",
+ "what_we_concluded": "Leave R1 = 0R and C4 = DNP. The real antenna in its enclosure (VSWR 1.5-3 -> 0.2-1.25 dB mismatch) dominates; keep the pi footprint and tune it only after measuring the installed antenna with a VNA.",
+ "images": [
+  "out_lora/lora_rl_and_isolation.png"
+ ],
+ "numbers": {
+  "RL_min": 17.451700946120955,
+  "IL_915": 0.35564041100166655
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "title": "Skywatch solar node: finding the dB in the antennas (openEMS)",
+ "date": "2026-11-23",
+ "steps": [
+  {
+   "title": "1. Build the node in the simulator from the CAD",
+   "what_we_ran": "Parametric openEMS model (antsim.py) from cad/src/node_case.py: 3 mm plastic box (eps 2.9 [assumed]), PEC solar panel, PCB ground, two 18650 cans, pigtail shields as thin wires, 48 mm steel pole, SMA + 915 MHz whip, 25x25x4 ceramic GNSS patch under the lid. Rectilinear mesh, 1 mm at the feeds graded to lambda/30.",
+   "what_we_saw": "1.48 M cells for the 915 MHz model. The geometry plots match the CAD: whip at x=+70, patch at x=-10 pressed against the lid, pole 72 mm behind the whip.",
+   "what_we_concluded": "Model is faithful enough to the CAD; every part that conducts at 915 MHz is in it.",
+   "images": [
+    "plots/geometry_views.png",
+    "plots/geometry_mesh.png"
+   ],
+   "numbers": {
+    "cells_M_lora": 1.48,
+    "fine_cell_mm": 1.0,
+    "max_cell_mm": 10.9
+   }
+  },
+  {
+   "title": "2. Prove the solver gives right gains (and a dead end)",
+   "what_we_ran": "A plain half-wave dipole (tests/dipole_ref.py) and the sleeve whip alone, with two far-field box placements.",
+   "what_we_saw": "Reference dipole: 2.16 dBi, radiated/accepted power 0.999. But our own hand-placed far-field box gave a lopsided 'omni' pattern and only 50 % of the power: the box sat inside the fine mesh around the antenna. A second bug: PML cells were eating the air margin.",
+   "what_we_concluded": "Use openEMS's automatic far-field box just inside the PML and add the PML thickness to the margin. After the fix the sleeve whip alone is a clean 1.95 dBi omni. Radiated/accepted power became the per-run sanity check.",
+   "images": [],
+   "numbers": {
+    "dipole_ref_dbi": 2.16,
+    "dipole_eff": 0.999,
+    "bad_box_eff": 0.5,
+    "sleeve_free_dbi": 1.95
+   }
+  },
+  {
+   "title": "3. Tune the whip: a 1/2-wave sleeve dipole",
+   "what_we_ran": "Sleeve dipole (20 mm hinge, 72 mm sleeve, 72 mm radiator) free-standing; 70 vs 72 mm arms.",
+   "what_we_saw": "72 mm arms: S11 minimum 919 MHz, better than -14 dB over 902-928 MHz.",
+   "what_we_concluded": "This stands in for the commercial ~195 mm whip [assumed sleeve type].",
+   "images": [
+    "plots/lora_s11.png"
+   ],
+   "numbers": {
+    "f_s11_min_MHz": 919,
+    "s11_band_max_db": -13.96
+   }
+  },
+  {
+   "title": "4. Surprise: the case rings slowly",
+   "what_we_ran": "First full-case run with -40 dB energy stop.",
+   "what_we_saw": "Energy decayed only ~1 dB per 1000 steps (loaded Q ~50 at 915 MHz). Diagnostics with pole only decayed fast; without the patch or without the pole the case still rang.",
+   "what_we_concluded": "A real, slow case/pigtail resonance, not a solver bug. Stopping at -31 dB vs -40 dB changed horizon gain by 0.02 dB and S21 by 0.2 dB, so sweeps stop at -30 dB (3x faster).",
+   "images": [],
+   "numbers": {
+    "hor_mean_915_at_-31dB": 1.44,
+    "hor_mean_915_at_-40dB": 1.46,
+    "s21_-31dB": -35.35,
+    "s21_-40dB": -35.14
+   }
+  },
+  {
+   "title": "5. Baseline on the node: fine on average, a hole toward the pole",
+   "what_we_ran": "L_base: sleeve whip on top at x=+70, pole per CAD (top 120 mm above the case).",
+   "what_we_saw": "Horizon gain 1.36 dBi azimuth mean, but -2.7 dBi toward the north (pole side) and +3.3 dBi toward the south. The pole, 0.3 wavelength behind the whip, acts as a reflector. The horizontal field slice shows the shadow behind the pole.",
+   "what_we_concluded": "The simulator's 2 dBi node antenna is right on average but ~4.7 dB optimistic for nodes whose hub lies north of them: bigger than the 2-4 dB margin.",
+   "images": [
+    "plots/lora_patterns.png",
+    "plots/efield_915_L_base_xz.png",
+    "plots/efield_915_L_base_e3_xy.png"
+   ],
+   "numbers": {
+    "horizon_mean_dbi": 1.36,
+    "horizon_min_dbi": -2.74,
+    "horizon_min_az_deg": 85,
+    "horizon_max_dbi": 3.33,
+    "s11_band_max_db": -13.88
+   }
+  },
+  {
+   "title": "6. Cheaper whip? The 1/4-wave loses",
+   "what_we_ran": "L_quarter: 78 mm 1/4-wave whip with the case, PCB and pigtail as its 'ground'.",
+   "what_we_saw": "The plastic case gives no real ground: resonance pulled to 873 MHz, S11 only -5 dB in band, horizon mean -0.04 dBi and -5 dBi toward the pole. The vertical field slice shows the pigtail and PCB carrying the antenna current.",
+   "what_we_concluded": "Keep the 1/2-wave whip: the 1/4-wave saves ~$2 and costs 1.4 dB on average, 2.3 dB worst case.",
+   "images": [
+    "plots/efield_915_L_quarter_xz.png",
+    "plots/lora_s11.png"
+   ],
+   "numbers": {
+    "horizon_mean_dbi": -0.04,
+    "horizon_min_dbi": -5.03,
+    "s11_band_max_db": -4.8,
+    "f_s11_min_MHz": 873
+   }
+  },
+  {
+   "title": "7. Placement and pole sweep: the pole top is the lever",
+   "what_we_ran": "Side mount; whip in the east corner (x=+95); pole further back (y = 200, 300 mm); pole top cut flush with the case; corner + flush pole; no pole.",
+   "what_we_saw": "Pole flush with the case top: worst direction -2.7 -> +0.65 dBi, mean unchanged. Pole moved 100 mm further back: worst -0.5 dBi. Corner whip alone: worst -2.1 dBi. Side mount: +0.3 dB mean, worse match. No pole at all: mean 1.50, worst +0.27 dBi.",
+   "what_we_concluded": "Zero-cost install rule: mount the node at the top of the pole. If impossible, a 100 mm longer bracket arm. Moving the SMA is marginal.",
+   "images": [
+    "plots/lora_pole_distance.png",
+    "plots/lora_patterns.png",
+    "plots/efield_915_L_x95_poletop160_xy.png",
+    "plots/efield_915_L_nopole_xy.png"
+   ],
+   "numbers": {
+    "poletop160_min_dbi": 0.65,
+    "poletop160_mean_dbi": 1.51,
+    "pole200_min_dbi": -0.5,
+    "pole300_min_dbi": -0.73,
+    "x95_min_dbi": -2.08,
+    "side_mean_dbi": 1.64,
+    "nopole_mean_dbi": 1.5
+   }
+  },
+  {
+   "title": "8. End-fed half-wave: tempting mean, deeper null",
+   "what_we_ran": "L_efhw: 152 mm end-fed wire with a lossy L-match (series ~31 nH, shunt ~0.48 pF, Q_L 40 / Q_C 200 [assumed]) applied in post; then a fine-mesh repeat.",
+   "what_we_saw": "lambda/30 mesh: matched horizon mean +2.5 dBi (looked like +1.1 dB over the sleeve) but -4.7 dBi toward the pole. Feed impedance was only ~187-j310 ohm, not the kilo-ohm of a true end-fed half-wave on this counterpoise. Fine mesh: mean collapsed to -1.75 dBi, worst -6.8 dBi.",
+   "what_we_concluded": "Dead end: the end-fed result swings 4 dB with mesh because it relies on currents on the case and pigtail. Not a robust gain; keep the sleeve dipole, which does not care much about the case.",
+   "images": [
+    "plots/lora_s11.png",
+    "plots/convergence.png"
+   ],
+   "numbers": {
+    "efhw_mean_dbi_lambda30": 2.46,
+    "efhw_mean_dbi_lambda45": -1.75,
+    "efhw_min_dbi_lambda45": -6.77,
+    "zin_915_ohm": "187-j310 (lambda/30), 171-j374 (lambda/45)"
+   }
+  },
+  {
+   "title": "9. Mesh convergence: relative results hold, absolute gain moves",
+   "what_we_ran": "lambda/20 coarse, lambda/30 baseline, lambda/45 + bigger air box; with pole, without pole, finite pole.",
+   "what_we_saw": "Dead end: the coarse mesh failed energy balance (radiated/accepted 0.55) because 2 mm cells cannot resolve the coax inside the sleeve. Fine vs baseline: mean +0.6..0.9 dB, but the pole-shadow minimum agrees within ~0.3 dB. Whip-GNSS isolation is mesh-sensitive (35 vs 42 dB). Pole into the PML vs a finite pole: means 2.29 vs 2.36 dBi on the fine mesh. Proposal 1 on the fine mesh: worst direction -2.68 -> +0.55 dBi (same +3.2..3.4 dB as on lambda/30).",
+   "what_we_concluded": "Proposal deltas are robust; quote fine-mesh absolute gains; use the worst-case isolation.",
+   "images": [
+    "plots/convergence.png"
+   ],
+   "numbers": {
+    "base_mean_lambda30": 1.36,
+    "base_mean_lambda45": 2.29,
+    "base_min_lambda30": -2.74,
+    "base_min_lambda45": -2.68,
+    "nopole_mean_lambda30": 1.5,
+    "nopole_mean_lambda45": 2.13,
+    "flush_min_lambda30": 0.65,
+    "flush_min_lambda45": 0.55,
+    "coarse_eff": 0.55,
+    "s21_lambda30": -35.1,
+    "s21_lambda45": -42.1,
+    "gnss_ref_resonance_0.5mm": 1576,
+    "gnss_ref_resonance_0.4mm": 1582
+   }
+  },
+  {
+   "title": "10. GNSS patch: tune a vendor-style reference",
+   "what_we_ran": "Truncated-corner patch on eps-20 ceramic, 70x70 mm ground, free space: 3 tuning iterations.",
+   "what_we_saw": "First guess resonated at 1612-1650 MHz and was LHCP (wrong corner pair). After flipping the diagonal and scaling: CP centre 1575 MHz, AR 1.1 dB, zenith RHCP +4.45 dBic. Surprise: a weakly radiating ceramic mode made the energy decay very slowly, so patch runs stop at -30 dB.",
+   "what_we_concluded": "A credible 'datasheet' patch to measure detuning against.",
+   "images": [
+    "plots/gnss_resonance_shift.png"
+   ],
+   "numbers": {
+    "ref_cp_centre_MHz": 1575,
+    "ref_ar_db": 1.11,
+    "ref_zenith_rhcp_dbic": 4.45
+   }
+  },
+  {
+   "title": "11. Surprise: the lid is not the problem, the ground plate is",
+   "what_we_ran": "Add one effect at a time: CAD 25x25 mm ground plate; 3 mm lid in contact; 2 mm gap; full case with whip and pole.",
+   "what_we_saw": "25 mm ground alone: -30 MHz and circular polarisation gone (AR > 10 dB). Lid in contact adds only -6 MHz; a 2 mm gap gives back 3 MHz. Full case: -26 MHz, zenith RHCP at L1 -4.9 dBic (was +4.45).",
+   "what_we_concluded": "Fix the ground first: a 50x50 mm plate (fits the 53 mm depth) restores CP (AR 4 dB) and +4.6 dB at zenith; then buy a patch tuned ~20 MHz high.",
+   "images": [
+    "plots/gnss_resonance_shift.png",
+    "plots/geometry_gnss_patch.png"
+   ],
+   "numbers": {
+    "shift_gnd25_MHz": -30,
+    "shift_gnd25_lid_MHz": -36,
+    "shift_gnd25_lid_gap2_MHz": -33,
+    "shift_full_case_MHz": -26,
+    "zenith_full_case_dbic": -4.88,
+    "gnd50_lid_zenith_dbic": -0.32,
+    "gnd50_lid_ar_min_db": 4.02
+   }
+  },
+  {
+   "title": "12. GNSS mitigation: plate + pre-tuned patch",
+   "what_we_ran": "Pre-tuned element on the 50 mm plate under the lid (first overshot to 1594 MHz: sensitivity ~146 MHz per mm of element), then the corrected element in the full case.",
+   "what_we_saw": "Plate + pre-tuned element (L 19.45 mm) in the full case: resonance 1577 MHz, zenith RHCP +1.93 dBic at L1 (as CAD: -4.88), mean RHCP above 10 deg elevation -1.1 dBic (was -7.3), AR 5.9 dB at L1. Isolated, the plate model reached AR 0.26 dB, so the whip, pole and pigtail cost ~5 dB of AR in the real case. A pre-tuned patch without the plate recentres (1569 MHz) but stays near-linear (AR >= 8.6 dB). Surprise: the same element on the vendor's 70x70 mm ground resonates at 1608 MHz (AR min 1602), i.e. ~+30 MHz, not the +20 MHz first extrapolated.",
+   "what_we_concluded": "Accept: 50x50 mm plate (~$0.30, fits inside) + patch ordered tuned to L1 on a 50 mm ground under a 3 mm PC lid (= centre ~+27..32 MHz on the vendor's 70 mm ground): +6.8 dB at zenith, +6.2 dB over the sky; CP partly restored (AR 5.9 dB). Verify on one built node (model +/-5 MHz).",
+   "images": [
+    "plots/gnss_mitigations.png",
+    "plots/gnss_patterns.png"
+   ],
+   "numbers": {
+    "proposed_resonance_MHz": 1577,
+    "proposed_zenith_rhcp_dbic": 1.93,
+    "current_zenith_rhcp_dbic": -4.88,
+    "proposed_ar_1575_db": 5.86,
+    "proposed_mean_el10_dbic": -1.11,
+    "current_mean_el10_dbic": -7.31,
+    "pretuned_no_plate_ar_min_db": 8.56,
+    "sensitivity_MHz_per_mm": 146,
+    "order_spec_centre_on_70mm_MHz": 1608
+   }
+  },
+  {
+   "title": "13. How much LoRa power hits the GNSS LNA",
+   "what_we_ran": "Whip port excited, patch port terminated in 50 ohm (S21 at 915 MHz), in every LoRa run. AT2659S datasheet downloaded.",
+   "what_we_saw": "S21 -35 dB (baseline mesh) to -42 dB (fine). At +22 dBm TX about -13 dBm reaches the LNA: above its -15 dBm input P1dB, far below the 1.0 V RF-pin limit (0.07 V peak). The pole raises coupling (no pole: -46.5 dB). In the proposed state (pole flush + 50 mm plate) isolation is 45.7 dB: about -24 dBm at the LNA, below P1dB.",
+   "what_we_concluded": "No damage (about 8 dB below an estimated -5 dBm pin-voltage headroom). Blocking only while the pole sticks up past the case; 'no LoRa TX during a fix' is cheap insurance.",
+   "images": [],
+   "numbers": {
+    "s21_db_lambda30": -35.14,
+    "s21_db_lambda45": -42.09,
+    "lna_in_dbm_at_22dbm": -13.1,
+    "lna_p1db_dbm": -15,
+    "s21_nopole_db": -46.55,
+    "s21_proposed_db": -45.71
+   }
+  },
+  {
+   "title": "14. What to change",
+   "what_we_ran": "Comparison of all cases against the accept rule (gain clearly worth the money and size).",
+   "what_we_saw": "Only three changes clear the bar, and two are free.",
+   "what_we_concluded": "(1) Install rule: node at the pole top, pole not above the case: worst direction +3.2..3.7 dB, mean unchanged (-0.3..+0.4 dB), $0. (2) GNSS: 50x50 mm plate + patch tuned for it: +6.8 dB at zenith, ~$0.30. (3) Firmware insurance: no LoRa TX during a GNSS fix, $0. Keep the 1/2-wave sleeve whip; reject 1/4-wave, side mount, end-fed and the corner move (marginal once (1) is done). Web sim: 2 dBi mean is right, but it needs a pole-side worst case.",
+   "images": [
+    "plots/lora_patterns.png",
+    "plots/gnss_patterns.png",
+    "plots/gnss_mitigations.png"
+   ],
+   "numbers": {
+    "lora_worst_gain_db": 3.4,
+    "gnss_zenith_gain_db": 6.8,
+    "gnss_sky_mean_gain_db": 6.2,
+    "lora_mean_change_db": "-0.3..+0.15 (within mesh error)"
+   }
+  },
+  {
+   "title": "15. Feeding the pattern into the web simulator: direction matters",
+   "what_we_ran": "The 915 MHz horizon cuts (pole above the case, and pole flush) were put into the web simulator's link budget, so each node's gain toward the hub follows its bearing. The 4-hour run (one recorded day, not in the repo) used a 3 x 3 grid around a small airport with the hub about 18 km to the southwest.",
+   "what_we_saw": "Toward the southwest hub (bearing about 230 deg) the pole-above case gives 3.4 dBi, the flush case 2.5 dBi and the old flat assumption 2.0 dBi. The link margin to the hub is 4.4 / 3.5 / 3.0 dB. Packet loss was unchanged because every link still closed.",
+   "what_we_concluded": "The pole is a reflector as well as a shadow. The install rule depends on direction: mount at the pole top only when the hub lies north of the node. For this site the existing CAD mounting is the better one.",
+   "images": [],
+   "numbers": {
+    "gain_to_SW_hub_pole_above_dbi": 3.4,
+    "gain_to_SW_hub_flush_dbi": 2.5,
+    "gain_north_pole_above_dbi": -2.0,
+    "margin_to_hub_db": [
+     4.4,
+     3.5,
+     3.0
+    ]
+   }
+  }
+ ]
+}

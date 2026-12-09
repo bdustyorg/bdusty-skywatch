@@ -1,0 +1,14 @@
+{
+ "title": "Cross-section solver: 0.36/0.20 GCPW is ~46 ohm, not 50",
+ "what_we_ran": "xsec.py: 2-D finite-difference Laplace solve of the cross-section (energy method, Z0 = 1/(c sqrt(C C_air))), with/without 35 um copper and 15 um mask; width/gap sweep; checked vs scikit-rf MLine/CPW.",
+ "what_we_saw": "Zero-thickness, no mask: 50.3 ohm (matches the README conformal-mapping 51 ohm). With 35 um Cu: 47.4; with Cu + mask: 46.2 ohm. Node 0.38 mm microstrip: 48.2 ohm; LoRa 0.50 mm: 41.3 ohm. 0.30/0.20 GCPW gives 50.6 ohm, 0.32/0.25 gives 50.2 ohm.",
+ "what_we_concluded": "Copper thickness and mask pull every line ~3-4 ohm low. The README guess that 35 um \"pulls toward 50\" had the sign right but overshoots: 46 ohm is RL ~28 dB, harmless over mm-long lines, but 0.30/0.20 lands on 50 ohm for free.",
+ "images": [
+  "out_em/em_convergence.png"
+ ],
+ "numbers": {
+  "Z0_gcpw_asbuilt": 46.158130582903674,
+  "Z0_gcpw_030": 50.62778631704407,
+  "Z0_node_ms": 48.24707350311432
+ }
+}

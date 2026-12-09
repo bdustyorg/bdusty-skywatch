@@ -1,0 +1,86 @@
+{
+ "ripple_gnss_on": {
+  "load_mA": 31.4,
+  "burst_khz": 52.33333333333333,
+  "vpp_mV": 13.693832447538155,
+  "vpp_20MHz_mV": 13.699096148796126,
+  "vpp_with_P1_mV": 0.01800755772519501
+ },
+ "ripple_gnss_on_plus_lora_tx": {
+  "load_mA": 151.39999999999998,
+  "burst_khz": 252.33333333333331,
+  "vpp_mV": 22.402020086887056,
+  "vpp_20MHz_mV": 22.403625325378428,
+  "vpp_with_P1_mV": 0.022949275967511517
+ },
+ "turnon_base_vth0.9": {
+  "vth": -0.9,
+  "c46_nF": 47.0,
+  "miller": false,
+  "inrush_peak_A": 0.924194316,
+  "v3v3_min_V": 3.23028813,
+  "v3v3_droop_mV": 69.71186999999989,
+  "gps_10_90_us": 27.20000000000001,
+  "gps_ready_ms": 0.20870847999999997
+ },
+ "turnon_base_vth0.5": {
+  "vth": -0.5,
+  "c46_nF": 47.0,
+  "miller": false,
+  "inrush_peak_A": 1.03752025,
+  "v3v3_min_V": 3.22028044,
+  "v3v3_droop_mV": 79.71956000000003,
+  "gps_10_90_us": 24.19999999999983,
+  "gps_ready_ms": 0.1273499
+ },
+ "turnon_base_vth1.3": {
+  "vth": -1.3,
+  "c46_nF": 47.0,
+  "miller": false,
+  "inrush_peak_A": 0.801358732,
+  "v3v3_min_V": 3.24069653,
+  "v3v3_droop_mV": 59.30346999999969,
+  "gps_10_90_us": 31.800000000000015,
+  "gps_ready_ms": 0.30852511000000005
+ },
+ "turnon_C46_470n": {
+  "vth": -0.9,
+  "c46_nF": 470.0,
+  "miller": false,
+  "inrush_peak_A": 0.226978431,
+  "v3v3_min_V": 3.28452844,
+  "v3v3_droop_mV": 15.47155999999994,
+  "gps_10_90_us": 122.56190000000007,
+  "gps_ready_ms": 1.7663956200000002
+ },
+ "turnon_C46_470n_vth0.5": {
+  "vth": -0.5,
+  "c46_nF": 470.0,
+  "miller": false,
+  "inrush_peak_A": 0.2546422,
+  "v3v3_min_V": 3.28257922,
+  "v3v3_droop_mV": 17.42077999999969,
+  "gps_10_90_us": 108.5657099999999,
+  "gps_ready_ms": 0.99279702
+ },
+ "turnon_C46_miller_10n": {
+  "vth": -0.9,
+  "c46_nF": 10.0,
+  "miller": true,
+  "inrush_peak_A": 0.152507214,
+  "v3v3_min_V": 3.2863995,
+  "v3v3_droop_mV": 13.600499999999904,
+  "gps_10_90_us": 120.82369999999996,
+  "gps_ready_ms": 0.18608881000000008
+ },
+ "turnon_C46_miller_10n_vth0.5": {
+  "vth": -0.5,
+  "c46_nF": 10.0,
+  "miller": true,
+  "inrush_peak_A": 0.176994987,
+  "v3v3_min_V": 3.28366242,
+  "v3v3_droop_mV": 16.33757999999963,
+  "gps_10_90_us": 100.89521999999992,
+  "gps_ready_ms": 0.1449240899999999
+ }
+}

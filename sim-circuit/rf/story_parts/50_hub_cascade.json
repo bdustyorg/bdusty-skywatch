@@ -1,0 +1,20 @@
+{
+ "title": "Hub 1090 MHz cascade: the log detector sees everything, so filters and order matter",
+ "what_we_ran": "rfnoise cascade 0.1-2.5 GHz with QPL9547 datasheet S + noise tables (3.3 V derate assumed), digitised TA1090EC response, AD8313 load; six topologies; SAW S11 phase swept 8x8; total noise and blockers integrated across the detector band.",
+ "what_we_saw": "As built: NF 2.59 dB (phase band 2.32-2.80), gain 39.7 dB, -85 dBm -> -45 dBm at AD8313; rejection 850/915/1900 = 46/60/90 dB. LNA-first: NF 0.51 dB, +44% link-budget range. Dropping LNA2 leaves the detector floor dominant (range x0.41); dropping SAW2 lets out-of-band noise/blockers swamp the detector (x0.22). Surprise: the second LNA's broadband noise adds only ~0.7 dB, because out of band it looks into a reflective SAW (no thermal source noise to amplify).",
+ "what_we_concluded": "Keep both SAWs and both LNAs. The one change worth making is LNA-first (swap FL1 and U1 along the line): about 2 dB lower NF, ~3 dB lower effective noise, at zero BOM cost, accepting that LNA1 sees the hub LoRa TX unfiltered (compression only during TX, far below the +22 dBm damage rating). Moving FL2 after U2 is worth only ~0.7 dB.",
+ "images": [
+  "out_hub/hub_cascade_bars.png",
+  "out_hub/hub_before_after.png",
+  "out_hub/hub_cascade_spectra.png",
+  "out_hub/hub_saw_model.png"
+ ],
+ "numbers": {
+  "NF_as_built": 2.593503550200382,
+  "G_as_built": 39.69817396745158,
+  "NF_lna_first": 0.5093429226587681,
+  "range_km_as_built": 211.72837688918636,
+  "range_km_lna_first": 305.6842001759725,
+  "P_det_m85": -45.30182603254842
+ }
+}

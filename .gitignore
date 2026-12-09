@@ -1,0 +1,42 @@
+# Build output and dependencies (boards build in tsci-box volumes)
+node_modules/
+dist/
+.tscircuit/
+package-lock.json
+bun.lock
+bun.lockb
+__pycache__/
+.venv/
+*.log
+*.pid
+
+# CAD exports: cad/src/*.py writes them
+cad/STEP/
+cad/GLB/
+cad/tmp/
+
+# Board images for the web sim: `make board-assets` exports them
+sim/boards/*.svg
+
+# Sites with real recordings, a real origin or a basemap never go in the repo.
+# Only the synthetic example site is tracked.
+sim/sites/*
+!sim/sites/example/
+
+# Large or regenerable simulation data (README, "Data not in the repo")
+sim-circuit/antenna/runs/
+sim-circuit/rf/em_sims/
+sim-circuit/models/
+sim-circuit/spice/gnss_on_*.dat
+sim-circuit/spice/gnss_turnon_waves.json
+# TI's model is not redistributed: spice/make_tlv9002_ng.py makes this locally
+sim-circuit/spice/TLV9002_ng.lib
+
+# UAT logger: locally built decoders and recorded output
+uat/dump978/
+uat/rtl-sdr-blog/
+uat-data/
+
+# secrets never belong here
+.env
+*.env

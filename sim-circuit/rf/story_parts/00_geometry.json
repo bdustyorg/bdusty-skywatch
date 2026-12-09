@@ -1,0 +1,12 @@
+{
+ "title": "Reading the real copper out of circuit.json",
+ "what_we_ran": "extract_geom.py: pcb_smtpad/pcb_trace/pcb_via/pcb_copper_pour around each RF path, mapped to component pins; GND escape vias identified by connectivity key.",
+ "what_we_saw": "Hub: one straight 0.36 mm L1 line at y=-14 with a 0.20 mm pour clearance (pour edge at +-0.38 mm), NO stitching vias actually beside the line (the +-1.5 mm rows in the source are all skipped by the 3.2 mm component keep-outs; only the +-6.1 mm fence, the x=24.6 septum and component GND escapes exist), a 4.8 x 1.2 mm SMA signal pad. Node: GNSS and LoRa lines are 0.38/0.50 mm L1 traces with NO L1 ground pour at all (plain microstrip over L2); L2 is solid under every RF trace (only two small antipads near the hub line, >0.5 mm away).",
+ "what_we_concluded": "The hub line is a GCPW and the node lines are microstrip; each needs its own impedance check.",
+ "images": [
+  "out_geom/geom_hub_1090.png",
+  "out_geom/geom_node_gnss.png",
+  "out_geom/geom_node_lora.png"
+ ],
+ "numbers": {}
+}

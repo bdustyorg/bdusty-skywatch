@@ -1,0 +1,18 @@
+{
+ "title": "Real copper: the hub SMA launch and the node LoRa path",
+ "what_we_ran": "em_board.py on circuit.json copper (35 um pads/traces, L1 pour with openings, GND vias), lumped 50 ohm ports at the SMA pad end and at FL1.IN; variant with L2 voided under the 4.8 x 1.2 mm SMA signal pad (reference drops to L4). Node: RAK3172 RF pad -> R1 (0R bridged) -> J4 pad with the open C4 stub.",
+ "what_we_saw": "Hub launch S11 at 1.09 GHz: -12.9 dB as built, -32.0 dB with the L2 void; S21 -0.30 / -0.32 dB. Node LoRa path S11 at 915 MHz -19.0 dB, S21 -0.10 dB.",
+ "what_we_concluded": "The 4.8 x 1.2 mm SMA pad is a ~21 ohm capacitive section (Zin ~38-j17 ohm at 1.09 GHz): the largest reflection in the hub chain. Voiding L2 under it fixes the match (S11 -32 dB) but in the cascade it buys no NF (2.59 -> 2.68 dB as-built order; the extra core/radiation loss offsets the 0.23 dB mismatch), so it is reported, not proposed. Dead end on the way: the first void run left port 1 returning to the voided L2 (S11 = 0 dB); the port now returns to L4. Earlier, MUR boundaries let the launch model diverge (port voltage grew to 1e6 V); PML side walls fixed it. The node LoRa copper is slightly capacitive (46-j10 ohm, S11 -19 dB, |S21| -0.10 dB): transparent at 915 MHz; a shunt C4 would only add capacitance.",
+ "images": [
+  "out_em/geom_hub_launch_as_built.png",
+  "out_em/em_board_sparams.png",
+  "out_em/efield_hub_launch_as_built.png",
+  "out_em/efield_hub_launch_l2void.png",
+  "out_em/efield_node_lora_as_built.png"
+ ],
+ "numbers": {
+  "launch_S11_asbuilt": -12.8989493356394,
+  "launch_S11_l2void": -32.04153224451833,
+  "lora_S11": -19.0269045542131
+ }
+}

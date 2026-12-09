@@ -1,0 +1,86 @@
+{
+ "as built (R1 0R, C4 DNP)": {
+  "RL_min_902_928": 17.451700946120955,
+  "IL_915": 0.35564041100166655,
+  "model": "openEMS"
+ },
+ "C4 = 0.5 pF": {
+  "RL_min_902_928": 17.69984756046513,
+  "IL_915": 0.3152903924001429,
+  "model": "segments"
+ },
+ "C4 = 1.0 pF": {
+  "RL_min_902_928": 13.920821903946262,
+  "IL_915": 0.41891456569751545,
+  "model": "segments"
+ },
+ "C4 = 1.5 pF": {
+  "RL_min_902_928": 11.365396182927608,
+  "IL_915": 0.5663732884153077,
+  "model": "segments"
+ },
+ "board only (M1 pad -> J4 pad)": {
+  "RL_min_902_928": 18.9541550847164,
+  "IL_915": 0.09660278492448783,
+  "model": "openEMS"
+ },
+ "antenna_vswr_mismatch": {
+  "1.5": {
+   "mismatch_loss_dB": 0.17728766960431605
+  },
+  "2.0": {
+   "mismatch_loss_dB": 0.5115252244738131
+  },
+  "3.0": {
+   "mismatch_loss_dB": 1.2493873660829995
+  }
+ },
+ "isolation": {
+  "antenna": {
+   "0.1": {
+    "FSPL_dB": 11.670194067377642,
+    "P_at_LNA_dBm": -2.770194067377643,
+    "margin_to_IP1dB": -12.229805932622357
+   },
+   "0.2": {
+    "FSPL_dB": 17.690793980657265,
+    "P_at_LNA_dBm": -8.790793980657266,
+    "margin_to_IP1dB": -6.209206019342734
+   },
+   "0.3": {
+    "FSPL_dB": 21.21261916177089,
+    "P_at_LNA_dBm": -12.31261916177089,
+    "margin_to_IP1dB": -2.6873808382291102
+   },
+   "0.5": {
+    "FSPL_dB": 25.64959415409802,
+    "P_at_LNA_dBm": -16.74959415409802,
+    "margin_to_IP1dB": 1.7495941540980198
+   },
+   "1.0": {
+    "FSPL_dB": 31.670194067377643,
+    "P_at_LNA_dBm": -22.770194067377645,
+    "margin_to_IP1dB": 7.770194067377645
+   }
+  },
+  "board_trace_coupling_dB": -98.49146731523008,
+  "tx_noise_at_L1": {
+   "0.2": {
+    "N_in_dBmHz": -170.50798326184068,
+    "noise_floor_rise_dB": 6.057346608916308
+   },
+   "0.5": {
+    "N_in_dBmHz": -178.46678343528146,
+    "noise_floor_rise_dB": 1.7185457869465492
+   }
+  },
+  "AT2659S_IP1dB_dBm": -15,
+  "AT2659S_RFIN_abs_max": "1.0 V (DC bias 0.83 V) -> RF swing headroom ~0.17 V peak ~= -5.4 dBm into 50 ohm [interpretation]"
+ },
+ "assumptions": {
+  "RAK3172": "RF pad source/load 50 ohm (RAK datasheet statement) [assumed exact]",
+  "0R jumper": "0402 0 ohm: 30 mohm + 0.35 nH [assumed]",
+  "isolation": "Friis (far-field; at 0.1 m it is near-field and only indicative), TX 22.0 dBm, TX ant +2.15 dBi, GNSS patch realised gain at 915 MHz -15.0 dBi [assumed], pigtail 0.25 dB",
+  "TX noise": "SX1262 + module output noise at L1 (660 MHz offset) -175.0 dBc/Hz incl. ~25 dB module low-pass [assumed; no datasheet figure, uncertain by +-10 dB]"
+ }
+}

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skywatch Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">Skywatch <span>acoustic + ADS-B network simulator</span></div>
+  <nav>
+    <button class="tab on" data-tab="sim">Simulator</button>
+    <button class="tab" data-tab="boards">Boards</button>
+    <button class="tab" data-tab="about">Model &amp; assumptions</button>
+    <a class="tablink" href="simulations.html">Simulations</a>
+  </nav>
+</header>
+
+<main id="tab-sim" class="tabpane on">
+  <aside id="controls">
+    <section>
+      <h3>Day</h3>
+      <p class="hint">Site: <span id="sitename"></span></p>
+      <select id="day"></select>
+      <p class="hint" id="dayinfo"></p>
+    </section>
+    <section>
+      <h3>Weather</h3>
+      <label>Wind <output id="o-windMs"></output><input type="range" id="windMs" min="0" max="15" step="0.5"></label>
+      <label>Wind from <output id="o-windFromDeg"></output><input type="range" id="windFromDeg" min="0" max="355" step="5"></label>
+      <label>Gustiness <output id="o-gustDb"></output><input type="range" id="gustDb" min="0" max="8" step="0.5"></label>
+      <label>Temperature <output id="o-tempC"></output><input type="range" id="tempC" min="-30" max="35" step="1"></label>
+      <label>Ground effect (snow/soft) <output id="o-groundMaxDb"></output><input type="range" id="groundMaxDb" min="0" max="20" step="1"></label>
+      <label>Fading σ <output id="o-fadingSigmaDb"></output><input type="range" id="fadingSigmaDb" min="0" max="8" step="0.5"></label>
+    </section>
+    <section>
+      <h3>Nodes</h3>
+      <div class="row">
+        <select id="layout">
+          <option value="g3">3 × 3 grid</option>
+          <option value="g4">4 × 4 grid</option>
+          <option value="g2">2 × 2 grid</option>
+          <option value="ring">Ring of 8 + centre</option>
+        </select>
+        <button id="relayout">Place</button>
+      </div>
+      <label>Spacing <output id="o-spacing"></output><input type="range" id="spacing" min="500" max="5000" step="250"></label>
+      <label>Mics per node <output id="o-mics"></output><input type="range" id="mics" min="1" max="2" step="1"></label>
+      <label>Mic gain spread <output id="o-micToleranceDb"></output><input type="range" id="micToleranceDb" min="0" max="6" step="0.5"></label>
+      <label>Tone detect threshold <output id="o-toneThrDb"></output><input type="range" id="toneThrDb" min="3" max="15" step="0.5"></label>
+      <label>Ambient noise @100 Hz <output id="o-ambientDbHz"></output><input type="range" id="ambientDbHz" min="10" max="45" step="1"></label>
+      <p class="hint">Drag nodes or the hub. Shift-click the map to add a node; Alt-click a node to remove it.</p>
+    </section>
+    <section>
+      <h3>LoRa</h3>
+      <label>Spreading factor <output id="o-sf"></output><input type="range" id="sf" min="7" max="12" step="1"></label>
+      <label>Bandwidth <output id="o-bwKHz"></output><select id="bwKHz"><option>125</option><option>250</option><option selected>500</option></select></label>
+      <label>TX power <output id="o-txDbm"></output><input type="range" id="txDbm" min="2" max="22" step="1"></label>
+      <label>Terrain / extra loss <output id="o-extraLossDb"></output><input type="range" id="extraLossDb" min="0" max="50" step="1"></label>
+      <label>Node antenna (openEMS pattern)
+        <select id="nodeMount">
+          <option value="pole_above">Pole above the case (as in CAD): shadow to the north</option>
+          <option value="pole_flush">Node at the pole top (recommended)</option>
+          <option value="isotropic">Flat 2 dBi (old assumption)</option>
+        </select></label>
+      <label>Hub radios (channels) <output id="o-hubRadios"></output><input type="range" id="hubRadios" min="1" max="3" step="1"></label>
+      <label>Report interval <output id="o-packetSec"></output><input type="range" id="packetSec" min="2" max="30" step="1"></label>
+      <p class="hint" id="lorainfo"></p>
+    </section>
+    <section>
+      <h3>Hub</h3>
+      <label>Fit window <output id="o-windowSec"></output><input type="range" id="windowSec" min="10" max="60" step="5"></label>
+      <label>Max position σ <output id="o-maxSigmaM"></output><input type="range" id="maxSigmaM" min="100" max="2000" step="50"></label>
+      <label>Confirm after fits <output id="o-confirmHits"></output><input type="range" id="confirmHits" min="1" max="5" step="1"></label>
+      <label class="check"><input type="checkbox" id="useCalibration"> Calibrate node gains from ADS-B</label>
+      <label class="check"><input type="checkbox" id="hubKnowsWind"> Hub knows the wind</label>
+    </section>
+    <section>
+      <h3>Dark aircraft (no ADS-B)</h3>
+      <label>Hide ADS-B of real low aircraft <output id="o-hidePct"></output><input type="range" id="hidePct" min="0" max="100" step="5"></label>
+      <div class="row">
+        <select id="drawCls">
+          <option value="helicopter">Helicopter</option>
+          <option value="piston">Piston</option>
+          <option value="drone">Drone</option>
+          <option value="turboprop">Turboprop</option>
+          <option value="jet">Jet</option>
+        </select>
+        <button id="draw">Draw path</button>
+      </div>
+      <label>Altitude AGL <output id="o-drawAlt"></output><input type="range" id="drawAlt" min="30" max="3000" step="10"></label>
+      <label>Speed <output id="o-drawSpeed"></output><input type="range" id="drawSpeed" min="10" max="120" step="5"></label>
+      <p class="hint" id="drawhint">Click "Draw path", click waypoints on the map, double-click to finish. The aircraft starts now.</p>
+      <div id="darklist"></div>
+    </section>
+    <section>
+      <h3>Show</h3>
+      <label class="check"><input type="checkbox" id="showTrails" checked> Trails</label>
+      <label class="check"><input type="checkbox" id="showHeard" checked> Where sound left the aircraft</label>
+      <label class="check"><input type="checkbox" id="showLinks" checked> LoRa links</label>
+      <label class="check"><input type="checkbox" id="showRange"> Audible range (piston at 300 m)</label>
+      <label class="check"><input type="checkbox" id="showRejected"> Rejected hub fits</label>
+      <label class="check"><input type="checkbox" id="showDarkTruth" checked> True position of dark aircraft</label>
+      <label class="check"><input type="checkbox" id="showHigh"> Aircraft above 6 km</label>
+    </section>
+  </aside>
+
+  <section id="stage">
+    <div id="transport">
+      <button id="play" title="Play / pause (space)">▶</button>
+      <select id="speed">
+        <option value="1">1×</option><option value="5">5×</option><option value="20" selected>20×</option>
+        <option value="60">60×</option><option value="180">180×</option><option value="600">600×</option>
+      </select>
+      <span id="clock">--:--:--</span>
+      <canvas id="timeline" height="34"></canvas>
+      <button id="runday" title="Run the whole day without drawing and summarise">Run whole day</button>
+    </div>
+    <div id="mapwrap"><canvas id="map"></canvas>
+      <div id="legend"></div>
+      <div id="progress" hidden><div></div><span></span></div>
+    </div>
+  </section>
+
+  <aside id="panel">
+    <section id="stats"></section>
+    <section id="detail"><h3>Selection</h3><p class="hint">Click a node, an aircraft or a hub fit.</p></section>
+    <section id="alarms"></section>
+  </aside>
+</main>
+
+<main id="tab-boards" class="tabpane"><div id="boards"></div></main>
+<main id="tab-about" class="tabpane"><div id="about"></div></main>
+
+<footer>Tracks: the bundled example site is synthetic (tools/synth_tracks.py); a local site can use your own recorded ADS-B and an optional basemap (credit its source there). Sound, radio and hub are simulated.</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
