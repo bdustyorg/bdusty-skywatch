@@ -5,7 +5,7 @@ dump1090-mutability only accepts --device-index N, and the index changes with US
 enumeration order (a second dongle on a lower bus number becomes index 0). Its
 /etc/default file is shell-sourced, so the index can be looked up at start time:
 
-    DEVICE="$(/usr/bin/python3 /path/to/dusty-skywatch/tools/rtl_index_by_serial.py <serial>)"
+    DEVICE="$(/usr/bin/python3 /path/to/bdusty-skywatch/tools/rtl_index_by_serial.py <serial>)"
 
 Stdlib only (ctypes + the system librtlsdr). Needs read access to the USB device,
 which the init script has (it runs as root before dropping privileges).

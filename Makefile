@@ -1,4 +1,4 @@
-# dusty-skywatch. Boards build only through tsci-box (or a plain tsci install);
+# bdusty-skywatch. Boards build only through tsci-box (or a plain tsci install);
 # circuit/RF/antenna simulations run in the skywatch-sim container.
 
 PYTHON ?= python3

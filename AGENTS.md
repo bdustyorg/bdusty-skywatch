@@ -1,4 +1,4 @@
-# dusty-skywatch: notes for agents
+# bdusty-skywatch: notes for agents
 
 Experimental acoustic aircraft-locating network: solar sensor nodes, an ADS-B hub,
 a web simulator and circuit/RF/antenna studies. Read `README.md` first, then

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Find identifying information before it reaches a public repo.
 
-Stdlib only; runs with any python3 >= 3.9. The same file is copied into every dusty repo.
+Stdlib only; runs with any python3 >= 3.9. The same file is copied into every bdusty repo.
 
     python3 tools/privacy_check.py [ROOT]                # working tree (default)
     python3 tools/privacy_check.py --range A..B [ROOT]   # commits A..B: added lines + author/committer
@@ -14,7 +14,7 @@ Two kinds of rules:
 - built-in patterns (MAC addresses, by-id USB serial paths, 64-hex keys, tailnet
   and LAN addresses, tailnet host names, machine paths, e-mail addresses,
   latitude/longitude). A hit shows the matched text.
-- the private denylist: $DUSTY_DENYLIST, else ~/.config/dusty/denylist.txt.
+- the private denylist: $BDUSTY_DENYLIST, else ~/.config/bdusty/denylist.txt.
   Plain lines are case-insensitive substrings; ``re:`` lines are Python regexes
   (case-sensitive unless they start with ``(?i)``); ``#`` starts a comment line.
   A hit is reported ONLY as ``denylist entry #N`` (N = line number in the
@@ -116,8 +116,11 @@ class DenyEntry:
 
 
 def default_denylist_path() -> Path:
-    env = os.environ.get("DUSTY_DENYLIST")
-    return Path(env).expanduser() if env else Path.home() / ".config" / "dusty" / "denylist.txt"
+    env = os.environ.get("BDUSTY_DENYLIST")
+    if env:
+        return Path(env).expanduser()
+    new, old = (Path.home() / ".config" / name / "denylist.txt" for name in ("bdusty", "dusty"))
+    return old if old.is_file() and not new.exists() else new      # `dusty` until 2026-12
 
 
 def load_denylist(path: Path) -> Tuple[List[DenyEntry], List[str]]:
@@ -307,8 +310,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     ap.add_argument("root", nargs="?", default=".", help="repo or directory to scan (default .)")
     ap.add_argument("--range", dest="range_spec", metavar="A..B|REV",
                     help="scan commits instead of the working tree")
-    ap.add_argument("--denylist", type=Path, help="denylist file (default $DUSTY_DENYLIST or "
-                                                  "~/.config/dusty/denylist.txt)")
+    ap.add_argument("--denylist", type=Path, help="denylist file (default $BDUSTY_DENYLIST or "
+                                                  "~/.config/bdusty/denylist.txt)")
     ap.add_argument("--no-denylist", action="store_true", help="built-in patterns only (CI)")
     ap.add_argument("--allowlist", type=Path, help=f"allowlist (default ROOT/{ALLOW_FILE})")
     ap.add_argument("-q", "--quiet", action="store_true", help="no summary line")

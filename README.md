@@ -1,10 +1,10 @@
-# dusty-skywatch
+# bdusty-skywatch
 
 **Experimental.** Solar acoustic sensor nodes, plus an ADS-B hub, for finding aircraft
-by sound, including aircraft that broadcast no ADS-B. Part of the dusty family of
-field-sensor projects ([`dusty`](https://github.com/owlmoshpit/dusty) is the mesh CLI and
+by sound, including aircraft that broadcast no ADS-B. Part of the bdusty family of
+field-sensor projects ([`bdusty`](https://github.com/bdustyorg/bdusty) is the mesh CLI and
 base station). Nodes report to the hub over a **custom LoRa link** (fixed
-packets, slotted, one hop), not MeshCore; nothing here talks to a dusty mesh yet.
+packets, slotted, one hop), not MeshCore; nothing here talks to a bdusty mesh yet.
 
 Everything is a design study: the boards are routed but have never been fabricated,
 the firmware does not exist, and every result below comes from simulation.
